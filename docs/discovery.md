@@ -222,3 +222,94 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 - [I1：ILSpy 官方 README](https://github.com/icsharpcode/ILSpy/blob/master/README.md)
 - [I2：ILSpy 官方发布及运行时要求](https://github.com/icsharpcode/ILSpy/releases)
 - [I3：ILSpy 程序集解析器](https://github.com/icsharpcode/ILSpy/blob/master/ICSharpCode.Decompiler/Metadata/UniversalAssemblyResolver.cs)
+
+## Task 005：首次对象级调查（2026-12-02）
+
+### 执行范围与可复现环境
+
+已在现有 `.venv`（Python 3.12.10、Windows x64）安装并实际运行 UnityPy 1.25.4，`pip check` 通过。未安装 TypeTreeGenerator、AssetRipper、ILSpy 或全局运行库。仅解析 `DATA\resources.assets`，未加载 DLL、DLC、其他资源容器或伴随 `.resS` 文件。无资源导出、游戏修改、注入或上传；AGENTS.md 保持不变，未创建 commit，基线仍为 `8604e6f`。
+
+安装最初强制全部 wheel，因 `tpk_ar` 无匹配 wheel 失败。随后仅允许该必要依赖从官方 PyPI sdist 构建，得到纯 Python wheel，安装成功。[官方 tpk_ar 发布页](https://pypi.org/project/tpk-ar/)说明其用途为 TPK 解析器；它不是可选 TypeTreeGenerator。
+
+实际版本：UnityPy 1.25.4、tpk_ar 0.2.4、lz4 4.4.5、brotli 1.2.1、Pillow 13.0.0、texture2ddecoder 1.0.6、etcpak 0.9.15、astc-encoder-py 0.1.12、fmod_toolkit 0.1.3、pyfmodex 0.7.2、fsspec 2026.9.0、attrs 26.1.0、archspec 0.2.8；pip 保持 25.0.1。完整固定版本见 [requirements-lock.txt](../reports/task005/requirements-lock.txt)，来源 URL、下载哈希与环境见 [install-report.json](../reports/task005/install-report.json)。锁定的是已安装运行环境；sdist 的临时隔离构建依赖未完整固定，不声称构建 wheel 可逐字节重现。
+
+获准环境中重装的等效命令（本轮已执行安装，不需重复）：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip --isolated install --index-url https://pypi.org/simple --only-binary=:all: --no-binary=tpk-ar --no-cache-dir -r reports/task005/requirements-lock.txt
+.\.venv\Scripts\python.exe -m pip check
+```
+
+重复调查命令（覆盖本轮生成报告，保留文档）：
+
+```powershell
+.\.venv\Scripts\python.exe -I -B scripts/run_inspection.py
+```
+
+[inspect_assets.py](../scripts/inspect_assets.py)固定单一输入，以 bytes 加载，不向 Environment 提供游戏目录；不调用外部指针 dereference、图像/音频解码、patch/save/export。Python audit hook 阻止其他游戏文件打开、游戏文件写入、网络连接和子进程。此钩子为脚本防误用约束，不是对任意原生扩展的系统级安全沙箱。自定义字段仅在嵌入结构可用时尝试读取；最终两个故意的兼容性探针保留实际失败信息，不保存完整对象字典。
+
+[run_inspection.py](../scripts/run_inspection.py)使用标准库 Windows API 监控实际解析进程；启动前可用内存须至少 2 GiB，运行中每约 50 ms 检查实际进程工作集/私有内存及可用物理内存，达到 120 秒、2 GiB 进程阈值或可用内存低于 2 GiB 时终止。一个监控进程管理一个解析工作进程，虚拟环境可能另有系统启动器；不并发解析资源。阈值为采样保护，可能短暂超出，非内核硬配额。
+
+### 已确认结果与证据索引
+
+| 结果 | 证据 |
+| --- | --- |
+| UnityPy 实际识别目标版本 2021.3.16f1 | [summary.json](../reports/task005/summary.json) |
+| 输入 69,545,712 字节，SHA-256 `8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1` | 同上；哈希针对本轮唯一输入 |
+| 共 22,828 个对象 | [objects.json](../reports/task005/objects.json)，包含 PathID、类型、名称、大小、嵌入结构状态；候选是名称筛选，不是已验证角色分类 |
+| 4,423 GameObject、4,247 MonoBehaviour、3,265 Sprite、1,018 Texture2D、751 SpriteRenderer、116 Animator、100 AnimationClip、37 AnimatorController | summary 类型统计；此文件未发现 MonoScript 对象 |
+| 文件关闭嵌入 Type Tree | `embedded_type_tree_enabled=false`；内建对象可由 UnityPy 自带结构读取，不代表自定义字段可读 |
+| 4,247 个 MonoBehaviour 均可读取基础头部，m_Script 全部指向 FileID 1 | [references.json](../reports/task005/references.json)；全部引用目标都尚未加载 |
+| 37,053 条引用记录 | references；仅选择的结构类型及 MonoBehaviour 头部，不是所有资源的完整引用图 |
+| 外部声明：FileID 1=`globalgamemanagers.assets`，2=`sharedassets0.assets`，3=`Library/unity default resources`，4=`Resources/unity_builtin_extra` | [externals.json](../reports/task005/externals.json)；仅记录声明，没有打开目标 |
+| 最终运行退出码 0，耗时约 1.84 秒 | [monitor.json](../reports/task005/monitor.json)；实际 worker PID 与 launcher PID 分开 |
+| 监测到的工作集峰值 260,063,232 字节（约 248 MiB），采样私有内存峰值 242,343,936 字节 | 同上；开始可用约 3.98 GiB、最低采样可用约 3.69 GiB，未触发保护；不推广为 bundle 内存预测 |
+| 报告计数、PathID 唯一性、本地引用目标完整性、单输入访问及脚本语法校验通过 | [validation.json](../reports/task005/validation.json)，另记录最终脚本哈希 |
+
+### 第一组可复核引用链
+
+下列 PathID 均属于 resources.assets，除非明确标注外部。精简证据见 [appearance-evidence.json](../reports/task005/appearance-evidence.json)；完整边可按 source_path_id 与 field 在 references.json 定位。
+
+1. **胡须命名对象与外部脚本定义：** MonoBehaviour `Beard00`（18776）→ `m_Script`（FileID=1、PathID=2862）→ 外部 `globalgamemanagers.assets`。该对象 `m_GameObject` 为零指针。已确认的是名字、对象类型、指针与文件声明；尚不知目标 MonoScript 类名，不能直接把它认定为 Hair/Face/Beard 数据类。
+2. **Hair 层级：** GameObject `Hair`（5122）→ `m_Component[0].component` → Transform 10950 → `m_Father` → Transform 9620 → `m_GameObject` → GameObject `Head`（5556）。父 Transform 的 `m_Children[1]` 回指 10950。证明这组资源存在头部/头发命名层级，不证明它是玩家角色或运行时使用哪个发型。
+3. **显示资源引用：** GameObject `BattleCharacterPedestals`（5170）→ `m_Component[1].component` → SpriteRenderer 17524 → `m_Sprite` → Sprite `BattleCharacterPedestals`（2646）。同一 Renderer 的 `m_Materials[0]` 指向 Material `Shader Graphs_Dissolve`（134）。这是底座命名对象，不能当作人体/外观系统已打通的证据。
+
+另发现 `Face` 命名 GameObject，以及 `Armor_01_Portrait_Male`、`HighMage_Portrait_Male_Front`、`SkinColorBase`、`SkinColorShade` 等 Sprite 名称。只读取元数据，没有查看图片，因此无法确认视觉内容或它们的组合方式。185 个候选包含 `Crosshair` 等关键词误匹配，不应作为外观对象总数。
+
+### 实际阻碍、诊断与未解决事项
+
+[errors.json](../reports/task005/errors.json)记录两个自定义结构探针失败：
+
+- Beard00（18776）：`Expected to read 108 bytes, but only read 40 bytes`。
+- GlassesOfTrueSeeingFaceExtra（18779）：`Expected to read 168 bytes, but only read 60 bytes`。
+
+结合关闭的嵌入 Type Tree、未配置生成器以及 UnityPy 基础头部读取行为，当前基础结构不能完整解释这些对象。未将剩余字节自行猜测为发型索引、颜色或 Sprite 引用；未读取程序集生成结构。名称读取成功与自定义字段读取成功是两个不同结论。
+
+诊断记录：第一次全 wheel 安装失败见 [install.log](../reports/task005/install.log)，成功重试见 [install-retry.log](../reports/task005/install-retry.log)。最初 PowerShell 监控脚本被未签名执行策略拒绝，随后移除，改用 Python 标准库监控，未改执行策略。第一次监控误采 Windows venv 启动器，结果保留为 [monitor-launcher-invalid.json](../reports/task005/monitor-launcher-invalid.json)，不得用于性能判断。最终版增加 PID 握手，确保监控实际 worker。一次读取报告的辅助命令因 PowerShell 引号处理失败，未影响资源或报告；最终校验已通过。
+
+本轮未定位 AppearanceManager、Hair/Face 的实际脚本类，未将 BattleCharacter 类名和资源实例关联。Animator 等已枚举并记录结构引用，但未证明和目标外观对象的关联。输出 fields.json 仅保留候选或每种结构类型的首例字段摘要，避免重复保存完整机器结构。
+
+### 对 Hypotheses / Unknowns 的更新建议
+
+- “分部件外观”增加了 Hair/Head 层级及肤色/肖像命名 Sprite 的资源证据，但仍是假说，尚未证明运行时组合、染色或骨骼机制。
+- “静态立绘与战斗共享参数”保持未验证；本轮没有发现可证明共享参数流的完整链。
+- 将“UnityPy 是否可用于本游戏”缩小为：此资源文件的枚举、内建结构与基础引用解析已验证；其他容器及自定义字段仍未知。
+- 将“脚本关联在哪里”推进为：resources.assets 中全部 MonoBehaviour 的脚本指针落在 globalgamemanagers.assets；具体类名需要下一份输入。
+
+### 下一步最有价值的对象及新增授权
+
+建议仅新增授权读取 `DATA\globalgamemanagers.assets`（此前元数据大小 926,144 字节），并允许与本轮 resources.assets 在同一受控环境内关联。优先检查其 PathID 2862 的类型与类名，再按 resources.assets 已记录的 m_Script 指针查找 AppearanceManager、Hair、Face、BattleCharacter 等类名及对应实例。理由是现有 4,247 条脚本指针明确指向它，而不是依据文件名猜测。
+
+该新增输入仍只涉及 Unity 序列化文件，不需要先反编译 DLL。即使成功恢复类名，缺失自定义结构仍可能阻止字段分析；到那一步再决定是否申请程序集元数据/type tree 方案，不自动安装生成器或读取程序集。当前调查到此结束，未扩大输入范围。
+
+## Harness Maintenance 001：Review 修订与回归（2026-12-02）
+
+原始故障：Task 005 期间默认 Sandbox 曾返回 `helper_unknown_error: setup refresh had errors`；第一次 Smoke Test 为 2 PASS / 3 FAIL，Git 报 `.git` 属于 CodexSandboxOffline、当前用户为 LOCAL_USER，Store Python 虚拟环境报 `Unable to create process using ...WindowsApps...python.exe`。人工已修复 Sandbox/Git ownership 并将基础解释器迁至 `__TOOLS_VOLUME__\Python\Python312`、重建/迁移 `.venv`。用户报告已有 Windows MXC 运行日志证据；本轮工具不返回后端名称，未独立复核该日志。迁移后的 Smoke Test 5 PASS / 0 FAIL，默认权限下 Git 不再报 ownership 错误，Python 3.12.10 和 UnityPy 1.25.4 均可运行；没有使用 safe.directory 或提权。
+
+最小修订：监控分别记录 Worker/Launcher 退出码，Worker 非零退出标记 `worker_failed`；检查终止 API 返回值及有界等待，清理失败显式标记 `cleanup_failed`。每次运行使用 UUID 独立目录、原子 JSON 握手和 token 校验，不再使用固定 PID 文件或覆盖 `reports/task005`。`monitor.json` 初始为 running，只有双进程成功退出且必需报告齐全才设置 `reports_complete=true` 并记录报告哈希；失败运行的部分输出不作为成功结果。握手尚未取得 Worker 身份时，无法核实其后代清理会明确报告，而非宣称清理成功。
+
+无游戏资源的标准库测试：正常退出、退出码 17、0.8 秒超时、将测试内存阈值降到 1 字节触发保护、两组无害 Worker 并发隔离，共 **5 PASS / 0 FAIL**。保护路径检查了 Worker/Launcher 已退出且 cleanup_errors 为空；不是通过大量分配内存制造压力。首次并发测试曾在读取新 `ready.json` 时遇到 PermissionError，保留于 [该运行 stderr](../reports/harness-maintenance001/d30df591c3964ac699a725f9bbb55092/stderr.log)。增加同路径、同权限的限时重试后通过，原因未证实，不解释为已确认的 Sandbox 缺陷。正式测试记录：[tests-a363162a56dd44e9ac22097a8e59bb3b.json](../reports/harness-maintenance001/tests-a363162a56dd44e9ac22097a8e59bb3b.json)。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py`。
+
+资源回归：[regression-33fbe7c798f74adbb69745df6f443ebb.json](../reports/harness-maintenance001/regression-33fbe7c798f74adbb69745df6f443ebb.json) 中全部检查通过，原 Task 005 目录的逐文件 SHA-256 在运行前后完全一致。唯一输入仍为 resources.assets，输入 SHA-256 与基线相同（`8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1`），UnityPy 1.25.4、22,828 对象、37,053 引用、Hair→Head、Beard00→外部脚本 2862、两个自定义结构解析失败均一致。objects/references/fields/errors/externals/appearance-evidence 的 JSON 内容全部与基线一致，未调整结果迁就计数。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py --regression`；该选项会读取已授权游戏输入，普通测试不会。
+
+本次 [monitor.json](../reports/harness-maintenance001/33fbe7c798f74adbb69745df6f443ebb/monitor.json)：1.75 秒，工作集峰值 250,593,280 字节（约 239 MiB），采样私有内存峰值 222,248,960 字节，Worker/Launcher 退出码均 0，reason=completed，无清理错误。相对旧基线约 1.84 秒/248 MiB 的性能变化属于本次测量波动，不作速度提升结论。保护仍为采样阈值而非内核硬配额；强制终止失败、握手前无法识别后代等异常分支未全部注入测试。资源共享机制与自定义 Type Tree 缺失仍未解决。`运行结果.txt` 为人工诊断记录，未读取、删除或纳入版本基线。本轮未改 AGENTS.md、未安装依赖、未更改系统配置或游戏文件、未创建 Commit。
