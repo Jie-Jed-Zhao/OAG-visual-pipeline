@@ -1,5 +1,7 @@
 # Discovery 与项目初始化记录
 
+> 历史记录：各节保留当时的观察、未知事项与临时授权，不代表当前状态或新的执行许可。当前交接入口为 [current-state.md](current-state.md)。早期工具未验证、类名未知等结论已由后续 Task 005/006 推进；Task 005 旧覆盖输出描述已被 Harness 的独立运行目录机制取代。Task 007 原始交付报告中的“待人工验证”描述交付时点。Human 和 Supervisor 已确认该 PoC 通过游戏内人工验收，观察结果见当前交接入口。
+
 记录日期：2026-12-02（Pacific/Auckland）。范围：Task 002 本地只读调查及 Task 003 最小项目初始化。本文未将候选工具建议描述为已执行或已验证的资源分析。
 
 ## 证据来源与方法
@@ -313,3 +315,56 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 资源回归：[regression-33fbe7c798f74adbb69745df6f443ebb.json](../reports/harness-maintenance001/regression-33fbe7c798f74adbb69745df6f443ebb.json) 中全部检查通过，原 Task 005 目录的逐文件 SHA-256 在运行前后完全一致。唯一输入仍为 resources.assets，输入 SHA-256 与基线相同（`8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1`），UnityPy 1.25.4、22,828 对象、37,053 引用、Hair→Head、Beard00→外部脚本 2862、两个自定义结构解析失败均一致。objects/references/fields/errors/externals/appearance-evidence 的 JSON 内容全部与基线一致，未调整结果迁就计数。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py --regression`；该选项会读取已授权游戏输入，普通测试不会。
 
 本次 [monitor.json](../reports/harness-maintenance001/33fbe7c798f74adbb69745df6f443ebb/monitor.json)：1.75 秒，工作集峰值 250,593,280 字节（约 239 MiB），采样私有内存峰值 222,248,960 字节，Worker/Launcher 退出码均 0，reason=completed，无清理错误。相对旧基线约 1.84 秒/248 MiB 的性能变化属于本次测量波动，不作速度提升结论。保护仍为采样阈值而非内核硬配额；强制终止失败、握手前无法识别后代等异常分支未全部注入测试。资源共享机制与自定义 Type Tree 缺失仍未解决。`运行结果.txt` 为人工诊断记录，未读取、删除或纳入版本基线。本轮未改 AGENTS.md、未安装依赖、未更改系统配置或游戏文件、未创建 Commit。
+
+## Task 006：跨文件脚本类型映射（2026-12-02）
+
+### 范围、方法及证据
+
+基于 checkpoint `4772fbb`，仅实际读取 `DATA\globalgamemanagers.assets`，复用 Task 005 的 objects/references/externals/summary。没有重读 resources.assets，也没有读取 DLL；报告中的 Assembly-CSharp.dll 等仅为 MonoScript 序列化名称字符串。新增文件为 926,144 字节，SHA-256 `7ce3827ddf309e87af8a806249b3fd60feaca9310216d268628155f76cd5dd0e`，Unity 2021.3.16f1；嵌入 Type Tree 关闭，但内建 MonoScript 结构可以解析。
+
+正式证据与命令见 [Task 006 索引](../reports/task006/README.md)，正式 run 为 `d8db201baf524edc8fec83ed2f5c16cd`。解析 3,962 个 MonoScript，字段包含文件身份、PathID、ClassName、Namespace、AssemblyName，解析错误为 0。4,247 条 resources.assets MonoBehaviour 脚本引用 **全部匹配，覆盖率 100%，未匹配 0**。覆盖率仅指 Task 005 已记录的这批实例，不代表全游戏。FileID 按来源文件 externals 解释；所有引用的 FileID 1 在 resources.assets 中映射到 globalgamemanagers.assets，而目标文件自己的 FileID 1 是另一条声明，不能混用。
+
+### 已确认的类型与实例
+
+下表脚本 PathID 属于 globalgamemanagers.assets；实例数量仅统计 resources.assets。除 SpriteSkin 外命名空间均为空、程序集名均为 Assembly-CSharp.dll。
+
+| 实际脚本类型 | 脚本 PathID | 已知实例数 |
+| --- | --- | --- |
+| AppearanceManager | 1139 | 8 |
+| BattleCharacter | 468 | 8 |
+| SpriteScriptableObject | 1764 | 88 |
+| Beard | 2862 | 1（Beard00，resources.assets:18776） |
+| FaceExtra | 2957 | 5 |
+| Hair / Face | 224 / 4018 | 各 0 |
+| HairMonoB / FaceMonoB / BeardMonoB | 2779 / 230 / 2487 | 各 0 |
+| HairDatabase / FaceDatabase | 2056 / 2458 | 各 0 |
+| PortraitUI / CustomPortraitUI | 3062 / 1449 | 各 0 |
+| RandomAdventurerBattleCharacter | 4000 | 0 |
+| UnityEngine.U2D.Animation.SpriteSkin | 1440 | 248；程序集名 Unity.2D.Animation.Runtime.dll |
+
+其他 Portrait UI 脚本也有定义但本批无实例。筛选时排除了 Febucci.UI.Core 的 Appearance 动画类及名称含 Interface 的误匹配。SpriteScriptableObject 的 88 个实例中可见技能/效果名称，如 EyeOfRevelationSprite、DamageShield；不能仅凭脚本名将其全部归类为角色立绘。0 实例表示本批未发现，不能推论类型未使用或游戏不存在相应资源。
+
+### 新确认的引用与结构
+
+Beard00 的跨文件链确认为 `resources.assets:18776 → m_Script(FileID=1, PathID=2862) → globalgamemanagers.assets:2862 MonoScript Beard`，解决了 Task 005 中该脚本类型未知的问题。
+
+8 组 GameObject 均实际挂载 AppearanceManager、BattleCharacter 和 Animator：BardClass_Female（7527）、ClaymoreClassMale（6861）、MonkClassFemale（8461）、ArcaneKnight_Female（5609）、ClaymoreClassFemale（5273）、ArcaneKnight_Male（5893）、BardClassMale（8662）、MonkClass_Male（8948）。这些 PathID 全部属于 resources.assets。以 BardClass_Female 为例，组件指针分别指向 22136（AppearanceManager）、22703（BattleCharacter）、13197（Animator）；Animator 的 m_Controller 指向 1453（AnimatorController，名称 BardClass_Female）。同一 GameObject 的组件共存不等于方法调用或字段共享。
+
+从这些根节点的已有 Transform 子引用可以到达 52–80 个 SpriteRenderer/组，包含特效、阴影、底座，不能当作人体部件数量。其中每组有 19–33 个 SpriteRenderer 所在 GameObject 同时有 SpriteSkin 实例。例如 Ebene 23（6108）挂 SpriteRenderer 16974（m_Sprite→1998），同时挂 MonoBehaviour 21868（m_Script→globalgamemanagers.assets:1440 SpriteSkin）。所有引用边来自 Task 005 结构数据，无新增猜测边。局部图仍有边界节点和未解析外部引用，不能用缺边证明不存在关系。
+
+### 假说更新与剩余阻碍
+
+- **增强支持：** 分部件、骨骼驱动的角色资源表现。证据从程序集存在推进到已知实例、同物体 SpriteSkin/SpriteRenderer 绑定、Animator 与控制器引用；仍未运行游戏验证实际激活情况。
+- **未进一步证实：** 静态立绘分层合成。本轮没有匹配 Portrait UI 实例，8 组层级的已记录 Sprite 引用也没有 Portrait 命名命中；不将后者当作反证。
+- **仍未知：** 静态/动态共享外观参数的字段、索引、颜色处理与调用流程。AppearanceManager 与 BattleCharacter 共存为相关性线索，自定义 Type Tree 缺失仍阻止字段解读。Beard00 原有 108/40 字节失败没有因脚本类名解析而消失。
+- **快照限制：** 本次关联是旧 resources.assets 快照与本轮 globalgamemanagers.assets 快照；本轮未重新验证磁盘 resources.assets 哈希。报告保留两者输入哈希与基线文件哈希，不声称覆盖未来更新版本。
+
+### 实现与验证
+
+新增 [inspect_crossfile.py](../scripts/inspect_crossfile.py)、[test_crossfile.py](../scripts/test_crossfile.py)；现有 Watchdog 仅增加 task006 输出组、明确的必需报告列表及 `--task006` 入口。原 Task 005 输出未覆盖。20 项校验通过，包括跨文件同 PathID 冲突、来源 FileID 重映射、空指针、缺失目标、错误对象类型、解析失败保留，以及实际覆盖率/图边来源/报告哈希验证。原 Watchdog 的无游戏测试仍为 5 PASS / 0 FAIL，记录为 [tests-e0ca22efe8324e65b052fea41490338d.json](../reports/harness-maintenance001/tests-e0ca22efe8324e65b052fea41490338d.json)。
+
+默认 Sandbox 下正式运行约 1.484 秒，监测工作集峰值 165,699,584 字节（约 158 MiB），Worker/Launcher 均退出 0，无清理错误，未触发保护。仅访问白名单新增资源；没有安装依赖、读取 DLL、生成自定义 Type Tree、导出资产或创建 Commit。AGENTS.md 未修改。
+
+### 下一步建议
+
+优先选择 BardClass_Female 的 AppearanceManager（22136）及其 BattleCharacter（22703）作为小范围研究样本。现有授权内可继续整理 Animator/显示层级，但不能凭此解决自定义字段。最有价值的下一项证据是这些类的可信序列化结构：先寻找作者公开的字段说明；若必须读取程序集元数据或使用 type tree 生成器，另行申请具体权限，不以现有资源解析授权代替。若转而寻找 Portrait UI/Hair/Face 实例，需要新增场景/资源文件输入授权；当前不能从“0 实例”断言它们位于某个特定未读文件，sharedassets0.assets 的外部声明也不足以证明其中含有目标。

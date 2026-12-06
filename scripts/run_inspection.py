@@ -66,7 +66,7 @@ def worker_handshake():
     parser.add_argument('--token', required=True)
     args, rest = parser.parse_known_args()
     out = Path(args.run_dir).resolve()
-    if out.parent != RUNS.resolve() or out.name != args.token:
+    if out.parent not in (RUNS.resolve(), (ROOT/'reports/task006').resolve()) or out.name != args.token:
         raise ValueError('Invalid run directory/token')
     write_json(out/'worker.json', {'pid': os.getpid(), 'token': args.token})
     deadline = time.monotonic() + 10
@@ -91,9 +91,12 @@ def worker_exit(handle):
     return code.value
 
 
-def run(worker=None, worker_args=(), timeout=120, memory_limit=LIMIT, min_available=LIMIT):
+def run(worker=None, worker_args=(), timeout=120, memory_limit=LIMIT, min_available=LIMIT,
+        run_group='harness-maintenance001', required_reports=None):
+    if run_group not in ('harness-maintenance001', 'task006'):
+        raise ValueError('Unsupported report group')
     token = uuid.uuid4().hex
-    out = RUNS/token
+    out = ROOT/'reports'/run_group/token
     out.mkdir(parents=True, exist_ok=False)
     write_json(out/'monitor.json', {'run_id': token, 'reason': 'running', 'reports_complete': False})
     started = time.monotonic()
@@ -194,7 +197,7 @@ def run(worker=None, worker_args=(), timeout=120, memory_limit=LIMIT, min_availa
             if cleanup_errors:
                 diagnostic = f'{reason}; {diagnostic or ""}'
                 reason = 'cleanup_failed'
-            required = ('summary.json','objects.json','references.json','appearance-evidence.json','externals.json','fields.json','errors.json') if is_inspection else ()
+            required = required_reports if required_reports is not None else (('summary.json','objects.json','references.json','appearance-evidence.json','externals.json','fields.json','errors.json') if is_inspection else ())
             if reason == 'completed' and any(not (out/name).is_file() for name in required):
                 reason = 'incomplete_reports'
             success = reason == 'completed' and worker_code == 0 and p is not None and p.returncode == 0
@@ -213,7 +216,13 @@ def run(worker=None, worker_args=(), timeout=120, memory_limit=LIMIT, min_availa
 
 
 def main():
-    _, result = run()
+    if sys.argv[1:] == ['--task006']:
+        _, result = run(ROOT/'scripts/inspect_crossfile.py', run_group='task006',
+            required_reports=('summary.json','monoscripts.json','mapping.json','appearance.json','local-graph.json','errors.json'))
+    elif not sys.argv[1:]:
+        _, result = run()
+    else:
+        raise SystemExit('Usage: run_inspection.py [--task006]')
     if not result['reports_complete']:
         raise SystemExit(1)
 

@@ -1,27 +1,32 @@
 # Our Adventurer Guild — Visual Enhancement
 
-本项目以 Agent Engineering 能力建设为首要目标：练习证据驱动调查、权限控制、环境隔离及可复核的工程协作。游戏视觉美化为次要目标，也是实践载体。项目仅用于个人学习及私人、非商业使用，不以公开发布或商业化为目标。当前处于 Discovery / EDA。
+本项目以 Agent Engineering 能力建设为首要目标：练习证据驱动调查、权限控制、环境隔离及可复核的工程协作。游戏视觉美化为次要目标，也是实践载体。项目仅用于个人学习及私人、非商业使用，不以公开发布或商业化为目标。
 
 视觉目标是改善角色静态立绘与战斗动态形象，并研究两者的视觉一致性。
 
 - 工作区：`__WORK_VOLUME__\OAG-Workspace`
 - 游戏安装：`__GAME_VOLUME__\Steam\steamapps\common\Our Adventurer Guild`
-- [调查记录、证据与下一步方案](docs/discovery.md)
+- **[当前工程状态与 M1 交接](docs/current-state.md)**：当前结论、证据索引、限制与待决事项；新会话从这里开始。
+- [历史调查记录](docs/discovery.md)：按任务保留当时的结论和授权，不作为当前执行许可。
 - [操作边界](AGENTS.md)
 
 ## 本地环境
 
-使用现有 Python 3.12，通过标准库 `venv` 创建项目 `.venv`。无需激活环境或修改 PowerShell Execution Policy，直接运行：
+2026-12-06 本地复核：CPython 3.12.10（基础解释器 `__TOOLS_VOLUME__\Python\Python312`），项目 `.venv`，UnityPy 1.25.4、Pillow 13.0.0。无需激活环境或修改 PowerShell Execution Policy，直接运行：
 
 ```powershell
 .\.venv\Scripts\python.exe --version
 .\.venv\Scripts\python.exe -m pip --version
 ```
 
-后续获准安装的项目依赖一律安装到 `.venv`，不修改系统 Python 或全局依赖。本轮不安装第三方包。虚拟环境不纳入 Git。
+完整版本见 [运行依赖锁定记录](reports/task005/requirements-lock.txt)。后续安装仍需明确授权，且一律安装到 `.venv`；不修改系统 Python 或全局依赖。虚拟环境不纳入 Git。
 
 ## 当前范围
 
-仅建立本地文档、Git 和隔离环境；尚未进行资源解析、导出、反编译、游戏修改或运行时注入。未经明确授权，不上传远程仓库或向外部服务上传游戏资产、程序集。
+**M0 工程开发已完成；Supervisor 已确认 Closure 001、002 通过。CP003 成功创建且核验通过时，M0 正式关闭生效。M1 尚未启动。** 已完成两个 Unity 资源快照的对象级调查、跨文件脚本关联及 Watchdog 验证。Human 和 Supervisor 已确认 Task 007 原生自定义立绘通过原定 M0 PoC 范围内的游戏内人工验收。
+
+CP003 在 CP002 `4772fbb` 基础上纳入 Task 006、Task 007 及工程状态整理，实际提交身份以 Git 中消息为 `chore: checkpoint M0 deliverables and M1 handover (CP003)` 的提交及执行核验结果为准。原始证据保留。未开展反编译、原始资产导出或运行时注入。历史调查授权不自动延续到 M1；以 [AGENTS.md](AGENTS.md) 和新任务明确授权为准。
+
+[CP003 清单与关闭条件](docs/checkpoint-003.md) 列出已批准的 27 个精确路径、保留本地的输出及 M1 交接条件；提交失败或核验不一致时，M0 不视为正式关闭。
 
 外部许可信息来自人工提供的调查摘要，本轮未联网复核；它们不构成无条件的修改、反编译或分发授权。详见调查记录。
