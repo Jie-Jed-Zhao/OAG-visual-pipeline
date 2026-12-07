@@ -13,8 +13,12 @@
 | Task 007 | 原生自定义立绘已通过原定 M0 PoC 范围内的人工验收 |
 | M0 Closure 001 | 初评为 PASS WITH MINOR REVISIONS；2026-12-07 用户转达 Supervisor 确认已通过 |
 | M0 Closure 002 | 2026-12-07 用户转达 Supervisor 确认 Fresh Session Qualification 已通过 |
-| M0 Closure 003 / CP003 | Supervisor 已批准 27 文件清单，用户已授权提交；CP003 成功创建并通过提交范围及状态核验时，M0 正式关闭生效；失败或不一致时不生效 |
-| M1 | 尚未启动；先确定目标、验收条件及操作授权 |
+| M0 Closure 003 / CP003 | 用户确认 M0 于 2026-12-07 正式关闭；Task 009 只读核对 HEAD 为 `15b8b9e3a7fe364ebec51d771341a09cb82ae7f2`，未重跑历史验收 |
+| Task 008 | 用户在 Task 009 指令中转达 Supervisor Review 通过，无需返工；关键结论见 [M1 共享规范](m1-production.md) |
+| M1 / Task 009 | **CLOSED — PASS；0→1 Feasibility PoC 成功完成**。正式交付 C08 奥拉 v02；Human 明确确认保存、退出、重启、读档及立绘持久性全部 PASS，并转达 Supervisor 最终验收 PASS。已接受的轻微显示限制及历史证据保留。Task 009 于 2026-12-07 关闭，[验收及校准输入](../artifacts/task009/acceptance-and-calibration.md)已准备；首轮历史关闭状态保留，不做 v03。第二名现按 Task 010 明确授权启动。全局 [v0.2 Anime-style Fantasy](m1-production.md)有效；M1 未关闭、未创建新 Checkpoint |
+| M1 / Task 010 | **CLOSED — PASS；1→2 Scaling PoC 完成**。固定 C02 内莉娜，正式交付 v02；Human 确认最终版本保存、重启、读档及持久性全部 PASS，Supervisor 最终 PASS，接受轻微显示适配残差，不再返工。实际复用 v0.2、文字交接、Pillow 处理、版本／证据及验收方法；一次本地定位返工。[结项与校准报告](../artifacts/task010/closure-report.md)。全部历史保留，M1 未关闭、未创建新 Checkpoint，等待 Supervisor 后续指令 |
+| M1 / Task 011 | **Closure Preparation 完成 — Checkpoint 已获批准**。Human 转达 Supervisor 已确认 A01–A06、B01–B06 全部 PASS，A07 工程 Checkpoint 待完成；接受显示残差。内莉娜 v02 三张已审阅截图已逐字节归档，缺口补齐，未重新测试。CP004 精确清单为 60 文件（1 修改、59 新增）。[CP004 提案及精确清单](checkpoint-004.md)。未暂存或提交，M1 未正式关闭 |
+| M1 / Task 012 | **CP004 创建已获授权；M1 等待 Supervisor 最终关闭**。最终 60 路径已获批准；执行前 CP003、空索引、冻结内容与 102 个历史未跟踪路径核对通过。A07 在本地提交及父提交／范围／工作区核验通过后具备完成证据，实际 ID 与结果见 Git 历史及执行报告，不预填。A01–A06、B01–B06 PASS 保持，轻微显示限制保留。[执行条件](checkpoint-004.md) |
 
 ### Task 007 人工验收（R7-F01）
 
@@ -77,10 +81,10 @@ Hair/Face 脚本存在但在 R 没有匹配实例；Portrait UI 相关类的存�
 
 ## 待决事项、技术债与 M1 起点
 
-1. **M0 正式关闭：** Closure 001、002 已获 Supervisor 确认通过；用户已授权按批准清单创建 CP003。成功提交并核验后关闭生效，实际 commit ID 与核验结果由执行汇报及 Git 历史确认，不在提交后另改文档。未授权推送。
-2. **M1 目标选择：** 优先以原生自定义立绘流程为低侵入起点，定义交付与一致性评价标准；目前没有证据证明导入肖像改变战斗形象。不要自动续跑资源调查。
+1. **M0 正式关闭：** CP003 为 `15b8b9e3a7fe364ebec51d771341a09cb82ae7f2`；关闭状态来自用户批准增量，历史清单及验收记录保留。
+2. **M1 已批准路线：** 原生视觉参考为主、可见 UI 信息为辅，Agent 提炼角色说明，经原创立绘生产与轻量后处理走原生导入；共享目标、验收标准及暂定假设见 [M1 共享规范](m1-production.md)。目前没有证据证明导入肖像改变战斗形象，不续跑资源调查。
 3. **若转向外观机制研究：** BardClass_Female 的 R:22136/R:22703 是有结构证据的最小样本；缺失可信自定义序列化结构是主要阻碍。读取 DLL、生成 Type Tree、安装工具或新增输入必须另行明确授权，不能猜测剩余字节含义。
-4. **版本基线：** CP003 在 `4772fbb` 基础上补齐 Task 006/007 和工程状态整理；已批准路径、排除项及核验条件见 [CP003 清单](checkpoint-003.md)。本次授权仅覆盖该 27 文件清单，按精确路径暂存，不使用全目录 staging。
+4. **版本基线：** CP003 在 `4772fbb` 基础上补齐 Task 006/007 和工程状态整理；历史批准路径、排除项及核验条件见 [CP003 清单](checkpoint-003.md)。Task 009 不授权 staging、commit 或 push；工作区新增状态尚未形成新 Checkpoint。
 5. **工具小债：** 固定输出覆盖风险、默认调查报告组历史命名、采样阈值非硬限制、构建依赖未完全锁定。当前仅记录，未改脚本；无需为此引入框架。
 6. **Task 006 图处理（R7-F02）**。Supervisor 先前指出两项待核实的限制。生成的局部关系图与随后对选定层级的遍历可能覆盖不同的节点。简化的图处理逻辑也可能误分类空引用、无效引用和外部引用。两项均为非阻塞技术债，留待后续核实，本次评审修订未复现。
 
