@@ -1,8 +1,14 @@
-# 当前工程状态与 CP005 交接
+# 当前工程状态与 CP006 交接
 
 状态更新于 2026-12-07。本文是当前工程状态入口；[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。任务中的“本轮”“下一步”只在当时有效。本文不授予执行权限。
 
-## 最新状态：CP005 — Native Component Replacement PoC
+## CP006 — Hair_01 Vertical Slice
+
+2026-12-12，Task018–020 完成。用户确认男性原生立绘、模型预览、白色与红色、重载、实战及 A′ 通过。安装文件恢复原始 SHA-256，三个既有具名槽未变，共享自动存档有变化。详见 [Task020](../reports/task020/README.md) 和 [离线验证](../reports/task020/runs/candidate-v2/validation.json)。女性立绘仅有离线证据。
+
+CP006 收录生产脚本与轻量证据。原始及派生图像、资源包、存档、账户绑定的 Task017 依赖和现场日志留在本机。报告中的本地引用需原工作区。部署和恢复脚本依赖本地 Task017 实现。历史付费和安装授权仅适用于对应任务。
+
+## CP005 — Native Component Replacement PoC
 
 2026-12-08 更新。用户确认 M1 已全部验收，CP004 为正式基线。Task013–016 已通过阶段验收，Task017 **CLOSED — PASS**：原生立绘及编辑器动态预览的诊断变化被观察到；用户确认 A′ 双组件恢复，截图已归档。最终只读核验确认安装原始哈希及配套 assets 一致，全部 4 个存档字节未变。
 
