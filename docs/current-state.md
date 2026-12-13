@@ -1,6 +1,12 @@
-# 当前工程状态与 CP006 交接
+# 当前工程状态与 CP007 交接
 
-状态更新于 2026-12-07。本文是当前工程状态入口；[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。任务中的“本轮”“下一步”只在当时有效。本文不授予执行权限。
+状态更新于 2026-12-13。本文是当前工程状态入口；[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。任务中的“本轮”“下一步”只在当时有效。本文不授予执行权限。
+
+## CP007 — Face01 男性五官集成
+
+Task021 已结项。v1 验证虹膜处理，v2 在原网格内调整线稿透明度和眼白 RGB。用户确认五官 1 的立绘、颜色兼容、动态实战和保存重载通过。安装资源已恢复原始哈希，A′ 通过定性核验。见 [结项记录](../reports/task021/README.md)、[资源映射](../reports/task021/mapping.json)及 [v2 验证](../reports/task021/validation-v2.json)。
+
+本地复跑需要 Task013 调查数据、Task017 安装辅助脚本、Task018 图层、Task020 部署提案与原始备份，以及 Task021 本地美术输入。图片、资源副本、逆补丁、存档和现场日志仅留本机。
 
 ## CP006 — Hair_01 Vertical Slice
 
