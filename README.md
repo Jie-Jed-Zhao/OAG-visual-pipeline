@@ -6,7 +6,7 @@
 
 - 工作区：`__WORK_VOLUME__\OAG-Workspace`
 - 游戏安装：`__GAME_VOLUME__\Steam\steamapps\common\Our Adventurer Guild`
-- **[当前工程状态与 M1 交接](docs/current-state.md)**：当前结论、证据索引、限制与待决事项；新会话从这里开始。
+- **[当前工程状态与 CP009 交接](docs/current-state.md)** 汇总 M3 首件验证、证据索引和后续限制。新会话从这里开始。
 - [历史调查记录](docs/discovery.md)：按任务保留当时的结论和授权，不作为当前执行许可。
 - [操作边界](AGENTS.md)
 
