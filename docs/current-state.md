@@ -1,6 +1,30 @@
-# 当前工程状态与 CP012 交接
+# 当前工程状态与 CP013 交接
 
-状态更新于 2026-12-20。本文是当前工程状态入口。[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。下方旧检查点按当时状态保留。本文不授予执行权限。
+状态更新于 2026-12-22。本文是当前工程状态入口。[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。下方旧检查点按当时状态保留。本文不授予执行权限。
+
+## CP013 · 首批通用外观组件及工程质量加固
+
+**M3 IN PROGRESS。当前安装已恢复原版，五项 SHA-256 独立复核一致。** Human 与 Mira 有条件通过 17 件及后续兼容性修正。最终候选在本地 Task040/package，Task041 是该包的部署记录。全局画风和工艺仍待定。见 [CP013 验收、依赖及重新部署](checkpoint-013.md) 和[核验记录](../reports/checkpoint013/evidence.json)。
+
+## Task041 部署保留 · Task042 可靠性整改（以下均为历史）
+
+Task042 期间曾保留 Task041 部署，CP013 已使用其[独立清单](../artifacts/task041/installation/recovery.json)完成原版恢复。见[整改与补充验证](task042.md)和[现场复验卡](task041.md)。旧报告中的安装状态仅代表当时环境。
+
+## Task039 — 面部与胡须校正，仅离线（历史）
+
+Human 已反馈 Task037 攻击及受击正常，并发现静态面部、附着问题。当时安装保留 Task037，CP012 仍冻结。Task039 当时未部署。[工程报告](task039.md) · [绿色现场组合对照](../artifacts/task039/field.png) · [五官对照](../artifacts/task039/final.png)。当时仍待 Human 与 Mira 审阅。
+
+## Task037 — 部署时记录
+
+当时安装为 CP012 加 Task036 最终批次，五项落盘哈希已核对。见[历史现场清单](task037.md)。该清单已不适用于 Task041。
+
+## Task036 — 小批量二次审阅
+
+Task035 外部首检通过 9/17（52.9%）。本次保留九件，另八件返工，等待 Human 与 Mira 二审。[对照](../artifacts/task036/delta.png) · [诊断及复现](task036.md) · [重载核验](../artifacts/task036/audit.json)。CP012 仍为冻结基线，未部署。
+
+## Task035 — 男女通用外观组件小批量试生产
+
+17 件进入离线审阅。见[总览](../artifacts/task035/roster.png)、[批次记录](checkpoint-013.md)及[逆差分与覆盖验证](../artifacts/task035/audit.json)。当时 CP012 仍为冻结基线，安装保持原版。Task035 的逆差分回到 CP012 联合候选，后续实装需独立清单。
 
 ## CP012 — 男女动静态联合首件冻结
 

@@ -22,7 +22,8 @@ def swap(folder,n,reverse=False):
  with contextlib.redirect_stdout(io.StringIO()):
   if reverse:w.replace(backup/n,candidate[n],original[n],'restore29')
   else:w.replace(pkg/n,original[n],candidate[n],'deploy29')
- print('restored' if reverse else 'installed',n,flush=True)
+ try:print('restored' if reverse else 'installed',n,flush=True)
+ except (OSError,ValueError) as exc:w.warn_io('swap progress failed',exc)
 def restore(folder):
  closed();live=state(folder)
  require(all(live[n] in (original[n],candidate[n]) for n in original),'Unknown resource state, stop')

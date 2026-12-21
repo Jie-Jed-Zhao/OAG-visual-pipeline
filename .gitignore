@@ -13,6 +13,31 @@ dist/
 .env
 .env.local
 
+# Local game files, save/cloud snapshots and derived art. Keep reports and scripts visible.
+/artifacts/**/save-backup/
+/artifacts/**/install-backup/
+/artifacts/**/installation/original/
+/artifacts/**/*.save
+/artifacts/**/*.assets
+/artifacts/**/*.resS
+/artifacts/**/*.resource
+/artifacts/**/*.dll
+/artifacts/**/*.undo
+/artifacts/gemini-image-poc/*.png
+/artifacts/task01[4-9]*/**/*.png
+!/artifacts/task017/A-prime.png
+/artifacts/task02[0-2]*/**/*.png
+/artifacts/task021/candidate-v2/inverse-*.json
+/artifacts/task022/inverse-original.json
+/artifacts/task042/**/*.png
+/artifacts/task042/*/*/build.json
+/artifacts/task042/*/*/review.json
+/artifacts/task042/*/*/combat.json
+/artifacts/task042/*/*/undo-check.json
+/artifacts/task042/restore-*/restore29-*.json
+/artifacts/task017/recovery-api-test/target
+/artifacts/task017/recovery-api-test/backup
+
 # Private archive. Keep local evidence, game data and credentials out of Git.
 /artifacts/
 /reports/

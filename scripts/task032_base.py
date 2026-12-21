@@ -7,7 +7,7 @@ code=(here/'task024_assemble.py').read_text('utf-8-sig').split('results={};panel
 code=code.replace('artifacts/task024\'','artifacts/task032\'').replace("save=folder/'111.save';before=digest(save)","")
 code=code.replace("d=dict(roster(files))[636]","d=read('artifacts/task024/evidence.json')['appearance']")
 exec(code)
-(out/'.gitignore').write_text('*\n')
+if not (out/'.gitignore').exists():(out/'.gitignore').write_text('*\n')
 cp=root/'artifacts/task030/package';parent=read('reports/checkpoint011/evidence.json')
 orig=streams.copy()
 def use(folder):
