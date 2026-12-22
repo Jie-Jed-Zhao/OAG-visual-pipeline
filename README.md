@@ -6,7 +6,7 @@
 
 - 工作区：`__WORK_VOLUME__\OAG-Workspace`
 - 游戏安装：`__GAME_VOLUME__\Steam\steamapps\common\Our Adventurer Guild`
-- **[当前工程状态与 CP013 交接](docs/current-state.md)** 汇总 M3 首批通用外观组件有条件验收、原版恢复、复现入口及后续限制。新会话从这里开始。
+- **[当前工程状态与 CP014 交接](docs/current-state.md)** 汇总 M3 职业装备首件联合验收、原版恢复、复核入口及后续限制。新会话从这里开始。
 - [历史调查记录](docs/discovery.md)：按任务保留当时的结论和授权，不作为当前执行许可。
 - [操作边界](AGENTS.md)
 

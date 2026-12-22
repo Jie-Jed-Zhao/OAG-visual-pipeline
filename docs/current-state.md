@@ -1,8 +1,14 @@
-# 当前工程状态与 CP013 交接
+# 当前工程状态与 CP014 交接
 
 状态更新于 2026-12-22。本文是当前工程状态入口。[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。下方旧检查点按当时状态保留。本文不授予执行权限。
 
-## CP013 · 首批通用外观组件及工程质量加固
+## CP014 · 职业装备首件联合验收
+
+**M3 进行中。当前安装为原版 A，独立回读 5/5 匹配。** CP014 冻结 CP013 基础上的男性 Archer v2 和女性 Mage v1，联合候选 C 保留在本地 Task045/package。Human 已在测试范围内通过，Human 与 Mira 已审阅 Task043–046。见 [CP014 交接、部署限制与延期事项](checkpoint-014.md)和[冻结证据](../reports/checkpoint014/evidence.json)。
+
+下一阶段计划职业装备小批量试生产，策略待 Human 与 Mira 决定。当前存档集合与 Task045 首次构建时不同，旧部署入口的校验会拒绝直接重放。以下及 Task043–046 记录中的安装状态、待验说明与操作授权均限于当时时点。
+
+## CP013 · 首批通用外观组件及工程质量加固（历史）
 
 **M3 IN PROGRESS。当前安装已恢复原版，五项 SHA-256 独立复核一致。** Human 与 Mira 有条件通过 17 件及后续兼容性修正。最终候选在本地 Task040/package，Task041 是该包的部署记录。全局画风和工艺仍待定。见 [CP013 验收、依赖及重新部署](checkpoint-013.md) 和[核验记录](../reports/checkpoint013/evidence.json)。
 
