@@ -1,8 +1,14 @@
-# 当前工程状态与 CP014 交接
+# 当前工程状态与 CP015 交接
 
-状态更新于 2026-12-22。本文是当前工程状态入口。[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。下方旧检查点按当时状态保留。本文不授予执行权限。
+状态更新于 2026-12-24。本文是当前工程状态入口。[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。下方旧检查点按当时状态保留。本文不授予执行权限。
 
-## CP014 · 职业装备首件联合验收
+## CP015 · 通用外观第二批
+
+M3-3 进行中。正式工程基线 CP015，后续生产父包为本地 `artifacts/task048/r2/package/`。安装保持原版 A。先读 [CP015 交接](checkpoint-015.md)、[冻结证据](../reports/checkpoint015/evidence.json)和[实机及恢复结论](task049-stage-b.md)。Task047–049 各阶段的待审和部署状态仅代表当时。
+
+第二批离线 17/17，累计 42/98 个静态槽，实机有条件通过。人工接受带 MB09 远颊缝隙冻结，后续必须修正。建议下一批完成剩余男女各六款五官并修 MB09，须另获任务授权。
+
+## CP014 · 职业装备首件联合验收（历史）
 
 **M3 进行中。当前安装为原版 A，独立回读 5/5 匹配。** CP014 冻结 CP013 基础上的男性 Archer v2 和女性 Mage v1，联合候选 C 保留在本地 Task045/package。Human 已在测试范围内通过，Human 与 Mira 已审阅 Task043–046。见 [CP014 交接、部署限制与延期事项](checkpoint-014.md)和[冻结证据](../reports/checkpoint014/evidence.json)。
 
