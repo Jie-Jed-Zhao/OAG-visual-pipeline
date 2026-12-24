@@ -3,3 +3,7 @@ reports/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 # CP015 reports bind the original bytes of these scripts and the Stage A guide.
 scripts/task04[789]_*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 docs/task049.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# CP016 historical SHA-256 bindings
+scripts/task05[0-4]_*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task05[34].md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

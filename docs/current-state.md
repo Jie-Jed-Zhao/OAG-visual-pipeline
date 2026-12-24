@@ -1,8 +1,14 @@
-# 当前工程状态与 CP015 交接
+# 当前工程状态与 CP016 交接
 
 状态更新于 2026-12-24。本文是当前工程状态入口。[Discovery](discovery.md) 保留历史叙述，[AGENTS.md](../AGENTS.md) 规定长期边界。下方旧检查点按当时状态保留。本文不授予执行权限。
 
-## CP015 · 通用外观第二批
+## CP016 · 通用五官完成
+
+M3-3 正式基线 CP016。唯一选定父包为本地 `artifacts/task052/r2/package/`，安装为原版 A。先读 [CP016 交接](checkpoint-016.md)和[冻结证据](../reports/checkpoint016/evidence.json)。只读复核用 `.\.venv\Scripts\python.exe -B scripts/checkpoint016_verify.py`。
+
+通用五官 28/28，总计 54/98。MB09 和女性鼻部实机通过。F13、F14 均选实验条件 A，保留共享，男性眼鼻局部交叠按人工偏好接受，五官整改关闭。后续建议先发型 37，再胡须 7。历史任务待审、待修和部署状态均以本次决定为准。后续工作另需授权。
+
+## CP015 · 通用外观第二批（历史）
 
 M3-3 进行中。正式工程基线 CP015，后续生产父包为本地 `artifacts/task048/r2/package/`。安装保持原版 A。先读 [CP015 交接](checkpoint-015.md)、[冻结证据](../reports/checkpoint015/evidence.json)和[实机及恢复结论](task049-stage-b.md)。Task047–049 各阶段的待审和部署状态仅代表当时。
 
