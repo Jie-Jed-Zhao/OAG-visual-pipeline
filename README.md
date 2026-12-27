@@ -6,7 +6,7 @@
 
 - 工作区：`__WORK_VOLUME__\OAG-Workspace`
 - 游戏安装：`__GAME_VOLUME__\Steam\steamapps\common\Our Adventurer Guild`
-- **[当前工程状态与 CP017 交接](docs/current-state.md)** 汇总 M3 阶段进度和原版恢复结果。新会话先读此页，再查阅[通用外观生产冻结与复核入口](docs/checkpoint-017.md)。
+- **[当前工程状态与 CP018 交接](docs/current-state.md)** 汇总 M3 阶段进度和原版恢复结果。新会话先读此页，再查阅[通用外观与职业美术联合冻结及复核入口](docs/checkpoint-018.md)。
 - [历史调查记录](docs/discovery.md)：按任务保留当时的结论和授权，不作为当前执行许可。
 - [操作边界](AGENTS.md)
 

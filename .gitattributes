@@ -12,3 +12,43 @@ docs/task05[34].md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,c
 scripts/task05[5-9]_*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 scripts/task06[0-9]_*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 scripts/task07[01]_*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# CP018 reference documents and tools. The manifests hash original bytes, including mixed endings.
+docs/class-art-production-guide.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task072.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task073.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task074-r1.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task074.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task075.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task076.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task077.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/checkpoint018_lineage.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/checkpoint018_verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task072_inventory.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task073.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task073_art.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task074.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task074r1.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task075.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task075_art.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task075_replay.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task076.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task076_art.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task076_replay.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task076_review.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task076_weapons.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task077_assets.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task077_base.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task077_evidence.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task077_install.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task077_swap.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task077_trial.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/checkpoint017_verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Existing helpers newly checked by the 073/076/077 manifests. Match their recorded worktree bytes.
+scripts/task017_installation.py -text
+scripts/task024_assemble.py -text
+scripts/task026.py -text
+scripts/task044_art.py -text
+scripts/task028_design.py text eol=crlf
+scripts/task032_base.py text eol=crlf
