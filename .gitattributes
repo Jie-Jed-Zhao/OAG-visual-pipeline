@@ -52,3 +52,45 @@ scripts/task026.py -text
 scripts/task044_art.py -text
 scripts/task028_design.py text eol=crlf
 scripts/task032_base.py text eol=crlf
+
+# CP019 exact source and guide bytes, including historical mixed endings.
+# Six recorded LF + CRLF endings include a final blank line. Preserve their manifest hashes.
+docs/checkpoint-019.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task078.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task079.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task080.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task081.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/task082.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/checkpoint019_verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_assembly.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_components.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_containers.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_coverage.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_display.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_inventory.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_review.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+scripts/task078_validate.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task079_art.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+scripts/task079_package.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+scripts/task079_reference.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task079_review.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task079_status.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task079_verify.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+scripts/task080_art.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task080_review.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task080_study.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task081_handoff.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task081_package.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task081_review.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task081_status.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task081_verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_base.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_build.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_daryl.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_elan.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_fields.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_gallery.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_misasa.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_review.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_selene.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/task082_verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

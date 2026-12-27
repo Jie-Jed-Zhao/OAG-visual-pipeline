@@ -6,7 +6,7 @@
 
 - 工作区：`__WORK_VOLUME__\OAG-Workspace`
 - 游戏安装：`__GAME_VOLUME__\Steam\steamapps\common\Our Adventurer Guild`
-- **[当前工程状态与 CP018 交接](docs/current-state.md)** 汇总 M3 阶段进度和原版恢复结果。新会话先读此页，再查阅[通用外观与职业美术联合冻结及复核入口](docs/checkpoint-018.md)。
+- **[当前工程状态与 CP019 交接](docs/current-state.md)**　M3 角色美术已本地冻结，安装已恢复原版 A。后续生产仅使用 Task082 六文件包。见[冻结范围、恢复证据与只读复核](docs/checkpoint-019.md)。
 - [历史调查记录](docs/discovery.md)：按任务保留当时的结论和授权，不作为当前执行许可。
 - [操作边界](AGENTS.md)
 
