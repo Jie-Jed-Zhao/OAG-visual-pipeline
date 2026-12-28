@@ -1,12 +1,18 @@
 # Our Adventurer Guild — Visual Enhancement
 
+> **私人脱敏归档 · CP001–CP020**
+>
+> 本副本保留各次提交的说明、顺序和时间，供回顾工程设计和协作过程使用。作者身份已匿名化。
+> 原始证据、图片和游戏资源留在本机，历史文档中指向 `reports/` 和 `artifacts/` 的路径只供对照原库。文中记录的提交 ID 和校验值也属于原库。
+> 代码里的 `__WORK_VOLUME__`、`__GAME_VOLUME__` 和 `__TOOLS_VOLUME__` 代表已隐去的卷。此副本缺少运行依赖和恢复材料，请勿用它部署、回滚或校验游戏。
+
 本项目以 Agent Engineering 能力建设为首要目标：练习证据驱动调查、权限控制、环境隔离及可复核的工程协作。游戏视觉美化为次要目标，也是实践载体。项目仅用于个人学习及私人、非商业使用，不以公开发布或商业化为目标。
 
 视觉目标是改善角色静态立绘与战斗动态形象，并研究两者的视觉一致性。
 
 - 工作区：`__WORK_VOLUME__\OAG-Workspace`
 - 游戏安装：`__GAME_VOLUME__\Steam\steamapps\common\Our Adventurer Guild`
-- **[当前工程状态与 CP019 交接](docs/current-state.md)**　M3 角色美术已本地冻结，安装已恢复原版 A。后续生产仅使用 Task082 六文件包。见[冻结范围、恢复证据与只读复核](docs/checkpoint-019.md)。
+- **[当前工程状态与 CP020 交接](docs/current-state.md)**　M4 选定 Task087 r01 私人便携包，实机装卸往返通过，冻结时为原版 A。见[使用、复核与维护交接](docs/checkpoint-020.md)。[CP019 美术生产基线](docs/checkpoint-019.md)仍以 Task082 为唯一后续生产父包。
 - [历史调查记录](docs/discovery.md)：按任务保留当时的结论和授权，不作为当前执行许可。
 - [操作边界](AGENTS.md)
 
@@ -21,7 +27,7 @@
 
 完整版本见 [运行依赖锁定记录](reports/task005/requirements-lock.txt)。后续安装仍需明确授权，且一律安装到 `.venv`；不修改系统 Python 或全局依赖。虚拟环境不纳入 Git。
 
-## 当前范围
+## M0 当时的范围与关闭记录
 
 **M0 工程开发已完成；Supervisor 已确认 Closure 001、002 通过。CP003 成功创建且核验通过时，M0 正式关闭生效。M1 尚未启动。** 已完成两个 Unity 资源快照的对象级调查、跨文件脚本关联及 Watchdog 验证。Human 和 Supervisor 已确认 Task 007 原生自定义立绘通过原定 M0 PoC 范围内的游戏内人工验收。
 
