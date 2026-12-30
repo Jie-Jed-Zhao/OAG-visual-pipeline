@@ -1,0 +1,89 @@
+{
+  "utc": "2026-12-27T12:38:26.404726+00:00",
+  "task": "083",
+  "target": "CP019",
+  "status": "READY_FOR_HUMAN_DECISION",
+  "current": "CP018",
+  "head": "3b1787b7365a70cb5a320069c6beac8d20441baa",
+  "created": false,
+  "freezeAuthorized": false,
+  "gitWritten": false,
+  "candidate": {
+    "path": "artifacts/task082/package/",
+    "identity": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+    "fileCount": 6,
+    "offline": "OFFLINE_VERIFIED",
+    "verification": {
+      "path": "reports/task082/verification.json",
+      "sha256": "f82888c9f018e2bbc7fe4d40106c2adba311569183791a138b5850d21baa4aa0"
+    },
+    "people": 5,
+    "portraits": 6,
+    "alissa": "Task081 B 原压缩数据保留",
+    "sourceControls": {
+      "path": "reports/task083/source.json",
+      "sha256": "30df0f442bbe3b8e591a91d503266a7a187b53a6a13900b0c577d8afe7901cc8"
+    }
+  },
+  "engineeringRecovery": {
+    "fromIdentity": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+    "order": [
+      "Task082 → Task081",
+      "Task081 → Task076 / CP018"
+    ],
+    "steps": [
+      {
+        "identity": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+        "records": 140700,
+        "changedBytes": 1059073,
+        "delta": "586a8429396a6bf3244a75fed0e7c75226360544d7f688e48b86a6b148249e41"
+      },
+      {
+        "identity": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+        "records": 24057,
+        "changedBytes": 179617,
+        "delta": "fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec"
+      }
+    ],
+    "verifiedEvidence": {
+      "path": "reports/task083/evidence.json",
+      "sha256": "437cf357626627bba02d1decec90bf7a3bc9ed6d17ca7f7684790feac0bff552"
+    },
+    "usedForInstallation": false
+  },
+  "installation": {
+    "status": "ORIGINAL_A_VERIFIED",
+    "identity": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+    "installed": 6,
+    "independentOriginals": 6,
+    "recoverySource": "Task069 resources.assets + Task029 其余五件",
+    "manifest": {
+      "path": "artifacts/task083/recovery.json",
+      "sha256": "7c9d5fe3ec3b71a983d57088c4eedb49941758a2e90ea9fe2031876981782e98"
+    },
+    "fromDeployment": "deploy-83b952095480430890e72497fbd7f4c2",
+    "restore": "restore-5c2efe039efe4e5884f0c154de5441d7",
+    "savesUnchanged": true,
+    "pending": [],
+    "stageB": {
+      "path": "reports/task083/stageB.json",
+      "sha256": "99e43d194f80fbc9cf30f386c10949a2440d8a7e10c635b3f96432a27f9f371a"
+    }
+  },
+  "human": {
+    "acceptance": {
+      "path": "reports/task083/runtime-acceptance.json",
+      "sha256": "5db07616d0b7c13493f10f4adcbd9cbaa211cec07456880033a84333a6b28297"
+    },
+    "verdict": "ACCEPTED",
+    "scope": "代表性实机验收，接受当前美术效果",
+    "observation": "立绘偏糊，整体优于原版。当前阶段不再返工。"
+  },
+  "limits": [
+    "没有逐人、逐界面或逐形态实机清单，未证实所有状态均已触发。",
+    "达瑞尔和弥砂莎在 AA 中的对应资源优先级未知。",
+    "清晰度根因未证实，本轮未追加调查或改画。"
+  ],
+  "blockersWithinScope": [],
+  "next": "Mira 独立复核后，由 Human 另行决定是否授权本地冻结 CP019。"
+}

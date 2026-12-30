@@ -1,0 +1,573 @@
+{
+ "parent": {
+  "sharedassets1.assets": "5f25fff517c46f49afdf148d87dbe66ca01de7916be68ff1da58810e824bad3a",
+  "sharedassets1.assets.resS": "9d105b1cdd572c216a5c28a8d6da941c49c518efb1bff72fa27cac694aa19cd9",
+  "sharedassets2.assets": "6e3774dbbd5ae0b1a41c521dc51081a2ff48bc12a31c90d1a8c0f34b2114a99e",
+  "sharedassets2.assets.resS": "69d812ebf8c3227d7c96f33b93b9d451aa22c594538ca2afbe93a741141fe0ed",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "mapping": {
+  "MF04": [
+   "S1:1764",
+   "S1:1646",
+   "S1:1992",
+   "S1:1818",
+   "S1:2409"
+  ],
+  "MF07": [
+   "S2:1376",
+   "S2:2267",
+   "S2:1731",
+   "S2:1854",
+   "S2:1302"
+  ],
+  "MF09": [
+   "S2:1492",
+   "S2:1603",
+   "S2:2085",
+   "S2:2250"
+  ],
+  "FF04": [
+   "S1:2087",
+   "S1:2010",
+   "S1:1895",
+   "S1:2300",
+   "S1:2313"
+  ],
+  "FF07": [
+   "S2:2186",
+   "S2:1393",
+   "S2:1263",
+   "S2:1833",
+   "S2:1648"
+  ],
+  "MB07": [
+   "S2:1279"
+  ],
+  "MB08": [
+   "S2:1900"
+  ]
+ },
+ "records": {
+  "S1:1646": {
+   "file": "S1",
+   "name": "Face04_Male_EyeWhiteBase",
+   "texture": 63,
+   "atlas": 43864,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -531,
+    -730
+   ],
+   "bbox": [
+    543,
+    489,
+    694,
+    517
+   ]
+  },
+  "S1:1764": {
+   "file": "S1",
+   "name": "Face04_Male_BrowColor",
+   "texture": 63,
+   "atlas": 43864,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -520,
+    -797
+   ],
+   "bbox": [
+    533,
+    466,
+    694,
+    491
+   ]
+  },
+  "S1:1818": {
+   "file": "S1",
+   "name": "Face04_MalePortrait_Base",
+   "texture": 63,
+   "atlas": 43864,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -520,
+    -550
+   ],
+   "bbox": [
+    533,
+    466,
+    699,
+    609
+   ]
+  },
+  "S1:1895": {
+   "file": "S1",
+   "name": "Face04_Female_EyeColor",
+   "texture": 57,
+   "atlas": 43863,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -530,
+    -641
+   ],
+   "bbox": [
+    542,
+    508,
+    676,
+    550
+   ]
+  },
+  "S1:1992": {
+   "file": "S1",
+   "name": "Face04_Male_EyeColor",
+   "texture": 63,
+   "atlas": 43864,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -548,
+    -686
+   ],
+   "bbox": [
+    560,
+    489,
+    682,
+    517
+   ]
+  },
+  "S1:2010": {
+   "file": "S1",
+   "name": "Face04_Female_EyeWhiteBase",
+   "texture": 57,
+   "atlas": 43863,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -517,
+    -698
+   ],
+   "bbox": [
+    529,
+    508,
+    685,
+    550
+   ]
+  },
+  "S1:2087": {
+   "file": "S1",
+   "name": "Face04_Female_BrowColor",
+   "texture": 57,
+   "atlas": 43863,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -507,
+    -785
+   ],
+   "bbox": [
+    520,
+    478,
+    685,
+    503
+   ]
+  },
+  "S1:2300": {
+   "file": "S1",
+   "name": "Face04_FemalePortrait_Base",
+   "texture": 57,
+   "atlas": 43863,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -507,
+    -513
+   ],
+   "bbox": [
+    519,
+    478,
+    690,
+    620
+   ]
+  },
+  "S1:2313": {
+   "file": "S1",
+   "name": "Face04_Female_EyeGlow",
+   "texture": 57,
+   "atlas": 43863,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -537,
+    -434
+   ],
+   "bbox": [
+    550,
+    516,
+    670,
+    541
+   ]
+  },
+  "S1:2409": {
+   "file": "S1",
+   "name": "Face04_Male_EyeGlow",
+   "texture": 63,
+   "atlas": 43864,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -554,
+    -488
+   ],
+   "bbox": [
+    566,
+    492,
+    677,
+    513
+   ]
+  },
+  "S2:1263": {
+   "file": "S2",
+   "name": "Face07_Female_EyeColor",
+   "texture": 135,
+   "atlas": 7027,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -532,
+    -607
+   ],
+   "bbox": [
+    544,
+    500,
+    674,
+    553
+   ]
+  },
+  "S2:1279": {
+   "file": "S2",
+   "name": "Beard07_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -165,
+    -446
+   ],
+   "bbox": [
+    370,
+    392,
+    578,
+    576
+   ]
+  },
+  "S2:1302": {
+   "file": "S2",
+   "name": "Face07_MalePortrait_EyeGlow",
+   "texture": 100,
+   "atlas": 7028,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -556,
+    -413
+   ],
+   "bbox": [
+    569,
+    490,
+    675,
+    513
+   ]
+  },
+  "S2:1376": {
+   "file": "S2",
+   "name": "Face07_Male_BrowColor",
+   "texture": 100,
+   "atlas": 7028,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -520,
+    -795
+   ],
+   "bbox": [
+    533,
+    449,
+    694,
+    492
+   ]
+  },
+  "S2:1393": {
+   "file": "S2",
+   "name": "Face07_Female_EyeWhiteBase",
+   "texture": 135,
+   "atlas": 7027,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -515,
+    -676
+   ],
+   "bbox": [
+    527,
+    499,
+    685,
+    553
+   ]
+  },
+  "S2:1492": {
+   "file": "S2",
+   "name": "Face09_Male_EyeWhiteBase",
+   "texture": 124,
+   "atlas": 7032,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -531,
+    -765
+   ],
+   "bbox": [
+    543,
+    485,
+    693,
+    522
+   ]
+  },
+  "S2:1603": {
+   "file": "S2",
+   "name": "Face09_Male_EyeColor",
+   "texture": 124,
+   "atlas": 7032,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -548,
+    -712
+   ],
+   "bbox": [
+    561,
+    486,
+    681,
+    522
+   ]
+  },
+  "S2:1648": {
+   "file": "S2",
+   "name": "Face07_FemalePortrait_EyeGlow",
+   "texture": 135,
+   "atlas": 7027,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -539,
+    -370
+   ],
+   "bbox": [
+    551,
+    511,
+    668,
+    541
+   ]
+  },
+  "S2:1731": {
+   "file": "S2",
+   "name": "Face07_Male_EyeColor",
+   "texture": 100,
+   "atlas": 7028,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -551,
+    -649
+   ],
+   "bbox": [
+    563,
+    481,
+    680,
+    522
+   ]
+  },
+  "S2:1833": {
+   "file": "S2",
+   "name": "Face07_FemalePortrait_Base",
+   "texture": 135,
+   "atlas": 7027,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -505,
+    -457
+   ],
+   "bbox": [
+    518,
+    470,
+    690,
+    634
+   ]
+  },
+  "S2:1854": {
+   "file": "S2",
+   "name": "Face07_MalePortrait_Base",
+   "texture": 100,
+   "atlas": 7028,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -520,
+    -492
+   ],
+   "bbox": [
+    533,
+    449,
+    698,
+    623
+   ]
+  },
+  "S2:1900": {
+   "file": "S2",
+   "name": "Beard08_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -374,
+    40
+   ],
+   "bbox": [
+    376,
+    425,
+    579,
+    584
+   ]
+  },
+  "S2:2085": {
+   "file": "S2",
+   "name": "Face09_MalePortrait_Base",
+   "texture": 124,
+   "atlas": 7032,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -520,
+    -573
+   ],
+   "bbox": [
+    533,
+    459,
+    698,
+    609
+   ]
+  },
+  "S2:2186": {
+   "file": "S2",
+   "name": "Face07_Female_BrowColor",
+   "texture": 135,
+   "atlas": 7027,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -507,
+    -774
+   ],
+   "bbox": [
+    520,
+    470,
+    685,
+    513
+   ]
+  },
+  "S2:2250": {
+   "file": "S2",
+   "name": "Face09_MalePortrait_EyeGlow",
+   "texture": 124,
+   "atlas": 7032,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -555,
+    -502
+   ],
+   "bbox": [
+    567,
+    493,
+    676,
+    515
+   ]
+  },
+  "S2:2267": {
+   "file": "S2",
+   "name": "Face07_Male_EyeWhiteBase",
+   "texture": 100,
+   "atlas": 7028,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -531,
+    -707
+   ],
+   "bbox": [
+    543,
+    479,
+    693,
+    522
+   ]
+  }
+ }
+}

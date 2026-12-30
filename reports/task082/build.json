@@ -1,0 +1,18 @@
+{
+ "identity": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+ "parent": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+ "files": {
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets2.assets.resS": "61659825b78c45cc3940a963aaf3d7021aa269a0b727a8b76c12342f1dbc5518"
+ },
+ "allowlistSHA256": "f4e89b844d61d3a635224efbcdafcc55757a030017dd52cc941ffcfbb592dda7",
+ "deltaSHA256": "586a8429396a6bf3244a75fed0e7c75226360544d7f688e48b86a6b148249e41",
+ "deltaBytes": 1487447,
+ "changedBlocks": 140700,
+ "changedBytes": 1059073,
+ "state": "AWAITING_DISK_VERIFICATION"
+}

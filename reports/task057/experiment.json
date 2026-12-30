@@ -1,0 +1,937 @@
+{
+ "对照": {
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "1c1fad687addf0cb1d46cdf8982dcd0b1adeddff7a0ba39bb7c11c23e3a6e629",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "fa25c81bde191089573b402f988b621b110b175cb955a7ec9495b39fec9c6c76",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "材质": "056 C",
+ "色值": {
+  "W": [
+   255,
+   255,
+   255
+  ],
+  "K": [
+   61,
+   48,
+   77
+  ],
+  "G": [
+   251,
+   221,
+   154
+  ]
+ },
+ "数据": {
+  "MH03-A": {
+   "总面积": 105335,
+   "前发": 38614,
+   "可见后发": 66721,
+   "顶部": 298,
+   "横截发量": {
+    "450": 305,
+    "550": 210,
+    "650": 333
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 4,
+     "首块之外": 2
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S1:1732",
+     "atlas": 43865,
+     "bbox": [
+      387,
+      322,
+      562,
+      478
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:2287",
+     "atlas": 43865,
+     "bbox": [
+      357,
+      274,
+      626,
+      479
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:2420",
+     "atlas": 43865,
+     "bbox": [
+      297,
+      297,
+      611,
+      414
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:1779",
+     "atlas": 43865,
+     "bbox": [
+      220,
+      231,
+      656,
+      849
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH03-A-0.png": "19d39f3b6fb6a26494eac6bafbbcc00def485eaa376a7df45d6d7ae8328cf95c",
+    "layers/MH03-A-1.png": "2c949d4f220a16086efd9c12d880fea28a77056c4fe89e31ee6bc7976b63fccc",
+    "layers/MH03-A-2.png": "b6c8b2adcf184f03332a84a6966643c8416570d6c8f4617b8d97273c4f13274b",
+    "layers/MH03-A-3.png": "3556811a9805b1cc20696875699d5a31ba05a51ad2c3148c1dd7fadf7093306e",
+    "samples/MH03-A-W.png": "0cfa48c38273a45a1a6e4586346b0b9182f1427c359958b4d7d9b3a74bc3567b",
+    "samples/MH03-A-K.png": "5de5fbf567c44d04dad1db99a96da32140a8b619ed1c4762ab487780f97df9b0",
+    "samples/MH03-A-G.png": "898df94206e02ce276c86e4ba7afa8d4e3ad14fea124cdf33778ae38efd024b6"
+   },
+   "state": "RENDERED"
+  },
+  "MH03-B": {
+   "总面积": 105335,
+   "前发": 38614,
+   "可见后发": 66721,
+   "顶部": 298,
+   "横截发量": {
+    "450": 305,
+    "550": 210,
+    "650": 333
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 4,
+     "首块之外": 2
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S1:1732",
+     "atlas": 43865,
+     "bbox": [
+      387,
+      322,
+      562,
+      478
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:2287",
+     "atlas": 43865,
+     "bbox": [
+      357,
+      274,
+      626,
+      479
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:2420",
+     "atlas": 43865,
+     "bbox": [
+      297,
+      297,
+      611,
+      414
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:1779",
+     "atlas": 43865,
+     "bbox": [
+      220,
+      231,
+      656,
+      849
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH03-B-0.png": "19d39f3b6fb6a26494eac6bafbbcc00def485eaa376a7df45d6d7ae8328cf95c",
+    "layers/MH03-B-1.png": "fdb2f27daa3ba0cf49672922d8983d58e34b5f2905109295b5917961a2507ab3",
+    "layers/MH03-B-2.png": "b6c8b2adcf184f03332a84a6966643c8416570d6c8f4617b8d97273c4f13274b",
+    "layers/MH03-B-3.png": "c105a43b4a205d43b933779062efd08fb4db8b28f3c42125bd9a2d6f17020ecf",
+    "samples/MH03-B-W.png": "3e9ec0bde6a2fcc981111805889dfc4c4d825f18d81497dff7f0872c9b47fd89",
+    "samples/MH03-B-K.png": "4b5ddcc0f8f41386d98275cff9ddc53bd5c9c28409a41e17d79b6d4ea19fb7a5",
+    "samples/MH03-B-G.png": "8608cf896379c8620793d2b0f241be8e25c326746d965a37b13fcf68ee23a491"
+   },
+   "state": "RENDERED"
+  },
+  "MH03-C": {
+   "总面积": 84394,
+   "前发": 38614,
+   "可见后发": 45780,
+   "顶部": 309,
+   "横截发量": {
+    "450": 290,
+    "550": 147,
+    "650": 235
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S1:1732",
+     "atlas": 43865,
+     "bbox": [
+      387,
+      322,
+      562,
+      478
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:2287",
+     "atlas": 43865,
+     "bbox": [
+      357,
+      274,
+      626,
+      479
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:2420",
+     "atlas": 43865,
+     "bbox": [
+      337,
+      305,
+      610,
+      414
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:1779",
+     "atlas": 43865,
+     "bbox": [
+      267,
+      240,
+      626,
+      691
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH03-C-0.png": "19d39f3b6fb6a26494eac6bafbbcc00def485eaa376a7df45d6d7ae8328cf95c",
+    "layers/MH03-C-1.png": "fdb2f27daa3ba0cf49672922d8983d58e34b5f2905109295b5917961a2507ab3",
+    "layers/MH03-C-2.png": "4cfe1c2f6ac58a5d106d57f9ca036ca65e5523c15b7bdfeed13ed2d42851746f",
+    "layers/MH03-C-3.png": "ec7a2fbf74241b8a7c2b82fb3b3dccf905e25817d03d55c5498b4f2afd9fa64f",
+    "samples/MH03-C-W.png": "27919223a54156112649485842bb718504b9af91adfb2ff65b72e3bdbe41390f",
+    "samples/MH03-C-K.png": "9683ad146984e0a381eb6a1f9fa3979775f1befed37e153251af00dc3d5abedf",
+    "samples/MH03-C-G.png": "3c5c600d831752475caf149ab2c96d31c18961de805f7fd1a02fe8d0ff03016c",
+    "mixed/MH03-C-1.png": "40b4d23ed6ad69593df40151c3d4c2497b1d73a6699134da65ed86f8f05630aa",
+    "mixed/MH03-C-13.png": "79d2654020fe07f42d7e2cad77e955d6badf1ce22a6b0cee15ffcca9e321373e",
+    "mixed/MH03-C-14.png": "33efe5cfae1f51db39d76e8f5edc696a3600f3a4461986f02b41e2c025b4c8d6"
+   },
+   "state": "RENDERED"
+  },
+  "MH03-D": {
+   "总面积": 58098,
+   "前发": 38779,
+   "可见后发": 19319,
+   "顶部": 321,
+   "横截发量": {
+    "450": 199,
+    "550": 79,
+    "650": 143
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 1
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S1:1732",
+     "atlas": 43865,
+     "bbox": [
+      352,
+      289,
+      558,
+      478
+     ],
+     "outsideMesh": 67,
+     "outsideRect": 67
+    },
+    {
+     "id": "S1:2287",
+     "atlas": 43865,
+     "bbox": [
+      349,
+      250,
+      584,
+      471
+     ],
+     "outsideMesh": 2315,
+     "outsideRect": 2434
+    },
+    {
+     "id": "S1:2420",
+     "atlas": 43865,
+     "bbox": [
+      354,
+      327,
+      578,
+      342
+     ],
+     "outsideMesh": 46,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:1779",
+     "atlas": 43865,
+     "bbox": [
+      281,
+      259,
+      606,
+      687
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH03-D-0.png": "699636f41a68c1ca4b0fe42a39f4e931a63b2f91b5d3ac5571a50912bde5cf45",
+    "layers/MH03-D-1.png": "5fb8b1b9d5e054f22b40fcd6b7da6d9fb85e84ccc5837abc5f00ba698ece3a4a",
+    "layers/MH03-D-2.png": "360b51047e047c4dc5318ae6ffb84836b9ceb70c4e2b36893968fd352d7fd22c",
+    "layers/MH03-D-3.png": "867ecb3e76952ec3d8f6ea31412f8bd26dddbbb4b73cdce7a96ad9d59cb906c1",
+    "samples/MH03-D-W.png": "0df96d6ce1e7474d3660de70df8d45a83ec0c0a6c3e030ad24179912b9d5814e",
+    "samples/MH03-D-K.png": "d0318f446faa9e7a5d7cbc74cad3387d95ac2e19674aadac0495d08e25a3762d",
+    "samples/MH03-D-G.png": "f2215386212a13dfd67e50aaf2053c0e2a7a8192cc9f03e7c999f99e5a0ffd5d",
+    "mixed/MH03-D-1.png": "28ef7901188e9398a8443aa406a5f518036dd3aefbcf9f8cff6dcf5425a3d804",
+    "mixed/MH03-D-13.png": "3b6e61bb624366fda9c0926585f70ae6635412409e69fb0c03be78704e8bb609",
+    "mixed/MH03-D-14.png": "3c52c6df805eb14e6882c47b1c1b18357315c2971e91af695ea9831f315ada06"
+   },
+   "state": "RENDERED"
+  },
+  "MH03-E": {
+   "总面积": 41588,
+   "前发": 32697,
+   "可见后发": 8891,
+   "顶部": 329,
+   "横截发量": {
+    "450": 162,
+    "550": 32,
+    "650": 83
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S1:1732",
+     "atlas": 43865,
+     "bbox": [
+      351,
+      289,
+      558,
+      453
+     ],
+     "outsideMesh": 71,
+     "outsideRect": 74
+    },
+    {
+     "id": "S1:2287",
+     "atlas": 43865,
+     "bbox": [
+      345,
+      257,
+      580,
+      484
+     ],
+     "outsideMesh": 1656,
+     "outsideRect": 1524
+    },
+    {
+     "id": "S1:2420",
+     "atlas": 43865,
+     "bbox": [
+      357,
+      329,
+      573,
+      342
+     ],
+     "outsideMesh": 45,
+     "outsideRect": 0
+    },
+    {
+     "id": "S1:1779",
+     "atlas": 43865,
+     "bbox": [
+      273,
+      265,
+      608,
+      673
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH03-E-0.png": "7210d8add3f968d9325dacad65e3ee4740bc164e9181d2c7a61dcf2f503aea29",
+    "layers/MH03-E-1.png": "02eac034117157287260b072b0c7cd6b8137418234238ca40a1beb99a469b1de",
+    "layers/MH03-E-2.png": "3f069f294f9ee1be04e0e42e750615b912e3b4e0907292997647270b6efc4a96",
+    "layers/MH03-E-3.png": "4ea82f34391a4e9ccdce9e2c297119f8c304af62f758e1e399ce251845676ddc",
+    "samples/MH03-E-W.png": "9e97526a30eed0c8c1ca351900f9309bec96cdcf45f18fc5b6963abf4e2ca9f4",
+    "samples/MH03-E-K.png": "a7daf8c369f7b3fc1da9bd1fca61b6c85959093d3edcfa1989082b1930a4be8d",
+    "samples/MH03-E-G.png": "ee961123b12e3b2d959038e22cab1586d747e9a05240979c477d35705b22ea0e",
+    "mixed/MH03-E-1.png": "1c9c50b0c867f73fe9e31c5f593eebdfc91a7fe9fb67b690f43ce3dc7f9a2e4e",
+    "mixed/MH03-E-13.png": "480cb307440b364573646f6946e7f92288e11879c9822f5d284928b6904886a1",
+    "mixed/MH03-E-14.png": "ad3c99a1c6d29f419b64560bc5a62eb07ab45b01a1ff3564d3b47acb87a09f16"
+   },
+   "state": "RENDERED"
+  },
+  "MH04-A": {
+   "总面积": 93558,
+   "前发": 31831,
+   "可见后发": 61727,
+   "顶部": 277,
+   "横截发量": {
+    "450": 256,
+    "550": 149,
+    "650": 222
+   },
+   "头顶露肤": 0,
+   "游离反光": 1,
+   "拓扑": [
+    {
+     "孔像素": 8,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S2:1364",
+     "atlas": 7042,
+     "bbox": [
+      383,
+      305,
+      559,
+      488
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:1306",
+     "atlas": 7042,
+     "bbox": [
+      357,
+      269,
+      587,
+      557
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:1486",
+     "atlas": 7042,
+     "bbox": [
+      311,
+      285,
+      600,
+      392
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:2029",
+     "atlas": 7042,
+     "bbox": [
+      269,
+      215,
+      609,
+      757
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH04-A-0.png": "81395d6cb6665dacb794f4c1f50072e0f88895daf84f1e7ab6625b5255dc3bcc",
+    "layers/MH04-A-1.png": "7d24d6d726920173bbb5397f23e5b4cc53b752289758528e89d2241c5ed42dea",
+    "layers/MH04-A-2.png": "fac512e86778f21536a4bd948e661c9236308738be19d5aa97d2dc97f978632e",
+    "layers/MH04-A-3.png": "89a8c8653504bc333e19f12c9b4e077eb66b91d25ed85f019978aa6b95844040",
+    "samples/MH04-A-W.png": "561ac0a93cd643daac7ee053eaea99bc60d9fcfe66445438b63a2936d33e5f67",
+    "samples/MH04-A-K.png": "c75ece9cb55fa7d6fdb8919c123f6b34e4ddf75edc6294bd73a7a4deaea1fbe4",
+    "samples/MH04-A-G.png": "c723db022029fa4d7f48b16065b7cd48487bd9820b1fc8141950b9894d906a26"
+   },
+   "state": "RENDERED"
+  },
+  "MH04-B": {
+   "总面积": 93558,
+   "前发": 31831,
+   "可见后发": 61727,
+   "顶部": 277,
+   "横截发量": {
+    "450": 256,
+    "550": 149,
+    "650": 222
+   },
+   "头顶露肤": 0,
+   "游离反光": 1,
+   "拓扑": [
+    {
+     "孔像素": 8,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S2:1364",
+     "atlas": 7042,
+     "bbox": [
+      383,
+      305,
+      559,
+      488
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:1306",
+     "atlas": 7042,
+     "bbox": [
+      357,
+      269,
+      587,
+      557
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:1486",
+     "atlas": 7042,
+     "bbox": [
+      311,
+      285,
+      600,
+      392
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:2029",
+     "atlas": 7042,
+     "bbox": [
+      269,
+      215,
+      609,
+      757
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH04-B-0.png": "81395d6cb6665dacb794f4c1f50072e0f88895daf84f1e7ab6625b5255dc3bcc",
+    "layers/MH04-B-1.png": "c4b33f96d672e6417445f24c9da028e34a9cd8de83d390626a26508e8c095487",
+    "layers/MH04-B-2.png": "fac512e86778f21536a4bd948e661c9236308738be19d5aa97d2dc97f978632e",
+    "layers/MH04-B-3.png": "43998e9eaca744ae41c1aa7b348f7caa54c2b4decd6f24fe3da25179bba142ea",
+    "samples/MH04-B-W.png": "63ebe5126d0a907229546892e390483fe6b386641056cbea4526c9823c02fbbc",
+    "samples/MH04-B-K.png": "3ca3138c6193842bdf30ea1fa3cdfec11e21478450c478c3ae8690c34130b787",
+    "samples/MH04-B-G.png": "a457027f78e7d139a27b5644e89bf60889a5053ad3752528e932ec66396a0c43"
+   },
+   "state": "RENDERED"
+  },
+  "MH04-C": {
+   "总面积": 72126,
+   "前发": 31831,
+   "可见后发": 40295,
+   "顶部": 296,
+   "横截发量": {
+    "450": 213,
+    "550": 103,
+    "650": 175
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 8,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S2:1364",
+     "atlas": 7042,
+     "bbox": [
+      383,
+      305,
+      559,
+      488
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:1306",
+     "atlas": 7042,
+     "bbox": [
+      357,
+      269,
+      587,
+      557
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:1486",
+     "atlas": 7042,
+     "bbox": [
+      342,
+      289,
+      586,
+      392
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:2029",
+     "atlas": 7042,
+     "bbox": [
+      308,
+      230,
+      590,
+      691
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH04-C-0.png": "81395d6cb6665dacb794f4c1f50072e0f88895daf84f1e7ab6625b5255dc3bcc",
+    "layers/MH04-C-1.png": "c4b33f96d672e6417445f24c9da028e34a9cd8de83d390626a26508e8c095487",
+    "layers/MH04-C-2.png": "f75aeae9d2a59a2b5b82dde0d131768df78179103b5dd8c347ff3cccf50687c2",
+    "layers/MH04-C-3.png": "0237430bc0846844a46f5897c798599dab798439b382b8d02eb486144ecdb98e",
+    "samples/MH04-C-W.png": "709bc6475d143eb3094d9a43a9cd34b6d67bd8982d949470b2811ec87de091fb",
+    "samples/MH04-C-K.png": "67d5edd888e8d97b14e6d8d1762a20543dfdf55d43ccdde21b667ad55a32227d",
+    "samples/MH04-C-G.png": "85baacceade8e3659ef36885791309aa3c5a46d31a5a8fab22b5982d85e3deba",
+    "mixed/MH04-C-1.png": "e1df8f4fba9ff1165a3a1eff1c932179a0896cbe049fe2470871dd7561bf29c6",
+    "mixed/MH04-C-13.png": "cf735f6c7f0b7ed10d32e7b8773d13c10b19a4667e6ac608ff2db0027fd0b694",
+    "mixed/MH04-C-14.png": "582ec70e18d55d67f3d2574be25ac9ab0285cd0420c854b4df103f5d93bc3720"
+   },
+   "state": "RENDERED"
+  },
+  "MH04-D": {
+   "总面积": 54701,
+   "前发": 43199,
+   "可见后发": 11503,
+   "顶部": 312,
+   "横截发量": {
+    "450": 177,
+    "550": 65,
+    "650": 114
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S2:1364",
+     "atlas": 7042,
+     "bbox": [
+      359,
+      289,
+      558,
+      483
+     ],
+     "outsideMesh": 65,
+     "outsideRect": 60
+    },
+    {
+     "id": "S2:1306",
+     "atlas": 7042,
+     "bbox": [
+      342,
+      243,
+      580,
+      534
+     ],
+     "outsideMesh": 4440,
+     "outsideRect": 3192
+    },
+    {
+     "id": "S2:1486",
+     "atlas": 7042,
+     "bbox": [
+      347,
+      327,
+      577,
+      342
+     ],
+     "outsideMesh": 19,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:2029",
+     "atlas": 7042,
+     "bbox": [
+      319,
+      258,
+      581,
+      687
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH04-D-0.png": "acc33ba46ddae21dd07c721a4f606274399cf32ea7db84e3f772d65ff4c04f15",
+    "layers/MH04-D-1.png": "3e684dddb684cd4f469ceefdd10dc2301f2fddd07dbfb9e05edf7330436e8a88",
+    "layers/MH04-D-2.png": "8bf2e5f275565be6703f4c19a5c32776a63f76c25a6f95841b8192213daf88fd",
+    "layers/MH04-D-3.png": "69160bfd58c9fa2274032932360b0aaf6682f51adf96245fc23fa3ed7711abcc",
+    "samples/MH04-D-W.png": "13e01f64a53e063a69b433a9156276fc32656ad56e4ea322a79f64ed7b35e1a6",
+    "samples/MH04-D-K.png": "30cf091e647667b5c2f4fa280d0d645696fa8d51e8f698fa5e209b8205bc0f1c",
+    "samples/MH04-D-G.png": "44f04c925e7dcf90774c9c1c0c3cbdef6ae9c12c2746ba232b1635f3331fe586",
+    "mixed/MH04-D-1.png": "f43c199ab5cdd346258c81252ab1c70c3ec1bb4549141909a2ca90ded4db089a",
+    "mixed/MH04-D-13.png": "4937b472f2d5d30528924f136f89810eefd122fe28c92e3de5fe6ac8f7e073ce",
+    "mixed/MH04-D-14.png": "e91dcdba5f2d39a9a17e9eb8d2bc1a9fd52006301fedf159997664311424dbd7"
+   },
+   "state": "RENDERED"
+  },
+  "MH04-E": {
+   "总面积": 44097,
+   "前发": 34008,
+   "可见后发": 10089,
+   "顶部": 324,
+   "横截发量": {
+    "450": 126,
+    "550": 50,
+    "650": 107
+   },
+   "头顶露肤": 0,
+   "游离反光": 0,
+   "拓扑": [
+    {
+     "孔像素": 0,
+     "首块之外": 2
+    },
+    {
+     "孔像素": 0,
+     "首块之外": 0
+    }
+   ],
+   "虹膜重叠": {
+    "1": 0,
+    "7": 0,
+    "13": 0,
+    "14": 0
+   },
+   "适配": [
+    {
+     "id": "S2:1364",
+     "atlas": 7042,
+     "bbox": [
+      360,
+      289,
+      558,
+      462
+     ],
+     "outsideMesh": 65,
+     "outsideRect": 60
+    },
+    {
+     "id": "S2:1306",
+     "atlas": 7042,
+     "bbox": [
+      340,
+      252,
+      588,
+      558
+     ],
+     "outsideMesh": 3027,
+     "outsideRect": 1862
+    },
+    {
+     "id": "S2:1486",
+     "atlas": 7042,
+     "bbox": [
+      350,
+      328,
+      575,
+      342
+     ],
+     "outsideMesh": 20,
+     "outsideRect": 0
+    },
+    {
+     "id": "S2:2029",
+     "atlas": 7042,
+     "bbox": [
+      306,
+      263,
+      588,
+      662
+     ],
+     "outsideMesh": 0,
+     "outsideRect": 0
+    }
+   ],
+   "files": {
+    "layers/MH04-E-0.png": "bc79fdd465c29d43c0e2e07161598cf2236c3258f11ca495d6e13d31c1d94af4",
+    "layers/MH04-E-1.png": "d578f7a384275e42c1b29e0dc913fe12a228cb2abd4fea37921a0adae84d010d",
+    "layers/MH04-E-2.png": "f9f5c8814e6ddca9e366a329754244e1525f440fcf67cdc547a471129f4199a3",
+    "layers/MH04-E-3.png": "3be2bd5334724722a3cbbcba8a967f4adeb3143f28c76f9667313579136760f8",
+    "samples/MH04-E-W.png": "fa99330f2ebde1c7428062e53ac6d1ca5d7bde0cf5153e98e42dee573455d850",
+    "samples/MH04-E-K.png": "b1775bafba5e8c6b33d0bf79bab192d9e0f8376bb597340c054628f1749fc023",
+    "samples/MH04-E-G.png": "508f9ab0d6243f7a1bf3dcd86c9fabdf16fe538f02311adab7ee135ba09d23b3",
+    "mixed/MH04-E-1.png": "33d80d87847a6dd447eaa745de3c8a194d334a8b8f3901cdc3cf1d52147f54a6",
+    "mixed/MH04-E-13.png": "db521f08524d4bca591383df6e93d14d2eeb4ced8f3406e22d31925b6aec8e39",
+    "mixed/MH04-E-14.png": "9a3dc18e1e31acb455dc842de251794879eb43e624280dd5b2986daf82ed893c"
+   },
+   "state": "RENDERED"
+  }
+ }
+}

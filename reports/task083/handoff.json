@@ -1,0 +1,29 @@
+{
+ "utc": "2026-12-27T12:09:44.551510+00:00",
+ "operation": "deploy-83b952095480430890e72497fbd7f4c2",
+ "status": "STAGE_A_VERIFIED",
+ "official": "CP018",
+ "commit": "3b1787b7365a70cb5a320069c6beac8d20441baa",
+ "installed": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+ "source": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task082\\package",
+ "ticketSHA256": "9e7a5b4fc6e62a50dff9580d5bcde23e564ea37a45be87303452d149fc91dfa8",
+ "stageBAuthorized": false,
+ "recovery": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task083\\recovery.json",
+ "manifest": "7c9d5fe3ec3b71a983d57088c4eedb49941758a2e90ea9fe2031876981782e98",
+ "original": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+ "stageA": "11e4c47f71ff7ed6ed882dbfc760c1fcb5450230389ac9a6fed9f9dd6f314bc5",
+ "journal": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task083\\deploy-83b952095480430890e72497fbd7f4c2",
+ "result": "b7ee579850656cdbe7d80fa99701d594c371d61338a1ee468d9410defdc54ee1",
+ "readback": "808d28df9de7887e74904a851bcb2030702a4dd20a75d130f7b2b438d46f64e2",
+ "offlineAccepted": true,
+ "runtime": "RUNTIME_NOT_TESTED",
+ "installationOperationsPending": [],
+ "next": [
+  "Human representative testing",
+  "Exit game and separately authorize Stage B"
+ ],
+ "statusCommand": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task083_install.py status",
+ "readbackCommand": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task083_install.py readback deploy-83b952095480430890e72497fbd7f4c2",
+ "stageB": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task083_install.py restore deploy-83b952095480430890e72497fbd7f4c2 --human-authorized",
+ "stageBRequirements": "Fresh current save summary. Never compare gameplay progress to Stage A."
+}

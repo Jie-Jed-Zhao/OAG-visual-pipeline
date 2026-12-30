@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "matched": true,
+    "same_path_id_other_file": true,
+    "local_id_collision": true,
+    "file_id_is_source_local": true,
+    "invalid_file_id": true,
+    "null": true,
+    "missing_target": true,
+    "wrong_type": true,
+    "parse_failure_preserved": true,
+    "monitor_success": true,
+    "coverage": true,
+    "unique_sources": true,
+    "all_matches_exact": true,
+    "beard": true,
+    "single_input": true,
+    "baseline_hashes": true,
+    "graph_edges_have_baseline_evidence": true,
+    "rig_count": true,
+    "rig_component_coexistence": true,
+    "report_hashes": true
+  },
+  "passed": true,
+  "count": 20,
+  "note": "Synthetic resolver cases do not access game files; report checks read metadata only"
+}

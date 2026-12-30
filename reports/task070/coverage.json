@@ -1,0 +1,213 @@
+{
+ "fullPackage": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "inventory": {
+  "MH": [
+   "MH01",
+   "MH02",
+   "MH03",
+   "MH04",
+   "MH05",
+   "MH06",
+   "MH07",
+   "MH08",
+   "MH09",
+   "MH10",
+   "MH12",
+   "MH14",
+   "MH18",
+   "MH19",
+   "MH20",
+   "MH23",
+   "MH24",
+   "MH28",
+   "MH29",
+   "MH31",
+   "MH33",
+   "MH37",
+   "MH38",
+   "MH39",
+   "MH45",
+   "MH46",
+   "MH47"
+  ],
+  "FH": [
+   "FH01",
+   "FH02",
+   "FH03",
+   "FH04",
+   "FH05",
+   "FH06",
+   "FH07",
+   "FH08",
+   "FH09",
+   "FH11",
+   "FH13",
+   "FH15",
+   "FH16",
+   "FH17",
+   "FH21",
+   "FH22",
+   "FH25",
+   "FH26",
+   "FH27",
+   "FH29",
+   "FH30",
+   "FH32",
+   "FH34",
+   "FH35",
+   "FH36",
+   "FH41",
+   "FH42",
+   "FH43",
+   "FH44"
+  ],
+  "MF": [
+   "MF01",
+   "MF02",
+   "MF03",
+   "MF04",
+   "MF05",
+   "MF06",
+   "MF07",
+   "MF08",
+   "MF09",
+   "MF10",
+   "MF11",
+   "MF12",
+   "MF13",
+   "MF14"
+  ],
+  "FF": [
+   "FF01",
+   "FF02",
+   "FF03",
+   "FF04",
+   "FF05",
+   "FF06",
+   "FF07",
+   "FF08",
+   "FF09",
+   "FF10",
+   "FF11",
+   "FF12",
+   "FF13",
+   "FF14"
+  ],
+  "MB": [
+   "MB01",
+   "MB02",
+   "MB03",
+   "MB04",
+   "MB05",
+   "MB06",
+   "MB07",
+   "MB08",
+   "MB09",
+   "MB10",
+   "MB11",
+   "MB12",
+   "MB13",
+   "MB14"
+  ]
+ },
+ "totals": {
+  "MH": "27/27",
+  "FH": "29/29",
+  "MF": "14/14",
+  "FF": "14/14",
+  "MB": "14/14",
+  "general": "98/98",
+  "hair": "56/56"
+ },
+ "official": "CP016 54/98",
+ "separateBaldState": {
+  "selection": {
+   "db": "S2:8022",
+   "maleByDatabase": [
+    "S2:7495",
+    "S2:7496",
+    "S2:7498",
+    "S2:7500",
+    "S2:7504",
+    "S2:7505",
+    "S2:7506",
+    "S2:7509",
+    "S2:7510",
+    "S2:7514",
+    "S2:7515",
+    "S2:7517",
+    "S2:7519",
+    "S2:7523",
+    "S2:7524",
+    "S2:7525",
+    "S2:7531",
+    "S2:7532",
+    "S2:7533",
+    "S2:7487",
+    "S2:7488",
+    "S2:7491",
+    "S2:7492",
+    "S2:7493",
+    "S2:7494"
+   ],
+   "alternate": [
+    "S2:7526"
+   ],
+   "faceDB": "S2:8021",
+   "faces": [
+    "S2:7468",
+    "S2:7469"
+   ],
+   "beard": "R:18776",
+   "ui22": "MH05 inferred assuming database order and bald appended; UI ordering not directly observed"
+  },
+  "sprites": [
+   "S1:1556",
+   "S1:1751",
+   "S1:2171"
+  ],
+  "status": "offline corrected, pending Human",
+  "faces": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "beards": [
+   5,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "headOnlyHoles": 0,
+  "existingEquipmentPixels": [
+   [
+    748,
+    679
+   ],
+   [
+    497,
+    692
+   ]
+  ]
+ }
+}

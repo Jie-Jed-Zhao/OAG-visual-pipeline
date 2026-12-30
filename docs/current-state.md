@@ -52,7 +52,7 @@
 
 ## Task066 · 2026-12-26 阶段 5 通用外观离线审图
 
-[先独立审图](../artifacts/task066/clean/index.html) · [工程报告与独立意见](../docs/task066.md)。Task065 六文件前后匹配，98/98 有图，26 页含 20 人画廊和 16 个离线战斗姿态。人工认可近期胡须尤其 MB11、12 的方向，整体仍待 Human 与 Mira 独立复核。延续既有提示。未纠正生产、未部署或实机验证，CP016 仍为 54/98。
+[先独立审图](../artifacts/task066/clean/index.md) · [工程报告与独立意见](../docs/task066.md)。Task065 六文件前后匹配，98/98 有图，26 页含 20 人画廊和 16 个离线战斗姿态。人工认可近期胡须尤其 MB11、12 的方向，整体仍待 Human 与 Mira 独立复核。延续既有提示。未纠正生产、未部署或实机验证，CP016 仍为 54/98。
 
 ## Task065 · 2026-12-26 通用外观离线生产 98/98，待人工验收
 
@@ -110,7 +110,7 @@ M3-3 进行中。正式工程基线 CP015，后续生产父包为本地 `artifac
 
 ## Task041 部署保留 · Task042 可靠性整改（以下均为历史）
 
-Task042 期间曾保留 Task041 部署，CP013 已使用其[独立清单](../artifacts/task041/installation/recovery.json)完成原版恢复。见[整改与补充验证](task042.md)和[现场复验卡](task041.md)。旧报告中的安装状态仅代表当时环境。
+Task042 期间曾保留 Task041 部署，CP013 已使用其独立清单（仅本地）完成原版恢复。见[整改与补充验证](task042.md)和[现场复验卡](task041.md)。旧报告中的安装状态仅代表当时环境。
 
 ## Task039 — 面部与胡须校正，仅离线（历史）
 
@@ -225,7 +225,7 @@ Human 和 Supervisor 在本次评审中确认了先前的游戏内人工测试�
 
 Closure 001 于 2026-12-06 在默认 Sandbox 实际运行确认：Windows、64 位 CPython 3.12.10，基础解释器 `__TOOLS_VOLUME__\Python\Python312`，项目解释器 `.venv\Scripts\python.exe`。当时 14 项已安装包版本均与 [requirements-lock.txt](../reports/task005/requirements-lock.txt) 相符，包括 UnityPy 1.25.4、Pillow 13.0.0、pip 25.0.1。Closure 003 未重跑环境或功能验证。该文本有 UTF-8 BOM，自行读取时使用 `utf-8-sig`。
 
-不使用旧 Store Python 路径；无需激活 venv、修改 Execution Policy 或全局依赖。历史安装来源与哈希见 [install-report.json](../reports/task005/install-report.json)。锁定的是运行依赖，不包含完整的 sdist 隔离构建环境，不能保证重建 wheel 字节一致。Sandbox 为 Windows MXC 是用户提供的日志结论，本次执行接口未直接暴露后端名称。Git 当前无需 ownership 绕过即可读取。
+不使用旧 Store Python 路径；无需激活 venv、修改 Execution Policy 或全局依赖。历史安装来源与哈希见 install-report.json（仅本地）。锁定的是运行依赖，不包含完整的 sdist 隔离构建环境，不能保证重建 wheel 字节一致。Sandbox 为 Windows MXC 是用户提供的日志结论，本次执行接口未直接暴露后端名称。Git 当前无需 ownership 绕过即可读取。
 
 | 工具 | 能力及重用注意事项 |
 | --- | --- |
@@ -243,7 +243,7 @@ Closure 001 于 2026-12-06 在默认 Sandbox 实际运行确认：Windows、64 �
 
 | 事实 | 可复核证据 |
 | --- | --- |
-| Unity 2021.3.16f1；R 有 22,828 对象、37,053 条选定结构引用 | [Task 005 summary](../reports/task005/summary.json)、[references](../reports/task005/references.json) |
+| Unity 2021.3.16f1；R 有 22,828 对象、37,053 条选定结构引用 | [Task 005 summary](../reports/task005/summary.json)、references（仅本地） |
 | G 的 3,962 个 MonoScript 均已解析；R 的 4,247 条脚本引用全部匹配，未匹配 0 | [Task 006 正式运行索引](../reports/task006/README.md)，含 summary/mapping/monoscripts |
 | R:18776 Beard00 → m_Script(FileID 1) → G:2862 Beard | 同上；程序集名称字符串为 Assembly-CSharp.dll，不代表读取了 DLL |
 | R:7527 BardClass_Female 同挂 AppearanceManager、BattleCharacter、Animator | R:22136 → G:1139；R:22703 → G:468；R:13197 → R:1453 AnimatorController，详见同上引用链 |
@@ -261,7 +261,7 @@ Hair/Face 脚本存在但在 R 没有匹配实例；Portrait UI 相关类的存�
 ## 历史证据与已处理的时序冲突
 
 - [reports/README.md](../reports/README.md) 是 Checkpoint 002 的选择说明，所述“唯一纳入版本管理”限该 checkpoint；Task 006 是后续未提交成果。
-- [正式 Harness 测试](../reports/harness-maintenance001/tests-a363162a56dd44e9ac22097a8e59bb3b.json) 为 5 PASS；[Task 006 后复测](../reports/harness-maintenance001/tests-e0ca22efe8324e65b052fea41490338d.json) 亦为 5 PASS；[回归比较](../reports/harness-maintenance001/regression-33fbe7c798f74adbb69745df6f443ebb.json) 全部通过。此处引用历史执行结果，本次未重跑 Harness。
+- 正式 Harness 测试（仅本地） 为 5 PASS；Task 006 后复测（仅本地） 亦为 5 PASS；回归比较（仅本地） 全部通过。此处引用历史执行结果，本次未重跑 Harness。
 - Task 006 正式运行是 `d8db201baf524edc8fec83ed2f5c16cd`，20 项校验通过；`f27d222d624447f087a234a994e8a9b8` 是初步运行，不混用候选列表。
 - Discovery 早期“尚未解析”“尚未定位类名”“建议新增 G 输入”已分别由 Task 005/006 推进；原文留作时序证据。Task 005 的旧“重复命令覆盖报告”描述不适用于现有 Watchdog：现在创建 UUID 目录，默认仍归入 harness-maintenance001。
 - 原始 Task 005 validation 的脚本哈希属于修订前版本，不能用于要求现有脚本回退。初次 launcher 内存采样已标 invalid，不与正式性能数据比较。

@@ -1,0 +1,182 @@
+{
+  "autosave": "3f6e309146aed16fe8e1fd1e8eba825ebdb41016151a98d7635b3bbec6c45dad",
+  "team": [
+    {
+      "name": "\u5e03\u62c9\u8bfa\u514b",
+      "job": "ShieldBearer",
+      "weaponName": "SwordShield_01",
+      "Hair": "S2:7517",
+      "Face": "S2:7470",
+      "Beard": "S2:7448",
+      "SkinColor": "MEDIUM_EASTERN",
+      "HairColor": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "weapon": "S2:8965"
+    },
+    {
+      "name": "\u5185\u8389\u5a1c",
+      "job": "HighMageClass",
+      "weaponName": "Staff_04",
+      "Hair": "S2:7512",
+      "Face": "S2:7468",
+      "Beard": "R:18776",
+      "SkinColor": "PALE",
+      "HairColor": [
+        0.9528301954269409,
+        0.11236199736595154,
+        0.11236199736595154,
+        1.0
+      ],
+      "weapon": "R:19847"
+    },
+    {
+      "name": "\u624e\u8389\u5a05",
+      "job": "Rogue",
+      "weaponName": null,
+      "Hair": "S2:7489",
+      "Face": "S2:7468",
+      "Beard": "R:18776",
+      "SkinColor": "PALE",
+      "HairColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "weapon": null
+    },
+    {
+      "name": "\u827e\u8389\u5b89\u5a1c",
+      "job": "Mage",
+      "weaponName": null,
+      "Hair": "S2:7520",
+      "Face": "S2:7473",
+      "Beard": "R:18776",
+      "SkinColor": "MEDIUM",
+      "HairColor": [
+        0.0,
+        0.7264150977134705,
+        0.6745790839195251,
+        1.0
+      ],
+      "weapon": null
+    },
+    {
+      "name": "\u4f69\u96f7\u683c\u6797",
+      "job": "Archer",
+      "weaponName": "Bow_01",
+      "Hair": "S2:7515",
+      "Face": "S2:7469",
+      "Beard": "S2:7454",
+      "SkinColor": "MEDIUM_EASTERN",
+      "HairColor": [
+        0.3679245114326477,
+        0.3679245114326477,
+        0.3679245114326477,
+        1.0
+      ],
+      "weapon": "S2:8892"
+    },
+    {
+      "name": "\u4f0a\u62c9\u62c9",
+      "job": "Mage",
+      "weaponName": null,
+      "Hair": "S2:7490",
+      "Face": "S2:7477",
+      "Beard": "R:18776",
+      "SkinColor": "DARK",
+      "HairColor": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "weapon": null
+    },
+    {
+      "name": "\u5965\u62c9",
+      "job": "Priest",
+      "weaponName": "Staff_01",
+      "Hair": "S2:7489",
+      "Face": "S2:7469",
+      "Beard": "R:18776",
+      "SkinColor": "MEDIUM",
+      "HairColor": [
+        0.0705399364233017,
+        0.7264150977134705,
+        0.0,
+        1.0
+      ],
+      "weapon": "S2:8960"
+    }
+  ],
+  "slots": {
+    "Idle": [
+      [
+        "S1:41019",
+        "S1:1677",
+        145,
+        "WholeBody/Armor_03_Idle/bone_1/bone_2/bone_3/bone_4/bone_5/bone_6/WeaponSlot/StandardStaff",
+        false
+      ]
+    ],
+    "Casting1": [
+      [
+        "S1:42372",
+        "S1:1677",
+        41,
+        "WholeBody/Armor_03_Casting1/WeaponSlot/StandardStaff",
+        false
+      ]
+    ],
+    "HostileCasting": [
+      [
+        "S1:41307",
+        "S1:1677",
+        4,
+        "WholeBody/Armor_03_HostileCasting/WeaponSlot/StandardStaff",
+        false
+      ]
+    ],
+    "Strike": [
+      [
+        "S1:42862",
+        "S1:1677",
+        0,
+        "WholeBody/Armor_03_Strike/WeaponSlot/StandardStaff",
+        false
+      ]
+    ],
+    "Hit": [
+      [
+        "S1:41782",
+        "S1:1677",
+        2,
+        "WholeBody/Armor_03_Hit/WeaponSlot/StandardStaff",
+        false
+      ]
+    ]
+  },
+  "weaponRefs": {
+    "S2:8960": [
+      524,
+      "S2:1644",
+      "ApprenticeStaffPart1",
+      484,
+      "R:20989",
+      "MagicMissile"
+    ],
+    "R:19847": [
+      508,
+      "R:3158",
+      "Staff03Part1",
+      468,
+      "R:20989",
+      "MagicMissile"
+    ]
+  }
+}

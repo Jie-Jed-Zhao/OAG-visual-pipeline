@@ -1,0 +1,86 @@
+{
+ "head": "fddfb318183a0ac4dcbad9d7975c30fa378f8c66",
+ "parent": {
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets.resS": "a48df34ea243af7f057f605e1f8cbaf97bc067d57c0772543ab284fa5b1d6ac8",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "CP016": {
+  "sharedassets1.assets.resS": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+  "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "A": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+ },
+ "backup": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+ },
+ "companion": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+ "parent059": {
+  "sharedassets2.assets.resS": "9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9"
+ },
+ "parent062": {
+  "sharedassets2.assets.resS": "5dcad6b5c808bbc3e9970d726c103ade5a6a1de66b1cb17f68609e05958543f9",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "parent063": {
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c"
+ },
+ "parent064": {
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "parent065": {
+  "sharedassets2.assets.resS": "cbc71415d4c5e3773b20bce5159b9894ee12bcca04fee965794c09289189b30f",
+  "sharedassets2.assets": "25f8262e8794f1508fcdf595759fe2e598d360fb56c5bcf2d4727f6aa0c3e46f",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f"
+ },
+ "parent067r3": {
+  "sharedassets2.assets.resS": "6374e79114b70e09eef4f696f6bdafd80112af2910ace92837cc3ff49afe4a41",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "summary067": "9a9079d39f5b86ffb4c488b1ebab98adb3bce657062d4707c16b5809eeef6005",
+ "candidate": {
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+ }
+}

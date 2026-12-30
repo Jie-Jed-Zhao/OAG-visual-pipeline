@@ -2,7 +2,7 @@
 
 2026-12-25。人工接受 Task059 工程交付，视觉仍有整改项。正式 CP016 54/98，人工通过的离线父包 058 r3 65/98，实验源 059 91/98。实验前后按 059 摘要、构建与审计核对候选五文件，S2 流 SHA-256 为 9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d。全为离线预览，未构建包、部署、启动游戏、读存档、提交或建立检查点。
 
-[证据摘要](../reports/task060/summary.json) · [参数](../reports/task060/parameters.json) · [续跑记录](../reports/task060/resume.jsonl)
+[证据摘要](../reports/task060/summary.json) · [参数](../reports/task060/parameters.json) · 续跑记录（仅本地）
 
 ## 先看 [07 FH13 综合首件](../artifacts/task060/review/07.png)
 

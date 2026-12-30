@@ -1,0 +1,383 @@
+{
+  "task": "Task082",
+  "head": "3b1787b7365a70cb5a320069c6beac8d20441baa",
+  "ticket": "[local]",
+  "ticketSHA256": "a86b469b4d2100d754fba5ab9f0a9fcdc9a852905600474c9ac553d6335c50ff",
+  "base": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+  "parent": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+  "candidate": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+  "inputs": {
+    "AGENTS.md": "92786f2b717906fc103bb86820471dd3e1166e7178d8eda26e67dfe6dcc2d63f",
+    "docs/current-state.md": "cbcc6289d17307bbca4d69bc38d8bac01802ac694d830720946f3cdfa083a78a",
+    "docs/checkpoint-018.md": "9efb85d2490ac773a9f7defdf817cc38e5ad40cb071f81c49bcae04f540a49bd",
+    "docs/task078.md": "45249cdd1f9fa61b6929e2a56d55a013c664cddaf411b026fc4d1ce4c1f07aee",
+    "docs/task081.md": "00f9ae301f95df290c3b0f612d75eabddb743d1d405782934fd3d56491ccb7e3",
+    "reports/checkpoint018/evidence.json": "409827e0da7ffb2768fa9539a4664167f1681d77607f58d6bddca4ba0ae11701",
+    "artifacts/task078/review/fixed.png": "8d495796464a373d43bc6e5a4b6131a488d2433eaee94811a5842e05b4449932",
+    "artifacts/task081/review/reloaded.png": "af934cae14ed3a866998b0c934e602c31e5b8010e6a54727c6feec7d2e763552",
+    "scripts/task079_verify.py": "0697864515d65c19cbed7e0cedb4a72fe93aa9422fca5a262ce843943458c585",
+    "scripts/task079_package.py": "77a9fdb37dc238b0bd590fe414bded6d9cd159951e52ba4bb8df3d0880f8df0c",
+    "scripts/task079_art.py": "5b526a1f9f10a6dc6f8ec01ff4ee0cd8aee7135795a9ab05a1b0ec300df0ceb3",
+    "scripts/task080_art.py": "5c33ab94a7b2e5aed93a5c77980fe9908b4fbeddc81ddc1aafd6493ca18032c1",
+    "scripts/task081_package.py": "c66cdaf9313693ace171012e17d590ea540222c7247237b14c8e33a85651dc6a",
+    "scripts/task081_verify.py": "580ebc5b0313797860ee4e75f379eb458dffc7b69e5342f98e627d2bcc37dc5e",
+    "scripts/task081_review.py": "caf1d4d6a0a78a6ef38d6d2fa58aea7d574f78f6a5ccb6a32e5ffaaeba72501f",
+    "reports/task081/allowlist.json": "f0c97768fb6675e40c409489212388d42b91312cd6101d2df1ec7f2d54722109",
+    "reports/task081/verification.json": "ab7ced4c01d054e05efc5f9af11033eb0ec02efada4403918eeb14c9d6d6cfbd",
+    "reports/task081/resume.json": "1d1fefc87436f044d18c1a1ce99411f8cf78cc60cf65715e21e368dec4600b81",
+    "reports/task080/resume.json": "df0d68548aa344e82de9ca2fdc076f4f5849fbe0a998e17f66570f5377e241a8",
+    "artifacts/task080/B.png": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+    "artifacts/task081/undo.zlib": "fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec",
+    "reports/task078/inventory.json": "b5e10cd6a5f09c7f8f45119ba6ae169d3884bacf33ac5b825442f7f080df3b54",
+    "reports/task078/coverage.json": "5a289be882b494e4ef46a98110fadf7ed88392fc47ab402667ba16465c3db870",
+    "reports/task078/assembly.json": "921f6af27dd1a0785e08128a712e76a0b1780d9ef0b7bb8b1512f6260ba3d147",
+    "reports/task078/display.json": "d00a0b082a37741163a7b40470f59f254e33c9c09065106fdb98358188a0f79f",
+    "reports/task078/replicas.json": "1ff9066de9dab27deb7b05bb01cd7db6d37e8642520145ca7f57a57b5a68f4de",
+    "artifacts/task078/review/img/S2_1631.png": "b131c7c2e52c678036a2b17fe36541805a6b86fe9342733efb879375639cba08",
+    "artifacts/task078/review/img/S2_1598.png": "de67f469ef99a3291243061dfbaeb0d19ab6646894c2fb1d0a9f0b81c8061007",
+    "artifacts/task078/review/img/S2_1776.png": "ece83d30abb7196a5d975eb100b3ffe0d3e09304aaca3e12cb41edcdacbc03a2",
+    "artifacts/task078/review/img/S2_2291.png": "e1b67360c52b5d00d229ffc80876fff682a2dc7043adaab9f9d0e0fac64e8ffc",
+    "artifacts/task078/review/img/S2_2313.png": "32a09b894e86189cb960112eb9fd62b9103fcee7b0c9a89a061545008c173104",
+    "artifacts/task078/review/img/S2_1562.png": "120ed425e98d3576cc78b58973eee2f7f9d004efb2e5b3ffad98d253b7a27ae4",
+    "artifacts/task078/review/img/pose_10937.png": "f5a8e3d09daaf719f0aa35f2d80ee95335e1e17471f298540ab535860387a618",
+    "artifacts/task078/review/img/pose_9089.png": "8c0acf1dec6b2053d7935b43b07081dba3fc0419aa9e3fcc0e6a6c4e3f2858ca",
+    "artifacts/task078/review/img/pose_9131.png": "45d0dd26542f615dec9fee2a107d4b49100f4e9a2bbca3c556179d9b2762ceb1",
+    "artifacts/task078/review/img/pose_10944.png": "44c7ce15535749f31cf5c0de451e6e3b6415b071c3145e021ed9f30656540114",
+    "artifacts/task078/review/img/pose_9040.png": "86823d0d3fac96fcf46c52c7979244b5cc785d7dc674ffa0988b5e31e369b34b",
+    "artifacts/task076/package/resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts/task076/package/resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+    "artifacts/task076/package/sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts/task076/package/sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+    "artifacts/task076/package/sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts/task076/package/sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+    "artifacts/task081/package/resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts/task081/package/resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+    "artifacts/task081/package/sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts/task081/package/sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+    "artifacts/task081/package/sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts/task081/package/sharedassets2.assets.resS": "b37d919db0cc0c4631760f8674a51ad4722fe93105aa15a543756d999e23320b"
+  },
+  "outputs": {
+    "scripts/task082_base.py": "3003b735bcbfa35310cdcc06892039923aaf8e7ad3d038625f55cdec65b47baa",
+    "scripts/task082_run.py": "6e3b389f4b22adc2f22742cf6a7662321afe7230703c5fce5b8187889a26caa4",
+    "reports/task082/preflight.json": "fd60eccf7a49291b45876ae417155fc9137153884cca13737bdaaaae0a56b812",
+    "artifacts/task082/source/01.png": "6111b279af3c7b5c54da4958debd44d6185f7fc5ce74d99c8fbed30b2715a83c",
+    "artifacts/task082/source/02.png": "fb416889925d2aea0334d326a9fb196cba9caf4512c750de64822596438b5353",
+    "artifacts/task082/source/03.png": "e8a55f5853f2225d6eec4af2d0ef88696a0264873d896604fa2e8d4bb2310014",
+    "artifacts/task082/source/04.png": "2a8b5c86ddffb5f431b49b3f433a4564a122172243474c195c7239720a16eac0",
+    "artifacts/task082/source/05.png": "969aa8abe77e9621b616855554a472b38a661f3577632246a32c0c3226bd47ef",
+    "artifacts/task082/source/06.png": "af934cae14ed3a866998b0c934e602c31e5b8010e6a54727c6feec7d2e763552",
+    "artifacts/task082/selected/01.png": "967d2583ffe79874c097d7984a08b03d23d09c4afe76c9f0efe33520933a1ee1",
+    "reports/task082/daryl.json": "6d457d774602f7221ea7689dae98c126cd4f7fc7e8f6b6425dc0b9e7a0dbb59f",
+    "scripts/task082_daryl.py": "227b772b07266499e1e1a907e2ac1d91772fb161b55cc4985f397907866afadc",
+    "artifacts/task082/selected/02.png": "fa3537fecd86b3da247780c57052b412fc2d1fb5eb91721b7b4c9f1daa083df3",
+    "artifacts/task082/selected/03.png": "7c6a47ecd0a929f892e5c4a65db99895c134bd6f88c882fe427f9cf5afecb60a",
+    "reports/task082/misasa.json": "19988ab6678320e55457bcb93824c2ab9bd1958342eecf7f21e65a32fd224f18",
+    "scripts/task082_misasa.py": "93dbe2d81d52d6318e879dd126031eb0b14118a7c87009682591443b98ea27dd",
+    "artifacts/task082/selected/04.png": "dd8fbd37a82e370b7bb3c5a9e863c468b75ebfbc108cca80e41228ee22d653c6",
+    "reports/task082/selene.json": "ccaa000042187b5cf94e21d6c955881e78cc7465abf830b9d71b72d9cbc1fe11",
+    "scripts/task082_selene.py": "7a9fc27c148bbca1a8447e91078b315ee7e4ed4656cc6b99c2d4a1cd5b2727ed",
+    "artifacts/task082/selected/05.png": "400fb8fb588906c5612a44880f549ac02844e93b956a9ec2c738766ce95e144d",
+    "reports/task082/elan.json": "6765035c5bbe02151dc82bb15e6e46c141fe841acb1828a04940fb68fe80cbd0",
+    "scripts/task082_elan.py": "693b70e423b558c9d68b698e52115d23544ac513252c06a3a11f9b0f0178460b",
+    "reports/task082/build.json": "e99d1f40aec94e3e941c7dfa3aa6fbc04c4a7c72dbed0af4cf11bd82668a26f2",
+    "reports/task082/allowlist.json": "f4e89b844d61d3a635224efbcdafcc55757a030017dd52cc941ffcfbb592dda7",
+    "artifacts/task082/undo.zlib": "586a8429396a6bf3244a75fed0e7c75226360544d7f688e48b86a6b148249e41",
+    "scripts/task082_fields.py": "71ef68582b072dc4dc80b2d68bfc4a44256f9d8b5ad70ad81c9f8613ded749be",
+    "artifacts/task082/package/resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts/task082/package/resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+    "artifacts/task082/package/sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts/task082/package/sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+    "artifacts/task082/package/sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts/task082/package/sharedassets2.assets.resS": "61659825b78c45cc3940a963aaf3d7021aa269a0b727a8b76c12342f1dbc5518",
+    "scripts/task082_build.py": "3af78160e3683727560702766dbdd463ebcf1885e35f851adeee7ba9474765c8",
+    "artifacts/task082/review/mip01.png": "fc14bb5506cf5de9d440134cd9e7bc859de4e40acc341725fb7ddd1c34c77b2b",
+    "artifacts/task082/review/01.png": "c5926ac807e2ff16f0f33b3f8d5d72522bb856d2af7f059dbf2288265ee1001d",
+    "artifacts/task082/review/mip02.png": "ad75202891d98c61f65c68121a0a3cd01fe66febc1ce199edd0f35abefa9c0e9",
+    "artifacts/task082/review/02.png": "2f67bd63cb43462ad663d8f418ef1b05aec79427f02f43a5f4e6d87d6e274f03",
+    "artifacts/task082/review/mip03.png": "7778753b5bd82ac6f77075e55ac173131a98291de126e31772a45ee452d3d641",
+    "artifacts/task082/review/03.png": "41a5e561cb2ae7202b4352099e120e5d8b663f08ea4f6a34615cd810fb6c5850",
+    "artifacts/task082/review/mip04.png": "fce216c4d0b93ff7f3ac055c147be924d1f7c9ea1bda7d20fe16a2ef4b3927a1",
+    "artifacts/task082/review/04.png": "37066be417be4ae659dc5d95f4c8f2a6f66798242618c3831ffb2522a09da8f7",
+    "artifacts/task082/review/mip05.png": "421080da7f64cc6236209d991aa75094c653e172b3a798d273298300fd307ea5",
+    "artifacts/task082/review/05.png": "cac54512fe5bda529d9ad9e1ee8fdd2d7f9aaf69734db9d0026a9987b4e2e930",
+    "artifacts/task082/review/06.png": "af934cae14ed3a866998b0c934e602c31e5b8010e6a54727c6feec7d2e763552",
+    "reports/task082/verification.json": "f82888c9f018e2bbc7fe4d40106c2adba311569183791a138b5850d21baa4aa0",
+    "scripts/task082_verify.py": "84f932acf07ac2dfe2c55b073b7cec7f0b2cd8fee2a29ed3ac96402aedf8795a",
+    "scripts/task082_gallery.py": "e580eb5e331afb08b6dbe568b2b9b2c02fa29912f9089aa7ef488e973befe0cf",
+    "reports/task082/review.json": "b208da1228839c428c240012c6b4ebcdfc84034af9bfc7509bc14908abb526a9",
+    "artifacts/task082/review/daily01.png": "6ee3ea4cf721dea5188ac2d3003fb36bf02001ea3fed330924b1a4ce6bc85dab",
+    "artifacts/task082/review/face01.png": "0639b0a9fce498fb7baf3c97595a2b7587fbd71677b25b0d7710e54717f3d098",
+    "artifacts/task082/review/edges01.png": "a9f3c88ee8a2b516537ee60b5b5e0341c03ac857130428858448b2106364352e",
+    "artifacts/task082/review/daily02.png": "93db66b4d535634deb0cbea7cbd8092a2ccc518a095dc51e020afa2c5a6887e0",
+    "artifacts/task082/review/face02.png": "b5199aec015783bd734a58b10d64da3060cdc77aadc2567c770b497dcacf921c",
+    "artifacts/task082/review/edges02.png": "50b1535390bfbd161720506df961b87de965b7be0b8269209e9ab78baaea9e94",
+    "artifacts/task082/review/daily04.png": "3f6c05e65f1d832fd9dd833879735fc985c61fc344cae775a6214130cab3e735",
+    "artifacts/task082/review/face04.png": "95160ae50b0b693b17ed8e43a530cdc566f79822fc3be7c79897abc0599e954f",
+    "artifacts/task082/review/edges04.png": "eb016e94f9d4cb5ab712b3ecf7c4cd99b47bfbe6b71d412e13faa1cc805ae0f9",
+    "artifacts/task082/review/daily05.png": "74c8e1632ec1495578a366a0b3831bb4a4353d8cf922c4188293246352082308",
+    "artifacts/task082/review/face05.png": "c182ede9137a185a3d3c51fd1d9752c27ae3d7e061f76351b262a50dc583f4af",
+    "artifacts/task082/review/edges05.png": "7497bbd740dc23392bda462386f63ddeb22dfc81c0b19eb8aafd2a27be48c171",
+    "artifacts/task082/review/daily06.png": "404c72338f7d4bffbda3dda716401f36fd16471508139cc2f6d4b8c8c140a96b",
+    "artifacts/task082/review/face06.png": "3667fccf900a139bfc2a9c3bca65e008522f2ebd5b47f7560d961382825b43e9",
+    "artifacts/task082/review/edges06.png": "3fd8a38aac7b4011f1e0dfcd9df83f69462695b1f2bed5ca2f42df5e217b47cb",
+    "artifacts/task082/review/daily03.png": "290d0805da1b236baacd4263b6cbf30c851374b5d58ac20c2d5c37d51de2b1ce",
+    "artifacts/task082/review/face03.png": "17b5b26dc4f42efcc5ce440dcb2c3e957c6ebc3b98c1e4b5eb517ffd159210b4",
+    "artifacts/task082/review/edges03.png": "803a755d7066a9edc3386fc4df8809822fb794995c7cace8cb6cf6098985c634",
+    "artifacts/task082/review/overview.png": "a3226fe59d4a4e976505916a058f7e9271e01c77da3412bf67aedae898381ea5",
+    "artifacts/task082/review/battle.png": "0877b8f405c8381ecd3173e3b4dfb70e2ea04b616bb6e0ea268e95143d35f4f6",
+    "artifacts/task082/review/circles.png": "1e2dd39501c9b59107f8ae2605a71f6e4b56323cda77d4de907ec3c85603a13f",
+    "artifacts/task082/review/states.png": "593892ba958e85f9f729952bad98d740aeb742c803a01a967b0959a17e39243b",
+    "artifacts/task082/review/index.html": "eb8516113c1d417720cd939aacf8ce4aabaa2afa60751dac61d33153137b19dd",
+    "scripts/task082_review.py": "abb95b752701a45159160d6028fdde65cc19230624ad5324afb75dfea7bb639e",
+    "docs/task082.md": "9d724b1ea7504a34770965a2d4987e58c64a2f6a5cc5558c98cf087728a5263c"
+  },
+  "completed": [
+    "preflight",
+    "daryl",
+    "misasa",
+    "selene",
+    "elan",
+    "build",
+    "verify",
+    "review",
+    "finish"
+  ],
+  "remaining": [],
+  "status": "OFFLINE_VERIFIED",
+  "pending": [
+    "HUMAN_ART_REVIEW_PENDING",
+    "NOT_DEPLOYED",
+    "RUNTIME_NOT_TESTED"
+  ],
+  "ledger": {
+    "daryl": {
+      "01": {
+        "source": "6043b1d06f25405226fd2668cf500f233f2e074a69b1016b9d26d526070204f1",
+        "selected": "967d2583ffe79874c097d7984a08b03d23d09c4afe76c9f0efe33520933a1ee1",
+        "rgba": "1e1ae03690d57b3f5dd42ac0284bb27d4d4106c229c722ae100975e1e39a39e3",
+        "face": [
+          283,
+          202,
+          675,
+          609
+        ],
+        "diff": [
+          201,
+          223,
+          947,
+          1024
+        ],
+        "visible": {
+          "nonzero": 362285,
+          "above8": 342771,
+          "peak": 255,
+          "meanMaxChannel": 48.5339
+        },
+        "alphaEqual": true,
+        "notes": {
+          "identity": "狭长蓝眼单侧挑眉，保留微翘嘴角、围巾和叉腰姿势。",
+          "design": "冰蓝发从额角折向两侧，在近侧越过太阳穴落到围巾前。黄铜胸甲用大面积弧光，皮边收住肩甲，颈影向锁骨转暖。",
+          "revisions": [
+            "修正胸甲中央形似花纹的反光、下颌与颈部的亮缝，重接左侧发梢。",
+            "缩窄颈侧暗带，调整发根转向与近侧垂发的明暗。"
+          ],
+          "limits": "肩甲车缝与眼睑细线缩小时会合并，甲色较原版暖。",
+          "review": "先看叉腰全身取景，再看小像、原大眉眼颈侧及两肩。"
+        }
+      }
+    },
+    "misasa": {
+      "02": {
+        "source": "15e9751834b3bad2c53a98a4d0dea5ec70b3351a72110877d62cdfb84551872b",
+        "selected": "fa3537fecd86b3da247780c57052b412fc2d1fb5eb91721b7b4c9f1daa083df3",
+        "rgba": "43d11aaba078c5f006381ff7d8c58972733554e891770bed139b979e04ac0dce",
+        "face": [
+          270,
+          130,
+          713,
+          608
+        ],
+        "diff": [
+          230,
+          147,
+          767,
+          1024
+        ],
+        "visible": {
+          "nonzero": 320946,
+          "above8": 302439,
+          "peak": 250,
+          "meanMaxChannel": 44.5739
+        },
+        "alphaEqual": true,
+        "notes": {
+          "design": "保留遮眼斜刘海、狭长紫瞳、低眉与平直唇线。发束沿颅顶收向高束发根，颈部投影顺曲面渐收，区分毛领、皮革、布褶和银扣。",
+          "states": "两版按各自原图、遮罩和取景单独渲染，共用同一组造型曲线。原始 Alpha 有 6836 处差异。02 露眼下方的画面右颊有向发侧上扬的三道绯红纹及近下颌的折纹，主体近 #ef104a，下缘带短刺。03 无此印记。",
+          "markBox": [
+            426,
+            468,
+            463,
+            522
+          ],
+          "eyeBox": [
+            388,
+            379,
+            485,
+            453
+          ],
+          "checks": "按日常尺寸、小像、面颊近景及衣饰顺序并排目检。两版压缩前眼区像素一致，透明度与全透明区颜色分别匹配各自来源。",
+          "revisions": [
+            "将虹膜限于上下眼睑，顺接束发和领口颈影，重组胸前褶皱及臂侧遮挡。",
+            "修清近侧袖口与手臂交界，调整毛领长短层次、发尾和皮甲投影。"
+          ],
+          "weakness": "近景毛领边缘略显棱角。极小像容易丢失印记的短刺，宜在角色详情尺寸判断两种状态。"
+        }
+      },
+      "03": {
+        "source": "6236437847ccd612fadfd9e9e5ef5ac76f2e9cdc7a4e81f3b0675ee79facff4b",
+        "selected": "7c6a47ecd0a929f892e5c4a65db99895c134bd6f88c882fe427f9cf5afecb60a",
+        "rgba": "bc0925aff177c6129946f0dc3e819e7c85007b6f029e037ab68e4d3a03ed103e",
+        "face": [
+          270,
+          130,
+          713,
+          608
+        ],
+        "diff": [
+          230,
+          148,
+          766,
+          1024
+        ],
+        "visible": {
+          "nonzero": 319786,
+          "above8": 301326,
+          "peak": 249,
+          "meanMaxChannel": 44.8786
+        },
+        "alphaEqual": true,
+        "notes": {
+          "design": "保留遮眼斜刘海、狭长紫瞳、低眉与平直唇线。发束沿颅顶收向高束发根，颈部投影顺曲面渐收，区分毛领、皮革、布褶和银扣。",
+          "states": "两版按各自原图、遮罩和取景单独渲染，共用同一组造型曲线。原始 Alpha 有 6836 处差异。02 露眼下方的画面右颊有向发侧上扬的三道绯红纹及近下颌的折纹，主体近 #ef104a，下缘带短刺。03 无此印记。",
+          "markBox": [
+            426,
+            468,
+            463,
+            522
+          ],
+          "eyeBox": [
+            388,
+            379,
+            485,
+            453
+          ],
+          "checks": "按日常尺寸、小像、面颊近景及衣饰顺序并排目检。两版压缩前眼区像素一致，透明度与全透明区颜色分别匹配各自来源。",
+          "revisions": [
+            "将虹膜限于上下眼睑，顺接束发和领口颈影，重组胸前褶皱及臂侧遮挡。",
+            "修清近侧袖口与手臂交界，调整毛领长短层次、发尾和皮甲投影。"
+          ],
+          "weakness": "近景毛领边缘略显棱角。极小像容易丢失印记的短刺，宜在角色详情尺寸判断两种状态。"
+        }
+      }
+    },
+    "selene": {
+      "04": {
+        "source": "74852d12a0f6c55e912e9e5e6624263b8d9f39936ffd269bc7c5073235cb228d",
+        "selected": "dd8fbd37a82e370b7bb3c5a9e863c468b75ebfbc108cca80e41228ee22d653c6",
+        "rgba": "f1895dae09fea59153d436255968b0dab0a29b37e21a946d509daefce5d8a2fa",
+        "face": [
+          283,
+          163,
+          764,
+          686
+        ],
+        "diff": [
+          216,
+          182,
+          817,
+          1024
+        ],
+        "visible": {
+          "nonzero": 338424,
+          "above8": 314164,
+          "peak": 255,
+          "meanMaxChannel": 43.1815
+        },
+        "alphaEqual": true,
+        "notes": {
+          "design": "保留冷淡半睁眼、窄小瞳仁、原雀斑和倾斜的闭口嘴线。头巾约束粉色额发，双辫从太阳穴下方收拢。让前臂压住袖口和收褶内衬，近侧辫尾垂在手腕前。",
+          "revisions": [
+            "将两段辫尾改成受发绳约束的渐细发束，接顺白头巾与两侧发缘，拉开抱臂指间负形，缓和颈部投影。",
+            "补接远侧编发，压住外眼角侧发，调整袖褶、发绳下部的明暗和帽边包布接缝。"
+          ],
+          "limits": "小像以半睁眼、粉发和斜帽沿为主要识别点，细雀斑和金属高光缩小后易丢失。大辫股刻意保留原有三段节奏。"
+        }
+      }
+    },
+    "elan": {
+      "05": {
+        "source": "6731c65e46e566ba406947c6a8acb7bda2248c94bbc37889faa8c5b2f1602f57",
+        "selected": "400fb8fb588906c5612a44880f549ac02844e93b956a9ec2c738766ce95e144d",
+        "rgba": "6836b8ae0549ae72565b755087f8282f9705fdf2992f86d4a7bbfa905a5540a5",
+        "face": [
+          290,
+          200,
+          620,
+          566
+        ],
+        "diff": [
+          139,
+          227,
+          807,
+          1024
+        ],
+        "visible": {
+          "nonzero": 314721,
+          "above8": 297953,
+          "peak": 247,
+          "meanMaxChannel": 41.2706
+        },
+        "alphaEqual": true,
+        "notes": {
+          "identity": "保留正面视线、年轻的灰榛瞳与平静闭口，原麻衣、暖褐肩甲及交叉皮带。Q 版蓝白甲只参与身份对照。",
+          "design": "麦色额发从偏侧发根旋向鼻梁，颞侧内收接后颈，拆开原横向亮带。肩片压住调节带，明暗随胸甲弧面转折。",
+          "revisions": [
+            "移除胸前横断色块和袖底多余楔形，减弱颌下尖角与瞳色亮度。",
+            "补齐肩领交界，调整颈部回光与胸甲弧面，分开中央额发。"
+          ],
+          "limits": "原透明轮廓限制头顶外形，外弧仍偏圆。96 px 下额前短束可辨，细发及眼中碎光趋于合并。",
+          "review": "按日常立绘、96 px 小像、原尺寸局部检查并对照艾莉莎 B。建议集中审阅发量和浅麦色饱和度。"
+        }
+      }
+    }
+  },
+  "startUTC": "2026-12-27T11:14:04+00:00",
+  "timesUTC": {
+    "preflight": "2026-12-27T11:17:40.302643+00:00",
+    "daryl": "2026-12-27T11:25:19.554290+00:00",
+    "misasa": "2026-12-27T11:25:24.277630+00:00",
+    "selene": "2026-12-27T11:25:28.107794+00:00",
+    "elan": "2026-12-27T11:25:31.574244+00:00",
+    "build": "2026-12-27T11:28:30.717560+00:00",
+    "verify": "2026-12-27T11:29:01.900274+00:00",
+    "review": "2026-12-27T11:31:39.448188+00:00",
+    "finish": "2026-12-27T11:34:53.229168+00:00"
+  },
+  "elapsedSeconds": 1249,
+  "cost": 0,
+  "check": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py check",
+  "commands": {
+    "preflight": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py preflight",
+    "daryl": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py daryl",
+    "misasa": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py misasa",
+    "selene": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py selene",
+    "elan": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py elan",
+    "build": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py build",
+    "verify": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py verify",
+    "review": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py review",
+    "finish": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task082_run.py finish"
+  },
+  "next": null,
+  "instructions": "在工程根先执行 check，确认既有产物身份后只续首个未完成阶段。每人图源在 scripts/task082_角色名.py，配对状态单独渲染。独立进程 verify 只读包并回读，禁止重复建包或覆盖未知文件。交接后停止。"
+}

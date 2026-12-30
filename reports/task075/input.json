@@ -1,0 +1,41 @@
+{
+ "CP017": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "parent": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "60a303a19786721846a3acbcd3a88274cde97ad4741ab91da48116b0b448a015",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "installed": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1"
+ },
+ "backup": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1"
+ },
+ "identities": [
+  "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+  "995bb2ab86fd9281c6b42cb57d47fad3fb8a2bd31f542289fbd6a6985275e9b8",
+  "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c"
+ ],
+ "commit": "4b5db0ad1220ae4af887658cdf03bdf9f61d731d",
+ "time": "2026-12-27T18:32:52"
+}

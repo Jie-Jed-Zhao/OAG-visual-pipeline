@@ -1,0 +1,52 @@
+{
+  "checkpoint": "CP011",
+  "fieldDecision": "Human PASS within tested male joint specimen scope",
+  "originalSHA256": {
+    "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+    "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+    "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+    "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+  },
+  "jointSHA256": {
+    "resources.assets.resS": "6a261776854d09ff59fc98c1114c7afcb553e8548204ea27d4cce89d1530bf07",
+    "sharedassets1.assets": "b790e43ae3ff87c213cfe655df92203d06f31d8fa5f024d979f3b57953964cc4",
+    "sharedassets1.assets.resS": "84b4a55b5ba7375bc30e818d129f129014832d5dc56fed22aec902b15baae3c1",
+    "sharedassets2.assets": "b4e8bd3b39fc7affdd3648e9b9b75b815b79b05d1bda0e57b149123561856fed",
+    "sharedassets2.assets.resS": "44945f1561e5da8d81bcdfaa776aed8703b22ece484ee2f77b168065228ff63d"
+  },
+  "partialRollbackAfter": 3,
+  "fullRestore": true,
+  "events": {
+    "partial-ee6e7e50eda747ac91d0b829b013e6e2.json": "partial",
+    "partial-restored-0e11489f7db941d39cc38520fee3b62b.json": "original",
+    "full-e8861b788a1546c09d1a4c59d8cdcfd0.json": "candidate",
+    "full-restored-2646e1a67ad44abea86c09f20518cb83.json": "original",
+    "before-d5b113d86ae14e4bb4e15090be8ac26b.json": "original",
+    "deployed-4a6c2e3d8f394a72940cb5ffd5123d3f.json": "candidate",
+    "restore-681427a70b6b4e72997930f0f45955b3.json": "original"
+  },
+  "offline": {
+    "poses": [
+      "Idle",
+      "Attack",
+      "Hit",
+      "Casting1",
+      "Hostile_Casting"
+    ],
+    "tints": [
+      "base",
+      "shade",
+      "hair",
+      "eye"
+    ],
+    "changedSprites": 58,
+    "textureCount": 14,
+    "staticMatch": true,
+    "battleReferenceSHA256": "fb704f7bcd800a4e65122b32349bf8f5b26c945e93d17a700750d94b09dd1505",
+    "reverseToCP010": {
+      "R": 16707,
+      "S2": 5068
+    }
+  }
+}

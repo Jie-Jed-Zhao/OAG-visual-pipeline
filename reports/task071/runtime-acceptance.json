@@ -1,0 +1,11 @@
+{
+ "utc": "2026-12-26T13:14:23.720469+00:00",
+ "source": "Human",
+ "result": "PASS",
+ "scope": "Corrected male bald appearance functions normally in game",
+ "candidate": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "run": "deploy-176382a96ec041fc99a4dcfe53b297e4",
+ "stageA": "23da60560f25089b60d6dccfa7e6365d6a614553cd28a68d6f5fd422d38e049c",
+ "stageARecordsVerified": true,
+ "stageBOwnershipVerified": true
+}

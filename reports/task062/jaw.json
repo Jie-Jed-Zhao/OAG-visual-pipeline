@@ -1,0 +1,11 @@
+{
+ "roi": [
+  383,
+  464,
+  495,
+  580
+ ],
+ "rear": 3827,
+ "withUnderlay": 3877,
+ "underlayOnly": 50
+}

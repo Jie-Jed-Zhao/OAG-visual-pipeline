@@ -1,0 +1,1560 @@
+{
+ "counts": {
+  "MH": {
+   "total": 27,
+   "produced": [
+    "MH1",
+    "MH2",
+    "MH5",
+    "MH7",
+    "MH12",
+    "MH23",
+    "MH24",
+    "MH29"
+   ],
+   "remaining": [
+    "MH3",
+    "MH4",
+    "MH6",
+    "MH8",
+    "MH9",
+    "MH10",
+    "MH14",
+    "MH18",
+    "MH19",
+    "MH20",
+    "MH28",
+    "MH31",
+    "MH33",
+    "MH37",
+    "MH38",
+    "MH39",
+    "MH45",
+    "MH46",
+    "MH47"
+   ],
+   "sharedBattleOnly": [
+    "MH3",
+    "MH4"
+   ]
+  },
+  "FH": {
+   "total": 29,
+   "produced": [
+    "FH2",
+    "FH3",
+    "FH4",
+    "FH7",
+    "FH15",
+    "FH21",
+    "FH26",
+    "FH32",
+    "FH34",
+    "FH35",
+    "FH44"
+   ],
+   "remaining": [
+    "FH1",
+    "FH5",
+    "FH6",
+    "FH8",
+    "FH9",
+    "FH11",
+    "FH13",
+    "FH16",
+    "FH17",
+    "FH22",
+    "FH25",
+    "FH27",
+    "FH29",
+    "FH30",
+    "FH36",
+    "FH41",
+    "FH42",
+    "FH43"
+   ],
+   "sharedBattleOnly": [
+    "FH1",
+    "FH5",
+    "FH29"
+   ]
+  }
+ },
+ "batch": {
+  "MH": [
+   3,
+   4,
+   6,
+   8,
+   9
+  ],
+  "FH": [
+   1,
+   5,
+   6,
+   8,
+   9,
+   29
+  ]
+ },
+ "inventory": {
+  "MH1": {
+   "static": [
+    "S2:2052",
+    "S2:1308",
+    "S2:1342"
+   ],
+   "battle": [
+    "S2:1097",
+    "S2:1098",
+    "S2:2505",
+    "S2:2441"
+   ],
+   "root": "S2:3559",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [
+    "S2:2052",
+    "S2:1308",
+    "S2:1342"
+   ],
+   "battleChanged": [
+    "S2:1098"
+   ]
+  },
+  "MH2": {
+   "static": [
+    "S2:1686",
+    "S2:1709",
+    "S2:2147"
+   ],
+   "battle": [
+    "S2:1108",
+    "S2:2357",
+    "S2:2503",
+    "S2:1021"
+   ],
+   "root": "S2:3473",
+   "gender": 0,
+   "selected": false,
+   "staticChanged": [
+    "S2:1709"
+   ],
+   "battleChanged": [
+    "S2:1021"
+   ]
+  },
+  "MH3": {
+   "static": [
+    "S1:1732",
+    "S1:2287",
+    "S1:2420",
+    "S1:1779"
+   ],
+   "battle": [
+    "S2:1053",
+    "S2:1007",
+    "S2:2344",
+    "S2:2406"
+   ],
+   "root": "S2:2593",
+   "gender": 1,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": [
+    "S2:2344",
+    "S2:2406"
+   ]
+  },
+  "MH4": {
+   "static": [
+    "S2:1364",
+    "S2:1306",
+    "S2:1486",
+    "S2:2029"
+   ],
+   "battle": [
+    "S2:2498",
+    "S2:954",
+    "S2:1024",
+    "S2:2458"
+   ],
+   "root": "S2:2756",
+   "gender": 1,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": [
+    "S2:1024",
+    "S2:2458"
+   ]
+  },
+  "MH5": {
+   "static": [
+    "S2:1943",
+    "S2:1551",
+    "S2:1386"
+   ],
+   "battle": [
+    "S2:1062",
+    "S2:2365",
+    "S2:1054"
+   ],
+   "root": "S2:3320",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [
+    "S2:1551"
+   ],
+   "battleChanged": [
+    "S2:1054"
+   ]
+  },
+  "MH6": {
+   "static": [
+    "S2:1689",
+    "S2:1733",
+    "S2:1176",
+    "S2:1310"
+   ],
+   "battle": [
+    "S2:2471",
+    "S2:2370",
+    "S2:2473",
+    "S2:1025"
+   ],
+   "root": "S2:3444",
+   "gender": 0,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH7": {
+   "static": [
+    "S2:2121",
+    "S2:2117",
+    "S2:1906"
+   ],
+   "battle": [
+    "S2:1056",
+    "S2:2459",
+    "S2:2523"
+   ],
+   "root": "S2:3960",
+   "gender": 0,
+   "selected": false,
+   "staticChanged": [
+    "S2:2117"
+   ],
+   "battleChanged": [
+    "S2:1056"
+   ]
+  },
+  "MH8": {
+   "static": [
+    "S2:1414",
+    "S2:1780",
+    "S2:2034",
+    "S2:1690"
+   ],
+   "battle": [
+    "S2:2455"
+   ],
+   "root": "S2:2665",
+   "gender": 2,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH9": {
+   "static": [
+    "S2:1946",
+    "S2:1677",
+    "S2:2072",
+    "S2:1933"
+   ],
+   "battle": [
+    "S2:1034",
+    "S2:1143",
+    "S2:2395"
+   ],
+   "root": "S2:2630",
+   "gender": 2,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH10": {
+   "static": [
+    "S2:1660",
+    "S2:1434",
+    "S2:1741",
+    "S2:1512"
+   ],
+   "battle": [
+    "S2:967",
+    "S2:2457",
+    "S2:2378"
+   ],
+   "root": "S2:3338",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH12": {
+   "static": [
+    "S2:1403",
+    "S2:1856",
+    "S2:2276",
+    "S2:1757"
+   ],
+   "battle": [
+    "S2:2379",
+    "S2:2363",
+    "S2:2506",
+    "S2:1037"
+   ],
+   "root": "S2:3826",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [
+    "S2:1403",
+    "S2:1856",
+    "S2:2276",
+    "S2:1757"
+   ],
+   "battleChanged": [
+    "S2:2363",
+    "S2:1037"
+   ]
+  },
+  "MH14": {
+   "static": [
+    "S2:1254",
+    "S2:2019",
+    "S2:2038"
+   ],
+   "battle": [
+    "S2:2426",
+    "S2:2452",
+    "S2:2438"
+   ],
+   "root": "S2:3578",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH18": {
+   "static": [
+    "S2:2269",
+    "S2:2055"
+   ],
+   "battle": [
+    "S2:1038",
+    "S2:1085"
+   ],
+   "root": "S2:2853",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH19": {
+   "static": [
+    "S2:1861",
+    "S2:1591",
+    "S2:1221",
+    "S2:2125"
+   ],
+   "battle": [
+    "S2:1113",
+    "S2:2383",
+    "S2:2392"
+   ],
+   "root": "S2:2994",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH20": {
+   "static": [
+    "S2:1659",
+    "S2:1405",
+    "S2:1873"
+   ],
+   "battle": [
+    "S2:2353",
+    "S2:2522",
+    "S2:2323"
+   ],
+   "root": "S2:3394",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH23": {
+   "static": [
+    "S2:1823",
+    "S2:2184",
+    "S2:2249",
+    "S2:1929"
+   ],
+   "battle": [
+    "S2:2334",
+    "S2:2469",
+    "S2:2331",
+    "S2:1077"
+   ],
+   "root": "S2:3177",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [
+    "S2:1823",
+    "S2:2184",
+    "S2:2249",
+    "S2:1929"
+   ],
+   "battleChanged": [
+    "S2:2469",
+    "S2:1077"
+   ]
+  },
+  "MH24": {
+   "static": [
+    "S2:1430",
+    "S2:1655",
+    "S2:1775"
+   ],
+   "battle": [
+    "S2:2347",
+    "S2:2527",
+    "S2:2354"
+   ],
+   "root": "S2:2849",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [
+    "S2:1430",
+    "S2:1655",
+    "S2:1775"
+   ],
+   "battleChanged": [
+    "S2:2527"
+   ]
+  },
+  "MH28": {
+   "static": [
+    "S2:2002",
+    "S2:1549",
+    "S2:2025",
+    "S2:2030"
+   ],
+   "battle": [
+    "S2:2420",
+    "S2:2337",
+    "S2:2421",
+    "S2:2520"
+   ],
+   "root": "S2:3392",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH29": {
+   "static": [
+    "S2:1311",
+    "S2:1969",
+    "S2:2195",
+    "S2:2279"
+   ],
+   "battle": [
+    "S2:1121",
+    "S2:2335",
+    "S2:1030",
+    "S2:2528"
+   ],
+   "root": "S2:2709",
+   "gender": 0,
+   "selected": false,
+   "staticChanged": [
+    "S2:1311",
+    "S2:1969",
+    "S2:2195",
+    "S2:2279"
+   ],
+   "battleChanged": [
+    "S2:2335",
+    "S2:2528"
+   ]
+  },
+  "MH31": {
+   "static": [
+    "S2:2183",
+    "S2:2012",
+    "S2:1682",
+    "S2:1548",
+    "S2:1747"
+   ],
+   "battle": [
+    "S2:2451",
+    "S2:1094",
+    "S2:972",
+    "S2:1134",
+    "S2:2475"
+   ],
+   "root": "S2:3214",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH33": {
+   "static": [
+    "S2:1712",
+    "S2:1236",
+    "S2:1479",
+    "S2:2086",
+    "S2:1902"
+   ],
+   "battle": [
+    "S2:1068",
+    "S2:2360",
+    "S2:1010",
+    "S2:973",
+    "S2:964"
+   ],
+   "root": "S2:3640",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH37": {
+   "static": [
+    "S2:1980",
+    "S2:1887",
+    "S2:1396"
+   ],
+   "battle": [
+    "S2:2480",
+    "S2:1023",
+    "S2:2467"
+   ],
+   "root": "S2:3440",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH38": {
+   "static": [
+    "S2:1555",
+    "S2:2116",
+    "S2:1605",
+    "S2:2037"
+   ],
+   "battle": [
+    "S2:999",
+    "S2:1124",
+    "S2:1080",
+    "S2:1146"
+   ],
+   "root": "S2:3590",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH39": {
+   "static": [
+    "S2:1764",
+    "S2:1496",
+    "S2:1463",
+    "S2:1420"
+   ],
+   "battle": [
+    "S2:2340",
+    "S2:1029",
+    "S2:1112",
+    "S2:2377",
+    "S2:971"
+   ],
+   "root": "S2:3206",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH45": {
+   "static": [
+    "S2:1862",
+    "S2:2058",
+    "S2:2003"
+   ],
+   "battle": [
+    "S2:1003",
+    "S2:1083"
+   ],
+   "root": "S2:3695",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH46": {
+   "static": [
+    "S2:1480",
+    "S2:1688",
+    "S2:1812",
+    "S2:1988"
+   ],
+   "battle": [
+    "S2:1052",
+    "S2:1009"
+   ],
+   "root": "S2:3696",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "MH47": {
+   "static": [
+    "S2:1509",
+    "S2:1404",
+    "S2:2000"
+   ],
+   "battle": [
+    "S2:2390",
+    "S2:1101"
+   ],
+   "root": "S2:2829",
+   "gender": 2,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH1": {
+   "static": [
+    "S2:1322",
+    "S2:1488",
+    "S2:1989"
+   ],
+   "battle": [
+    "S2:1097",
+    "S2:1098",
+    "S2:2505",
+    "S2:2441"
+   ],
+   "root": "S2:3559",
+   "gender": 2,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": [
+    "S2:1098"
+   ]
+  },
+  "FH2": {
+   "static": [
+    "S2:1318",
+    "S2:1153",
+    "S2:1815"
+   ],
+   "battle": [
+    "S2:1108",
+    "S2:2357",
+    "S2:2503",
+    "S2:1021"
+   ],
+   "root": "S2:3473",
+   "gender": 0,
+   "selected": false,
+   "staticChanged": [
+    "S2:1153"
+   ],
+   "battleChanged": [
+    "S2:1021"
+   ]
+  },
+  "FH3": {
+   "static": [
+    "S1:1719",
+    "S1:2500",
+    "S1:2185",
+    "S1:2307"
+   ],
+   "battle": [
+    "S2:1053",
+    "S2:1007",
+    "S2:2344",
+    "S2:2406"
+   ],
+   "root": "S2:2593",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S1:1719",
+    "S1:2500",
+    "S1:2185",
+    "S1:2307"
+   ],
+   "battleChanged": [
+    "S2:2344",
+    "S2:2406"
+   ]
+  },
+  "FH4": {
+   "static": [
+    "S2:1623",
+    "S2:1781",
+    "S2:1297",
+    "S2:1783"
+   ],
+   "battle": [
+    "S2:2498",
+    "S2:954",
+    "S2:1024",
+    "S2:2458"
+   ],
+   "root": "S2:2756",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1623",
+    "S2:1781",
+    "S2:1297",
+    "S2:1783"
+   ],
+   "battleChanged": [
+    "S2:1024",
+    "S2:2458"
+   ]
+  },
+  "FH5": {
+   "static": [
+    "S2:1298",
+    "S2:1597",
+    "S2:2004"
+   ],
+   "battle": [
+    "S2:1062",
+    "S2:2365",
+    "S2:1054"
+   ],
+   "root": "S2:3320",
+   "gender": 2,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": [
+    "S2:1054"
+   ]
+  },
+  "FH6": {
+   "static": [
+    "S2:1816",
+    "S2:1158",
+    "S2:2141",
+    "S2:1602"
+   ],
+   "battle": [
+    "S2:2471",
+    "S2:2370",
+    "S2:2473",
+    "S2:1025"
+   ],
+   "root": "S2:3444",
+   "gender": 0,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH7": {
+   "static": [
+    "S2:1441",
+    "S2:1220",
+    "S2:1863"
+   ],
+   "battle": [
+    "S2:1056",
+    "S2:2459",
+    "S2:2523"
+   ],
+   "root": "S2:3960",
+   "gender": 0,
+   "selected": false,
+   "staticChanged": [
+    "S2:1220"
+   ],
+   "battleChanged": [
+    "S2:1056"
+   ]
+  },
+  "FH8": {
+   "static": [
+    "S2:1161",
+    "S2:1423",
+    "S2:2027"
+   ],
+   "battle": [
+    "S2:2455"
+   ],
+   "root": "S2:2665",
+   "gender": 2,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH9": {
+   "static": [
+    "S2:1958",
+    "S2:1451",
+    "S2:1961",
+    "S2:2280"
+   ],
+   "battle": [
+    "S2:1034",
+    "S2:1143",
+    "S2:2395"
+   ],
+   "root": "S2:2630",
+   "gender": 2,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH11": {
+   "static": [
+    "S2:2256",
+    "S2:1658",
+    "S2:1970",
+    "S2:1924"
+   ],
+   "battle": [
+    "S2:2321",
+    "S2:2481",
+    "S2:1078"
+   ],
+   "root": "S2:2930",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH13": {
+   "static": [
+    "S2:2120",
+    "S2:1467",
+    "S2:1926",
+    "S2:1656"
+   ],
+   "battle": [
+    "S2:1012",
+    "S2:1125",
+    "S2:1089",
+    "S2:1048"
+   ],
+   "root": "S2:3732",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH15": {
+   "static": [
+    "S2:1415",
+    "S2:1615",
+    "S2:1950",
+    "S2:1449"
+   ],
+   "battle": [
+    "S2:2326",
+    "S2:2442",
+    "S2:1090",
+    "S2:1061"
+   ],
+   "root": "S2:3481",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1415",
+    "S2:1615",
+    "S2:1950",
+    "S2:1449"
+   ],
+   "battleChanged": [
+    "S2:2442",
+    "S2:1061"
+   ]
+  },
+  "FH16": {
+   "static": [
+    "S2:1578",
+    "S2:2017",
+    "S2:2048",
+    "S2:1858"
+   ],
+   "battle": [
+    "S2:2366",
+    "S2:1000",
+    "S2:1064",
+    "S2:2330"
+   ],
+   "root": "S2:2884",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH17": {
+   "static": [
+    "S2:2268",
+    "S2:1314",
+    "S2:1180",
+    "S2:1198"
+   ],
+   "battle": [
+    "S2:2460",
+    "S2:2472",
+    "S2:995"
+   ],
+   "root": "S2:3077",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH21": {
+   "static": [
+    "S2:1853",
+    "S2:1769",
+    "S2:2153",
+    "S2:1237"
+   ],
+   "battle": [
+    "S2:2414",
+    "S2:2394",
+    "S2:2403",
+    "S2:1088"
+   ],
+   "root": "S2:2575",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1853",
+    "S2:1769",
+    "S2:2153",
+    "S2:1237"
+   ],
+   "battleChanged": [
+    "S2:2394",
+    "S2:1088"
+   ]
+  },
+  "FH22": {
+   "static": [
+    "S2:1511",
+    "S2:1226",
+    "S2:1437",
+    "S2:1181"
+   ],
+   "battle": [
+    "S2:992",
+    "S2:962",
+    "S2:2443"
+   ],
+   "root": "S2:3781",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH25": {
+   "static": [
+    "S2:2233",
+    "S2:1224",
+    "S2:2284",
+    "S2:1351"
+   ],
+   "battle": [
+    "S2:969",
+    "S2:2418",
+    "S2:1045",
+    "S2:988"
+   ],
+   "root": "S2:3060",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH26": {
+   "static": [
+    "S2:1519",
+    "S2:2241",
+    "S2:1455",
+    "S2:2061"
+   ],
+   "battle": [
+    "S2:1144",
+    "S2:1103",
+    "S2:960",
+    "S2:1106"
+   ],
+   "root": "S2:3411",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1519",
+    "S2:2241",
+    "S2:1455",
+    "S2:2061"
+   ],
+   "battleChanged": [
+    "S2:1103",
+    "S2:1106"
+   ]
+  },
+  "FH27": {
+   "static": [
+    "S2:2129",
+    "S2:2021",
+    "S2:1705",
+    "S2:1947"
+   ],
+   "battle": [
+    "S2:2423",
+    "S2:2419",
+    "S2:2504",
+    "S2:2508"
+   ],
+   "root": "S2:3447",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH29": {
+   "static": [
+    "S2:1272",
+    "S2:2222",
+    "S2:1321",
+    "S2:1671"
+   ],
+   "battle": [
+    "S2:1121",
+    "S2:2335",
+    "S2:1030",
+    "S2:2528"
+   ],
+   "root": "S2:2709",
+   "gender": 0,
+   "selected": true,
+   "staticChanged": [],
+   "battleChanged": [
+    "S2:2335",
+    "S2:2528"
+   ]
+  },
+  "FH30": {
+   "static": [
+    "S2:2066",
+    "S2:1628",
+    "S2:1607",
+    "S2:1801"
+   ],
+   "battle": [
+    "S2:963",
+    "S2:2362",
+    "S2:1148",
+    "S2:1130"
+   ],
+   "root": "S2:3956",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH32": {
+   "static": [
+    "S2:1649",
+    "S2:2301",
+    "S2:2053",
+    "S2:1600"
+   ],
+   "battle": [
+    "S2:991",
+    "S2:2447",
+    "S2:1140",
+    "S2:1115"
+   ],
+   "root": "S2:3424",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1649",
+    "S2:2301",
+    "S2:2053",
+    "S2:1600"
+   ],
+   "battleChanged": [
+    "S2:2447",
+    "S2:1115"
+   ]
+  },
+  "FH34": {
+   "static": [
+    "S2:2260",
+    "S2:1692",
+    "S2:1582",
+    "S2:1581"
+   ],
+   "battle": [
+    "S2:1136",
+    "S2:2417",
+    "S2:2492",
+    "S2:2349"
+   ],
+   "root": "S2:3205",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1692",
+    "S2:1581"
+   ],
+   "battleChanged": [
+    "S2:2417",
+    "S2:2349"
+   ]
+  },
+  "FH35": {
+   "static": [
+    "S2:2075",
+    "S2:1566",
+    "S2:1179",
+    "S2:1156"
+   ],
+   "battle": [
+    "S2:982",
+    "S2:1035",
+    "S2:975",
+    "S2:1075"
+   ],
+   "root": "S2:2988",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:2075",
+    "S2:1566",
+    "S2:1179",
+    "S2:1156"
+   ],
+   "battleChanged": [
+    "S2:1035",
+    "S2:1075"
+   ]
+  },
+  "FH36": {
+   "static": [
+    "S2:1667",
+    "S2:1384",
+    "S2:2190",
+    "S2:1481"
+   ],
+   "battle": [
+    "S2:996",
+    "S2:2450",
+    "S2:1011",
+    "S2:2425"
+   ],
+   "root": "S2:3272",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH41": {
+   "static": [
+    "S2:2198",
+    "S2:1571",
+    "S2:2179",
+    "S2:2309"
+   ],
+   "battle": [
+    "S2:2382",
+    "S2:1141"
+   ],
+   "root": "S2:2807",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH42": {
+   "static": [
+    "S2:1685",
+    "S2:2071",
+    "S2:2300"
+   ],
+   "battle": [
+    "S2:955",
+    "S2:961"
+   ],
+   "root": "S2:3600",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH43": {
+   "static": [
+    "S2:1341",
+    "S2:1277",
+    "S2:1799"
+   ],
+   "battle": [
+    "S2:1107",
+    "S2:2361",
+    "S2:2489"
+   ],
+   "root": "S2:3548",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [],
+   "battleChanged": []
+  },
+  "FH44": {
+   "static": [
+    "S2:1936",
+    "S2:1937",
+    "S2:1710",
+    "S2:1513"
+   ],
+   "battle": [
+    "S2:2477",
+    "S2:1055",
+    "S2:2373"
+   ],
+   "root": "S2:2701",
+   "gender": 1,
+   "selected": false,
+   "staticChanged": [
+    "S2:1936",
+    "S2:1937",
+    "S2:1710",
+    "S2:1513"
+   ],
+   "battleChanged": [
+    "S2:2477",
+    "S2:1055"
+   ]
+  }
+ },
+ "shared": {
+  "S2:1097": [
+   "MH1",
+   "FH1"
+  ],
+  "S2:1098": [
+   "MH1",
+   "FH1"
+  ],
+  "S2:2505": [
+   "MH1",
+   "FH1"
+  ],
+  "S2:2441": [
+   "MH1",
+   "FH1"
+  ],
+  "S2:1108": [
+   "MH2",
+   "FH2"
+  ],
+  "S2:2357": [
+   "MH2",
+   "FH2"
+  ],
+  "S2:2503": [
+   "MH2",
+   "FH2"
+  ],
+  "S2:1021": [
+   "MH2",
+   "FH2"
+  ],
+  "S2:1053": [
+   "MH3",
+   "FH3"
+  ],
+  "S2:1007": [
+   "MH3",
+   "FH3"
+  ],
+  "S2:2344": [
+   "MH3",
+   "FH3"
+  ],
+  "S2:2406": [
+   "MH3",
+   "FH3"
+  ],
+  "S2:2498": [
+   "MH4",
+   "FH4"
+  ],
+  "S2:954": [
+   "MH4",
+   "FH4"
+  ],
+  "S2:1024": [
+   "MH4",
+   "FH4"
+  ],
+  "S2:2458": [
+   "MH4",
+   "FH4"
+  ],
+  "S2:1062": [
+   "MH5",
+   "FH5"
+  ],
+  "S2:2365": [
+   "MH5",
+   "FH5"
+  ],
+  "S2:1054": [
+   "MH5",
+   "FH5"
+  ],
+  "S2:2471": [
+   "MH6",
+   "FH6"
+  ],
+  "S2:2370": [
+   "MH6",
+   "FH6"
+  ],
+  "S2:2473": [
+   "MH6",
+   "FH6"
+  ],
+  "S2:1025": [
+   "MH6",
+   "FH6"
+  ],
+  "S2:1056": [
+   "MH7",
+   "FH7"
+  ],
+  "S2:2459": [
+   "MH7",
+   "FH7"
+  ],
+  "S2:2523": [
+   "MH7",
+   "FH7"
+  ],
+  "S2:2455": [
+   "MH8",
+   "FH8"
+  ],
+  "S2:1034": [
+   "MH9",
+   "FH9"
+  ],
+  "S2:1143": [
+   "MH9",
+   "FH9"
+  ],
+  "S2:2395": [
+   "MH9",
+   "FH9"
+  ],
+  "S2:1121": [
+   "MH29",
+   "FH29"
+  ],
+  "S2:2335": [
+   "MH29",
+   "FH29"
+  ],
+  "S2:1030": [
+   "MH29",
+   "FH29"
+  ],
+  "S2:2528": [
+   "MH29",
+   "FH29"
+  ]
+ },
+ "other": {
+  "S1:44226": {
+   "category": "Face",
+   "name": "DragonicFuryFace",
+   "M": [
+    null,
+    "R:3241"
+   ],
+   "F": [
+    null,
+    "R:3478"
+   ],
+   "roots": [
+    "S1:14842"
+   ],
+   "gender": 3,
+   "tail": 4
+  },
+  "S2:7467": {
+   "category": "Face",
+   "name": "CustomFace01",
+   "M": [],
+   "F": [],
+   "roots": [
+    "S2:3184"
+   ],
+   "gender": 3,
+   "tail": 4
+  },
+  "R:18776": {
+   "category": "Beard",
+   "name": "Beard00",
+   "M": [
+    null
+   ],
+   "F": [],
+   "roots": [
+    null
+   ]
+  },
+  "S2:7482": {
+   "category": "Hair",
+   "name": "CustomHair01",
+   "M": [
+    null
+   ],
+   "F": [
+    null
+   ],
+   "roots": [
+    "S2:3848"
+   ],
+   "alternate": false,
+   "gender": 3,
+   "frontBack": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2:7483": {
+   "category": "Hair",
+   "name": "CustomHair02",
+   "M": [
+    null
+   ],
+   "F": [
+    null
+   ],
+   "roots": [
+    "S2:3238"
+   ],
+   "alternate": false,
+   "gender": 3,
+   "frontBack": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2:7484": {
+   "category": "Hair",
+   "name": "CustomHair03",
+   "M": [
+    null
+   ],
+   "F": [
+    null
+   ],
+   "roots": [
+    "S2:3285"
+   ],
+   "alternate": false,
+   "gender": 3,
+   "frontBack": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2:7485": {
+   "category": "Hair",
+   "name": "CustomHair04",
+   "M": [
+    null
+   ],
+   "F": [
+    null
+   ],
+   "roots": [
+    "S2:3427"
+   ],
+   "alternate": false,
+   "gender": 3,
+   "frontBack": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2:7486": {
+   "category": "Hair",
+   "name": "CustomHair05",
+   "M": [
+    null
+   ],
+   "F": [
+    null
+   ],
+   "roots": [
+    "S2:3232"
+   ],
+   "alternate": false,
+   "gender": 3,
+   "frontBack": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2:11439": {
+   "category": "Head",
+   "name": "",
+   "M": [
+    "S1:1796",
+    "S1:1862",
+    "S1:2423",
+    "S1:1751",
+    "S1:2171",
+    "S1:1556"
+   ],
+   "F": [
+    "S1:2385",
+    "S1:2101",
+    "S1:2303"
+   ],
+   "roots": [],
+   "instances": 383
+  }
+ },
+ "unread": []
+}

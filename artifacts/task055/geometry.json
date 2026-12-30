@@ -1,0 +1,37 @@
+{
+ "candidate": {
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "1c1fad687addf0cb1d46cdf8982dcd0b1adeddff7a0ba39bb7c11c23e3a6e629",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "fa25c81bde191089573b402f988b621b110b175cb955a7ec9495b39fec9c6c76",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "atlas": "S1:43865",
+ "other": 6,
+ "translation": {
+  "S1:2287": {
+   "vertices": 12,
+   "before": [
+    -357,
+    86
+   ],
+   "after": [
+    -357,
+    78
+   ],
+   "maxError": 2.980232238769531e-07
+  },
+  "S1:1732": {
+   "vertices": 8,
+   "before": [
+    332,
+    210
+   ],
+   "after": [
+    332,
+    202
+   ],
+   "maxError": 2.980232238769531e-07
+  }
+ }
+}

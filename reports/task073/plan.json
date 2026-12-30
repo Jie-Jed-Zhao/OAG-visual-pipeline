@@ -1,0 +1,481 @@
+{
+ "commit": "4b5db0ad1220ae4af887658cdf03bdf9f61d731d",
+ "parent": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "original": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1"
+ },
+ "targets": {
+  "R:2826": {
+   "classID": "S1:44429",
+   "slots": [
+    "R:2826",
+    null,
+    "R:3009",
+    "R:3501"
+   ],
+   "root": "S1:11075",
+   "body": 40,
+   "direct": {
+    "S1:44429": [
+     "CharacterClass",
+     "Priest"
+    ]
+   },
+   "metadata": {
+    "name": "PriestFemalePortrait",
+    "atlas": "R:18559",
+    "texture": "R:223",
+    "size": [
+     1300,
+     1300
+    ],
+    "packing": 0,
+    "objectChanged": false,
+    "A": "7511eefd5be18b75faf67e803aaa266e52d27ed260ade6f450a19d959ab7876d",
+    "verticesA": 218,
+    "visibleA": true,
+    "CP": "7511eefd5be18b75faf67e803aaa266e52d27ed260ade6f450a19d959ab7876d",
+    "verticesCP": 218,
+    "visibleCP": true
+   },
+   "UV": {
+    "file": "R",
+    "name": "PriestFemalePortrait",
+    "texture": 223,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     -175,
+     0
+    ],
+    "bbox": [
+     177,
+     91,
+     1192,
+     1300
+    ]
+   },
+   "neighbors": [
+    "R:1528",
+    "R:1666",
+    "R:1854",
+    "R:1901",
+    "R:1909",
+    "R:1916",
+    "R:2031",
+    "R:2451",
+    "R:2591",
+    "R:3001",
+    "R:3216",
+    "R:3535",
+    "R:3907",
+    "R:4134",
+    "R:4261",
+    "R:4272",
+    "R:4332",
+    "R:4349"
+   ],
+   "texture": [
+    2048,
+    2048,
+    12,
+    197955840,
+    5592432
+   ],
+   "layers": [
+    [
+     "S2:1656",
+     "hair"
+    ],
+    [
+     "R:3009",
+     "base"
+    ],
+    [
+     "R:3501",
+     "shade"
+    ],
+    [
+     "R:2826",
+     null
+    ],
+    [
+     "S1:2385",
+     "base"
+    ],
+    [
+     "S1:2101",
+     "shade"
+    ],
+    [
+     "S2:2120",
+     "shade"
+    ],
+    [
+     "S1:2303",
+     null
+    ],
+    [
+     null,
+     "hair"
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     "S2:2035",
+     null
+    ],
+    [
+     "S2:1613",
+     "eye"
+    ],
+    [
+     "S2:1173",
+     null
+    ],
+    [
+     "S2:2278",
+     null
+    ],
+    [
+     "S2:1467",
+     "hair"
+    ],
+    [
+     "S2:1926",
+     null
+    ]
+   ]
+  },
+  "R:2761": {
+   "classID": "S1:44440",
+   "slots": [
+    "R:2761",
+    null,
+    "R:2913",
+    "R:2813"
+   ],
+   "root": "S1:6065",
+   "body": 33,
+   "direct": {
+    "S1:44440": [
+     "CharacterClass",
+     "BishopClass"
+    ]
+   },
+   "metadata": {
+    "name": "Bishop_Portrait_Female",
+    "atlas": "R:18559",
+    "texture": "R:244",
+    "size": [
+     1300,
+     1300
+    ],
+    "packing": 0,
+    "objectChanged": false,
+    "A": "4af096332be39f126b2b01f2b38b92c45c6494adec817815de09f1054dc5cf3c",
+    "verticesA": 135,
+    "visibleA": true,
+    "CP": "4af096332be39f126b2b01f2b38b92c45c6494adec817815de09f1054dc5cf3c",
+    "verticesCP": 135,
+    "visibleCP": true
+   },
+   "UV": {
+    "file": "R",
+    "name": "Bishop_Portrait_Female",
+    "texture": 244,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     628,
+     663
+    ],
+    "bbox": [
+     170,
+     593,
+     903,
+     1300
+    ]
+   },
+   "neighbors": [
+    "R:1546",
+    "R:1641",
+    "R:2190",
+    "R:2252",
+    "R:2382",
+    "R:2767",
+    "R:2808",
+    "R:3222",
+    "R:3281",
+    "R:3500",
+    "R:3695",
+    "R:3824",
+    "R:3859",
+    "R:3893",
+    "R:4034",
+    "R:4045",
+    "R:4068",
+    "R:4431"
+   ],
+   "texture": [
+    2048,
+    2048,
+    12,
+    360136240,
+    5592432
+   ],
+   "layers": [
+    [
+     "S2:1656",
+     "hair"
+    ],
+    [
+     "R:2913",
+     "base"
+    ],
+    [
+     "R:2813",
+     "shade"
+    ],
+    [
+     "R:2761",
+     null
+    ],
+    [
+     "S1:2385",
+     "base"
+    ],
+    [
+     "S1:2101",
+     "shade"
+    ],
+    [
+     "S2:2120",
+     "shade"
+    ],
+    [
+     "S1:2303",
+     null
+    ],
+    [
+     null,
+     "hair"
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     "S2:2035",
+     null
+    ],
+    [
+     "S2:1613",
+     "eye"
+    ],
+    [
+     "S2:1173",
+     null
+    ],
+    [
+     "S2:2278",
+     null
+    ],
+    [
+     "S2:1467",
+     "hair"
+    ],
+    [
+     "S2:1926",
+     null
+    ]
+   ]
+  },
+  "R:3656": {
+   "classID": "S1:44492",
+   "slots": [
+    "R:3656",
+    null,
+    "R:2718",
+    "R:2948"
+   ],
+   "root": "S1:9157",
+   "body": 47,
+   "direct": {
+    "S1:44492": [
+     "CharacterClass",
+     "Saint"
+    ]
+   },
+   "metadata": {
+    "name": "Saintess_Portrait_Female",
+    "atlas": "R:18559",
+    "texture": "R:240",
+    "size": [
+     1300,
+     1300
+    ],
+    "packing": 0,
+    "objectChanged": false,
+    "A": "d22865729b54d570ddeb9fa4004e7a52f32f4febefb9a8c3a9581ab2dd5c9daf",
+    "verticesA": 167,
+    "visibleA": true,
+    "CP": "d22865729b54d570ddeb9fa4004e7a52f32f4febefb9a8c3a9581ab2dd5c9daf",
+    "verticesCP": 167,
+    "visibleCP": true
+   },
+   "UV": {
+    "file": "R",
+    "name": "Saintess_Portrait_Female",
+    "texture": 240,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     942,
+     1079
+    ],
+    "bbox": [
+     81,
+     450,
+     910,
+     1300
+    ]
+   },
+   "neighbors": [
+    "R:1514",
+    "R:1875",
+    "R:1952",
+    "R:2059",
+    "R:2420",
+    "R:2509",
+    "R:2959",
+    "R:3120",
+    "R:3137",
+    "R:3180",
+    "R:3584",
+    "R:3762",
+    "R:3823",
+    "R:3840",
+    "R:4050",
+    "R:4298",
+    "R:4333",
+    "R:4367",
+    "R:4485",
+    "R:4718",
+    "R:4743",
+    "R:4750",
+    "R:3478"
+   ],
+   "texture": [
+    2048,
+    2048,
+    12,
+    332174096,
+    5592432
+   ],
+   "layers": [
+    [
+     "S2:1656",
+     "hair"
+    ],
+    [
+     "R:2718",
+     "base"
+    ],
+    [
+     "R:2948",
+     "shade"
+    ],
+    [
+     "R:3656",
+     null
+    ],
+    [
+     "S1:2385",
+     "base"
+    ],
+    [
+     "S1:2101",
+     "shade"
+    ],
+    [
+     "S2:2120",
+     "shade"
+    ],
+    [
+     "S1:2303",
+     null
+    ],
+    [
+     null,
+     "hair"
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     "S2:2035",
+     null
+    ],
+    [
+     "S2:1613",
+     "eye"
+    ],
+    [
+     "S2:1173",
+     null
+    ],
+    [
+     "S2:2278",
+     null
+    ],
+    [
+     "S2:1467",
+     "hair"
+    ],
+    [
+     "S2:1926",
+     null
+    ]
+   ]
+  }
+ },
+ "allow": [
+  "R:2826",
+  "R:2761",
+  "R:3656"
+ ],
+ "rule": "resources.assets.resS BC3 color halves only, mip 0-4, alpha>=128, exclude expanded neighbor meshes",
+ "inputs": {
+  "scripts/task024_assemble.py": "73013baee77333dc369a2b90da2f3c4c24e98540e32661ec863c31159d35d1b8",
+  "scripts/task026.py": "34eaf28834ab4feb50617624f41de9c8633e27d562f91a43b4b1531dd85c498f",
+  "scripts/task028_design.py": "2d0c3b8fce1663d71f186971156390f5e36762a1143f1fb96fa603fb2a45292c",
+  "scripts/task044_art.py": "441987a11e4551321c67c8fa1571c6d2b3b5f2387fdb49afebe2cd2ef9eb1b2d",
+  "reports/task072/resume.json": "b796e8917d19529bcb488c17d1b4ea857870e8a83dd9561865d33c2208d16029",
+  "reports/checkpoint017/evidence.json": "0139d83a386eafd39b3fda7a58b6c649dc2b24093a21030beb3cf729934e4137"
+ }
+}

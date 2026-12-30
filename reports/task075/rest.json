@@ -1,0 +1,354 @@
+{
+ "01M Armor_01_Hit": {
+  "alpha": "288941f4b7cc0c98a0afa1636de5b32916c81e926490976c17f0fb33c5b4a177",
+  "size": [
+   381,
+   386
+  ],
+  "sameOrder": true
+ },
+ "01F Armor_01_Hit": {
+  "alpha": "0b73613ea9004e62335b7452e5c8c6438273755116743b040559c9dec5692439",
+  "size": [
+   377,
+   400
+  ],
+  "sameOrder": true
+ },
+ "03M Bard_Class_Male_Hit": {
+  "alpha": "45addd6835582662b2fb3e009d67981c8748ef95d8b39c6120a743e569668ddb",
+  "size": [
+   288,
+   385
+  ],
+  "sameOrder": true
+ },
+ "03M Bard_Class_Male_HostileCasting": {
+  "alpha": "3541c0e1b4298ce2ed3e5278cf7ebe5450da30e940bd15bf6083d1f13149c7ca",
+  "size": [
+   375,
+   394
+  ],
+  "sameOrder": true
+ },
+ "03F Bard_Class_Female_Hit": {
+  "alpha": "281898fb78aecf7e895f36bef02b1e0081b9e49385876a31869ca6b00dd03811",
+  "size": [
+   291,
+   384
+  ],
+  "sameOrder": true
+ },
+ "03F Bard_Class_Female_HostileCasting": {
+  "alpha": "fa6a5d16f9a604813c28ac650046ab29faff626c19480751685d6a7c6e0c0bd1",
+  "size": [
+   398,
+   395
+  ],
+  "sameOrder": true
+ },
+ "04M MonkClass_Male_Jump": {
+  "alpha": "473cf47d22bf299d73ac670f84ef4f5d276ca858e0d4e1ec4b4b8082447241c9",
+  "size": [
+   282,
+   373
+  ],
+  "sameOrder": true
+ },
+ "04F MonkClass_Female_Jump": {
+  "alpha": "8f7b2d06c625cfcca8bb7fcadf555d3e790a17c049cea2d4191cb872202b5910",
+  "size": [
+   223,
+   361
+  ],
+  "sameOrder": true
+ },
+ "05M Attack": {
+  "alpha": "fad1de05e5d86b6f5a9d3718b785e58b23deddfcd0d97e0a971ba7f78095d960",
+  "size": [
+   570,
+   411
+  ],
+  "sameOrder": true
+ },
+ "05F Attack": {
+  "alpha": "43e7c605323dac23d09b54c796262d653db1a03fe873c941560ce90ba34599a4",
+  "size": [
+   625,
+   414
+  ],
+  "sameOrder": true
+ },
+ "08M Hit": {
+  "alpha": "f00323a0a37f869a42e1821cf75132f6997ac5260b2ad0b3611d50ed0d22456c",
+  "size": [
+   450,
+   426
+  ],
+  "sameOrder": true
+ },
+ "08M Attack": {
+  "alpha": "a9d3b2511bd2d37beb454a3e3f9cd0c569e779ff0c242dd69fcbf2c441902fd2",
+  "size": [
+   579,
+   387
+  ],
+  "sameOrder": true
+ },
+ "08F Hit": {
+  "alpha": "4da5e34f80a073143e51aa9617cfc0acb5e51ea90fb5557b67d6f2b581a02bdf",
+  "size": [
+   441,
+   443
+  ],
+  "sameOrder": true
+ },
+ "08F Attack": {
+  "alpha": "3b6d9a989b88e0df2277231eba3bd4ebadf30c5133a3d25e44172bd547cce452",
+  "size": [
+   570,
+   383
+  ],
+  "sameOrder": true
+ },
+ "14M AssasinClass_Male_FriendlyCasting": {
+  "alpha": "31914457fb0af2824f46e7053e8ed4ca3c0e4c300dc896f88359dd36557ed940",
+  "size": [
+   299,
+   349
+  ],
+  "sameOrder": true
+ },
+ "14F AssasinClass_Female_FriendlyCasting": {
+  "alpha": "5b4cac6f9715d30327acf7c47a2901d2e5c55aa74586f3e65bbfa4ef43c09ea4",
+  "size": [
+   291,
+   346
+  ],
+  "sameOrder": true
+ },
+ "15M BishopMale_Attack": {
+  "alpha": "fea7ff61182110e2ddfa7107baa0e8d8c1fd9cd337ab35bdebad97fd71be871c",
+  "size": [
+   342,
+   403
+  ],
+  "sameOrder": true
+ },
+ "15F BishopFemale_Attack": {
+  "alpha": "a5b0d04d6195e6ab58a6b1294f730a9de9095e1a68c4eb9c751b07109732ee07",
+  "size": [
+   343,
+   396
+  ],
+  "sameOrder": true
+ },
+ "16M Guardian_Class_Male_Hit": {
+  "alpha": "b1657367042c8eacb2fc03b83d6b833b64016406d0373bb736e0f389e12fdaef",
+  "size": [
+   432,
+   389
+  ],
+  "sameOrder": true
+ },
+ "16M Guardian_Class_Male_Attack": {
+  "alpha": "408f581dbb48083bf18c2c7c6c23a851f930e89a2c8842bead835b820dbb65f7",
+  "size": [
+   434,
+   413
+  ],
+  "sameOrder": true
+ },
+ "16F Guardian_Class_Female_Hit": {
+  "alpha": "d4bfe44a01d15bb0d67cdf40270eb800e696d941b6fa967d105a97c9a77233d2",
+  "size": [
+   432,
+   376
+  ],
+  "sameOrder": true
+ },
+ "16F Guardian_Class_Female_Attack": {
+  "alpha": "b22dedbdea74a8560965b27dcf22155ef93fe3bc517f944456cda54a15d7c4ea",
+  "size": [
+   444,
+   394
+  ],
+  "sameOrder": true
+ },
+ "17M HighMage_Class_01_Male_Hit": {
+  "alpha": "c8f357d288bcd51899bd944537e5feef541216d1be18e37b40163a3a640405e4",
+  "size": [
+   338,
+   397
+  ],
+  "sameOrder": true
+ },
+ "17F HighMage_Class_01_Female_Hit": {
+  "alpha": "4744adda80bc1a82c1e3ac8c0a5ba75d254f33f5e2fc4c4cef7538621889fbd8",
+  "size": [
+   348,
+   391
+  ],
+  "sameOrder": true
+ },
+ "18M KnightClass_Male_Hit": {
+  "alpha": "a5bcd65a0a5687029c35d5de5f075b7a5cf2f177c83249f7717cf62a70f8257f",
+  "size": [
+   339,
+   467
+  ],
+  "sameOrder": true
+ },
+ "18F KnightClass_Female_Hit": {
+  "alpha": "8c03957911f6e06b34187736bdd5c994bcf3f837b8ad8e1d235c4fb99e53304e",
+  "size": [
+   340,
+   469
+  ],
+  "sameOrder": true
+ },
+ "19M Paladin_Class_Male_Attack": {
+  "alpha": "10d8cd6467635a0bc22605036e34be5264c7b32905de4b5f46d6472e78e71b3f",
+  "size": [
+   361,
+   383
+  ],
+  "sameOrder": true
+ },
+ "19F Paladin_Class_Female_Attack": {
+  "alpha": "46ace3fc82b5380a8110c299b4b06e8bbac6e68a5e836b25aacfa4b33f955e60",
+  "size": [
+   368,
+   392
+  ],
+  "sameOrder": true
+ },
+ "22M DragonKnightMale_Attack": {
+  "alpha": "63d8d2d6c096f4da6b310e59c2d97cfe29c2cdce8c02d3e4e74f5e81ad21133f",
+  "size": [
+   540,
+   526
+  ],
+  "sameOrder": true
+ },
+ "22M DragonKnightMale_Custom": {
+  "alpha": "2ca6ad25c23659ff1fb5a308f44bbd3ba36186dbfe2592067b1b8d64cbaef319",
+  "size": [
+   470,
+   632
+  ],
+  "sameOrder": true
+ },
+ "22F DragonKnightFemale_Attack": {
+  "alpha": "dedbc61756289e4f254deaccc3cb4ae5500ce0a0ed4333f73937c9faf44dca34",
+  "size": [
+   455,
+   533
+  ],
+  "sameOrder": true
+ },
+ "22F DragonKnightFemale_Custom": {
+  "alpha": "bb0bed8b5076978d0507efea5c2729f467dca6a3bf665b7bfa9fb0cccff093e7",
+  "size": [
+   411,
+   604
+  ],
+  "sameOrder": true
+ },
+ "23M ReaperClass_Male_Custom1": {
+  "alpha": "31d0c0bb57b26f6e7b2fb6ec30a74689abba26783d7e6d35bcc34f12e2cd4473",
+  "size": [
+   487,
+   350
+  ],
+  "sameOrder": true
+ },
+ "23F ReaperClass_Female_Custom1": {
+  "alpha": "860cd46baec397a70299767d945fbbe5e50f19c2d2bda25dc1b0a862d71fee4f",
+  "size": [
+   486,
+   346
+  ],
+  "sameOrder": true
+ },
+ "25M SwordmasterMale_Attack": {
+  "alpha": "747bb7ad910543f1482f69049d11df09907cf5d48240daea0a6188225d4eb1e7",
+  "size": [
+   305,
+   378
+  ],
+  "sameOrder": true
+ },
+ "25M SwordmasterMale_Custom01": {
+  "alpha": "25e4fcfc212b54292dcf65d478075a79fcdb6016a824ffb655f0252250b294f5",
+  "size": [
+   270,
+   395
+  ],
+  "sameOrder": true
+ },
+ "25F SwordmasterFemale_Attack": {
+  "alpha": "8a2105967c8fb6c79f157b5d487fc765c4432b50d0b695e864160bc77643163f",
+  "size": [
+   295,
+   376
+  ],
+  "sameOrder": true
+ },
+ "25F SwordmasterFemale_Custom1": {
+  "alpha": "e4b79c5f662a85bc288777d8983899cc0f7c9346d00f601b3754c38cfacf1078",
+  "size": [
+   225,
+   403
+  ],
+  "sameOrder": true
+ },
+ "26M Hit": {
+  "alpha": "7d9948f1462c0b924fe6537893f090d7dbfe54b5a15a377f4df86e630a8770d2",
+  "size": [
+   370,
+   412
+  ],
+  "sameOrder": true
+ },
+ "26M Attack": {
+  "alpha": "17273119273b5b24ac6806af3bf908c73181b0f533650c413f5ca3d9409374e1",
+  "size": [
+   430,
+   421
+  ],
+  "sameOrder": true
+ },
+ "26F Hit": {
+  "alpha": "419181e9a277589f5cc49c310745ec07362e8ba708682689553a8f0629dae765",
+  "size": [
+   365,
+   412
+  ],
+  "sameOrder": true
+ },
+ "26F Attack": {
+  "alpha": "e85bfe2a40f0a5c2391247111b714eb1b3f4b9df302b3aaeaccd1ffe55f1316c",
+  "size": [
+   450,
+   434
+  ],
+  "sameOrder": true
+ },
+ "27M DemonicWitchMale_Hit": {
+  "alpha": "ab8d44b126d235fb5647a12e0af7b914a9cbd7c96478bcf27c15651f51b36559",
+  "size": [
+   282,
+   468
+  ],
+  "sameOrder": true
+ },
+ "27F DemonicWitchFemale_Hit": {
+  "alpha": "4836bf5399169c754b9120193e9862e046b9d4232755a93df6459a20443a0def",
+  "size": [
+   283,
+   439
+  ],
+  "sameOrder": true
+ }
+}

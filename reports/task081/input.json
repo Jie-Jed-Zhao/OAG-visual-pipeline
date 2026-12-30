@@ -1,0 +1,69 @@
+{
+ "alpha": "91d364d19dc505f977cc237232ace86f0b23a4ae57ae7227bc83f9f459ccddbe",
+ "alphaDifferences": 0,
+ "baselinePixels": "1fea7357b9a8b008aa424bfa214e68f7cbacdeb40c9e2678c7398e18542ac270",
+ "coordinates": "PNG top-down, same mesh area and exact alpha as CP018. Flip once for BC3.",
+ "fullImageDifference": 284638,
+ "maskBox": [
+  129,
+  225,
+  671,
+  1024
+ ],
+ "mode": "RGBA",
+ "parent": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "path": "artifacts/task080/B.png",
+ "rgba": "42e7c0f6ebe9ebb1fa3cf503aa84ff27fec1523d2baf1ef1aafb329e0bbd3b74",
+ "sampleBoxes": {
+  "belt": [
+   282,
+   940,
+   590,
+   1024
+  ],
+  "braids": [
+   345,
+   500,
+   551,
+   615
+  ],
+  "cape": [
+   178,
+   622,
+   350,
+   753
+  ],
+  "claspGlove": [
+   368,
+   636,
+   561,
+   824
+  ],
+  "crown": [
+   305,
+   240,
+   578,
+   355
+  ],
+  "face": [
+   370,
+   374,
+   542,
+   520
+  ]
+ },
+ "samples": {
+  "belt": 25660,
+  "braids": 19956,
+  "cape": 18054,
+  "claspGlove": 36272,
+  "crown": 28108,
+  "face": 24349
+ },
+ "sha256": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+ "size": [
+  1024,
+  1024
+ ],
+ "visiblePixels": 284744
+}

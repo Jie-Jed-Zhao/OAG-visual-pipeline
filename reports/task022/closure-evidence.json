@@ -1,0 +1,38 @@
+{
+  "deploy": {
+    "time_utc": "2026-12-13T01:54:51.669980+00:00",
+    "before_sha256": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "after_sha256": "576f50c2c0b9c68b9277c59668d9d9185e2d9a8d82f17357bb0a07cc7c6ff08e",
+    "companion_sha256": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+    "status": "VERIFIED",
+    "temporary_consumed": true
+  },
+  "restore": {
+    "time_utc": "2026-12-14T07:27:11.433352+00:00",
+    "before_sha256": "576f50c2c0b9c68b9277c59668d9d9185e2d9a8d82f17357bb0a07cc7c6ff08e",
+    "after_sha256": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "companion_sha256": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+    "status": "VERIFIED",
+    "temporary_consumed": true
+  },
+  "independent_check": {
+    "target": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "backup": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "companion": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285"
+  },
+  "backups_verified": 10,
+  "save_audit": {
+    "named_saves_unchanged": 4,
+    "shared_autosave_changed": true,
+    "local_cache_matches": 5
+  },
+  "human_observation": "Portrait, appearance preview, eye color slider and battle stance observed.",
+  "accepted_without_individual_confirmation": [
+    "battle attack",
+    "hair color switching",
+    "skin tone switching",
+    "save and reload"
+  ],
+  "decision": "CLOSED / PASS",
+  "decision_date": "2026-12-14"
+}

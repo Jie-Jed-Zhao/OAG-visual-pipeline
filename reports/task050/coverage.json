@@ -1,0 +1,171 @@
+{
+ "counts": {
+  "MF": {
+   "total": 14,
+   "cp015": [
+    "MF1",
+    "MF2",
+    "MF3",
+    "MF4",
+    "MF5",
+    "MF6",
+    "MF7",
+    "MF9"
+   ],
+   "added": [
+    "MF8",
+    "MF10",
+    "MF11",
+    "MF12",
+    "MF13",
+    "MF14"
+   ],
+   "produced": 14,
+   "remaining": []
+  },
+  "FF": {
+   "total": 14,
+   "cp015": [
+    "FF1",
+    "FF10",
+    "FF2",
+    "FF4",
+    "FF6",
+    "FF7",
+    "FF8",
+    "FF9"
+   ],
+   "added": [
+    "FF3",
+    "FF5",
+    "FF11",
+    "FF12",
+    "FF13",
+    "FF14"
+   ],
+   "produced": 14,
+   "remaining": []
+  },
+  "MH": {
+   "total": 27,
+   "cp015": [
+    "MH1",
+    "MH12",
+    "MH2",
+    "MH23",
+    "MH24",
+    "MH29",
+    "MH5",
+    "MH7"
+   ],
+   "added": [],
+   "produced": 8,
+   "remaining": [
+    "MH10",
+    "MH14",
+    "MH18",
+    "MH19",
+    "MH20",
+    "MH28",
+    "MH3",
+    "MH31",
+    "MH33",
+    "MH37",
+    "MH38",
+    "MH39",
+    "MH4",
+    "MH45",
+    "MH46",
+    "MH47",
+    "MH6",
+    "MH8",
+    "MH9"
+   ]
+  },
+  "FH": {
+   "total": 29,
+   "cp015": [
+    "FH15",
+    "FH2",
+    "FH21",
+    "FH26",
+    "FH3",
+    "FH32",
+    "FH34",
+    "FH35",
+    "FH4",
+    "FH44",
+    "FH7"
+   ],
+   "added": [],
+   "produced": 11,
+   "remaining": [
+    "FH1",
+    "FH11",
+    "FH13",
+    "FH16",
+    "FH17",
+    "FH22",
+    "FH25",
+    "FH27",
+    "FH29",
+    "FH30",
+    "FH36",
+    "FH41",
+    "FH42",
+    "FH43",
+    "FH5",
+    "FH6",
+    "FH8",
+    "FH9"
+   ]
+  },
+  "MB": {
+   "total": 14,
+   "cp015": [
+    "MB1",
+    "MB2",
+    "MB3",
+    "MB4",
+    "MB7",
+    "MB8",
+    "MB9"
+   ],
+   "added": [],
+   "produced": 7,
+   "remaining": [
+    "MB10",
+    "MB11",
+    "MB12",
+    "MB13",
+    "MB14",
+    "MB5",
+    "MB6"
+   ]
+  }
+ },
+ "total": 98,
+ "produced": 54,
+ "remaining": 44,
+ "correction": [
+  "MB09"
+ ],
+ "pending": [
+  "MF08",
+  "MF10",
+  "MF11",
+  "MF12",
+  "MF13",
+  "MF14",
+  "FF03",
+  "FF05",
+  "FF11",
+  "FF12",
+  "FF13",
+  "FF14",
+  "MB09"
+ ],
+ "acceptedNew": [],
+ "checkpointAdded": [],
+ "deferred": []
+}

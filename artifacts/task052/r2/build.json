@@ -1,0 +1,77 @@
+{
+ "files": {
+  "sharedassets1.assets.resS": {
+   "before": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+   "candidate": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+   "restored": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+   "undo": "8d1951aa39bc29b177e2094f7d8b9c45eba9939762d6750090ddd9db84e94f20",
+   "ranges": 150
+  },
+  "sharedassets2.assets": {
+   "before": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+   "candidate": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+   "restored": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744"
+  },
+  "sharedassets2.assets.resS": {
+   "before": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+   "candidate": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+   "restored": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7"
+  },
+  "sharedassets1.assets": {
+   "before": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+   "candidate": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+   "restored": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d"
+  },
+  "resources.assets.resS": {
+   "before": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "candidate": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "restored": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  }
+ },
+ "targets": [
+  "S1:2101",
+  "S1:2303"
+ ],
+ "stats": {
+  "S1:59": {
+   "targets": [
+    "S1:2101",
+    "S1:2303"
+   ],
+   "others": 7,
+   "mips": [
+    {
+     "mip": 0,
+     "blocks": 88
+    },
+    {
+     "mip": 1,
+     "blocks": 35
+    },
+    {
+     "mip": 2,
+     "blocks": 16
+    },
+    {
+     "mip": 3,
+     "blocks": 7
+    },
+    {
+     "mip": 4,
+     "blocks": 4
+    }
+   ]
+  }
+ },
+ "allow": "25f9097fa865e0d16887f0b48779170e65fe17fd8496c9e6ca2fa737cae1a865",
+ "neighbours": [
+  "S1:1556",
+  "S1:1751",
+  "S1:1796",
+  "S1:1862",
+  "S1:2171",
+  "S1:2385",
+  "S1:2423"
+ ],
+ "refitRGB": 50
+}

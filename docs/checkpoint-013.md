@@ -20,13 +20,13 @@
 [核验摘要](../reports/checkpoint013/evidence.json)记录原版、阶段包、最终包及六份绑定记录的 SHA-256。Git 保存工具与轻量证据。原生资源、候选、图像、存档与备份均留在本地。保留根目录 .venv、原版游戏及目录结构，沿用 CP012 依赖。另保留 artifacts/task035、036、037、039、040、041、042，含图层、角色配置、包、逆差分、检验图、构建及部署记录。仅 Git 检出无法恢复这些资产。
 
 1. 在获准的独立工作副本中才可复建。035 的 task035_probe、paint、build、check、audit、review 依次执行，036 通过 task036_run.py 分阶段重建。两者都从 CP012 构建。审计使用当时 111 存档快照，后续存档覆盖统计可能不同。脚本会写同名产物。
-2. Task039 基于 036，Task040 基于 039。两次离线逆差分只回各自父包。最终 [Task040 五文件](../artifacts/task040/package/) 已包含 CP012 和全部批次变更，无需重新叠加旧图集。
+2. Task039 基于 036，Task040 基于 039。两次离线逆差分只回各自父包。最终 Task040 五文件（仅本地） 已包含 CP012 和全部批次变更，无需重新叠加旧图集。
 3. [Task042 及补充整改](task042.md) 收录 R01 日志与恢复解耦、R02 独立目录重试、R03 构建及父子包与审计绑定、R04 时序交接、R05 资产排除、R06 历史诊断导入保护。保留 task028_mesh_diagnostic.py 与 test_task042.py。勿在历史目录执行 --rebuild。017 的历史云存档检查需本地环境变量 OAG_STEAM_USERDATA_ID，当前五文件部署和恢复不需要账户信息。
 4. 本次复跑 `.\.venv\Scripts\python.exe -B scripts/test_task042.py`，12 项通过。复核 039、040 包与六份绑定记录、五张审阅图。沿用既有 98/120 项保护指纹、各 26 张离线姿态、25 组须口与全尺寸隔离恢复记录。模拟 I/O 故障与复制中断，未模拟断电。未重新进行生产或游戏内测试。历史 snapshot、restore_trial 脚本要求安装仍为 Task041，原版状态不运行。
 
 ## 原版恢复与后续部署
 
-CP013 实测起点为 Task041。游戏关闭，核对清单与 [Task029 原版备份](../artifacts/task029/installation/original)，用 Task041 restore 恢复五项，再独立 check 确认 Original。保留 [037 清单](../artifacts/task037/installation/recovery.json)、[041 清单](../artifacts/task041/installation/recovery.json)及 task042/latest.json 指向的六组 bound.json 与对应图片。
+CP013 实测起点为 Task041。游戏关闭，核对清单与 Task029 原版备份（仅本地），用 Task041 restore 恢复五项，再独立 check 确认 Original。保留 037 清单（仅本地）、041 清单（仅本地）及 task042/latest.json 指向的六组 bound.json 与对应图片。
 
 后续获得部署授权并确认游戏关闭后，在仓库根目录分步运行。每步都须成功，核对返回状态和摘要中的完整哈希后再继续。不要重新 prepare。
 

@@ -38,7 +38,7 @@ Task 009 acceptance-evidence-v02.json 的 PENDING／task_closed=false、两轮�
 
 ## 精确提交范围与分类
 
-**当前实存文件的逐路径批准候选清单：[checkpoint-files.txt](../artifacts/task011/checkpoint-files.txt)**。该清单不使用目录通配，已获 Task 012 本地暂存／提交授权；相对 CP003 的修改与新增分类、文件大小及历史未跟踪路径见 [Git 清单](../artifacts/task011/git-inventory.json)。当前提案保留两轮中间版本、预览、脚本、原始生成图和证据，以支持实际生产及返工追溯；不将已认可 v01 当作最终版。
+**当前实存文件的逐路径批准候选清单：checkpoint-files.txt（仅本地）**。该清单不使用目录通配，已获 Task 012 本地暂存／提交授权；相对 CP003 的修改与新增分类、文件大小及历史未跟踪路径见 Git 清单（仅本地）。当前提案保留两轮中间版本、预览、脚本、原始生成图和证据，以支持实际生产及返工追溯；不将已认可 v01 当作最终版。
 
 | 分类 | 处理 |
 | --- | --- |
@@ -53,14 +53,14 @@ Task 009 acceptance-evidence-v02.json 的 PENDING／task_closed=false、两轮�
 
 Human 已转交三张既有截图，称为“v0.2版本效果”；按当前任务上下文对应立绘交付 v02，共享美术规范 v0.2 不作版本混用。已查看三图：改换形象、带内莉娜姓名的详情页及公会第二位肖像相符，脸与头顶可见，侧边杖头仍有显示框裁切；保留已接受的轻微残差，不重新评审或返工。
 
-- [改换形象](../artifacts/task010/evidence-v02-appearance.png)
-- [角色详情](../artifacts/task010/evidence-v02-detail.png)
-- [公会总览](../artifacts/task010/evidence-v02-overview.png)
-- [原始路径、字节哈希及版本关联](../artifacts/task011/screenshot-evidence-v02.json)
+- 改换形象（仅本地）
+- 角色详情（仅本地）
+- 公会总览（仅本地）
+- 原始路径、字节哈希及版本关联（仅本地）
 
 三图逐字节归档，外部原件未变。截图本身不证明保存／重启，持久性仍以既有 Human 明确实测 PASS 为依据。未重新测试、处理图片或访问游戏。截图归档缺口已消除；无待补外部输入，最终清单已获批准。
 
-当前逐路径清单共 **60 文件：1 个已跟踪修改、59 个新增**。准备阶段原 55 文件清单及当时验证／Git 清单内容保存于 [初次准备快照](../artifacts/task011/preparation-initial.json)，仅为历史证据，执行审批应使用当前 checkpoint-files.txt，不混用旧清单。
+当前逐路径清单共 **60 文件：1 个已跟踪修改、59 个新增**。准备阶段原 55 文件清单及当时验证／Git 清单内容保存于 初次准备快照（仅本地），仅为历史证据，执行审批应使用当前 checkpoint-files.txt，不混用旧清单。
 
 ## 最小充分验证与限制
 

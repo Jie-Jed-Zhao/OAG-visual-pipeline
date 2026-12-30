@@ -17,7 +17,7 @@
 
 ## 工程入口
 
-只使用 [040 完整包](../artifacts/task040/package/) 与 [041 独立清单](../artifacts/task041/installation/recovery.json)。原版来自 Task029 的 installation/original，哈希以 CP012 为准。039、040 的 undo 仅供离线工程回退。游戏完全关闭后，在项目根目录使用：
+只使用 040 完整包（仅本地） 与 041 独立清单（仅本地）。原版来自 Task029 的 installation/original，哈希以 CP012 为准。039、040 的 undo 仅供离线工程回退。游戏完全关闭后，在项目根目录使用：
 
 ```powershell
 .\.venv\Scripts\python.exe -B scripts/task041_install.py check

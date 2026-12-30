@@ -1,0 +1,113 @@
+{
+  "links": {
+    "daily.png": "53fbb3a4dbab415a3177cdde5f54a16bff455b1e8ed14cbbd5cd359ccbcfad09",
+    "../../task079/selected.png": "7e919d7f2c7a66aed10aafa1437eeec03eceba59f87aa4743fee0ccb94aa97ea",
+    "../B.png": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+    "../C.png": "6bd02bf2b863af45ac6890582b871bbc88208fe3f8d33b999fd8a6ae7932142c",
+    "faces.png": "d201ed9b4f8617d205f342cad0296814bb6f5ed07a8eff6a3ec779b33a6b4247",
+    "small.png": "59660f3f6ea3a1dbb1d2fa09c95f70ea09d988a7fb708a233a2155369158f532",
+    "identity.png": "62418eafdbe88b1d6025d2754adda9b689c42e57f8838c7601031dda9e290f9b",
+    "style.png": "29a96fb9ea560cd915b8b181c9fd93cfeab8da160cc01b282217fe8c76f816ca",
+    "compression.png": "df184037d5ff052c532fbbbc6cd930739684fbebfdcb503d41c08c6032379a74"
+  },
+  "decoded": {
+    "daily.png": [
+      924,
+      453
+    ],
+    "faces.png": [
+      1050,
+      393
+    ],
+    "small.png": [
+      312,
+      195
+    ],
+    "identity.png": [
+      1048,
+      314
+    ],
+    "style.png": [
+      1048,
+      236
+    ],
+    "compression.png": [
+      696,
+      393
+    ]
+  },
+  "labelAndTileMatch": true,
+  "shapes": {
+    "B": {
+      "rgbBox": [
+        363,
+        352,
+        558,
+        533
+      ],
+      "pixels": 20639,
+      "alphaDifference": 0,
+      "hiddenRGBDifference": 0,
+      "handDifference": 0,
+      "artScript": "5c33ab94a7b2e5aed93a5c77980fe9908b4fbeddc81ddc1aafd6493ca18032c1"
+    },
+    "C": {
+      "rgbBox": [
+        331,
+        269,
+        596,
+        620
+      ],
+      "pixels": 60353,
+      "alphaDifference": 0,
+      "hiddenRGBDifference": 0,
+      "handDifference": 0,
+      "artScript": "5c33ab94a7b2e5aed93a5c77980fe9908b4fbeddc81ddc1aafd6493ca18032c1"
+    }
+  },
+  "originalA": "7e919d7f2c7a66aed10aafa1437eeec03eceba59f87aa4743fee0ccb94aa97ea",
+  "separateBC3": "69413025140f35e9944c25143addb793432ff1027e1563da415d074e752931cd",
+  "pixelsReproduced": [
+    "B",
+    "C"
+  ],
+  "assignment": {
+    "box1024": [
+      204.79999999999998,
+      192.0,
+      618.7574468085106,
+      692.3636363636364
+    ],
+    "limits": "仅取 S2 任务分派小像的预制 RectTransform 边界，假定整图拉伸覆盖 Image，忽略运行时缩放和动态切图。未取得 L2 编队及详情窗口的实际几何，不将其当成游戏截图。",
+    "size": [
+      38,
+      43
+    ]
+  },
+  "circle": [
+    234,
+    194,
+    646,
+    606
+  ],
+  "daily": [
+    102,
+    190,
+    702,
+    1024
+  ],
+  "face": [
+    270,
+    213,
+    612,
+    570
+  ],
+  "background": "#495f77",
+  "sampling": "LANCZOS",
+  "rounds": [
+    "B 降低虹膜下弧亮度、统一上眼睑深色，保留棕瞳。",
+    "C 放缓眉间斜度与阴影，修正眼角遮罩及旧刘海位置内描边，重接辫根并将辫股止于原发绳。"
+  ],
+  "inspection": "内存与输出图按日常、近景、小像顺序目检。未启动浏览器或游戏。",
+  "opinion": "我倾向 B。日常尺寸下，上睑收住了 A 的圆睁感，远侧眼睛仍能看出朝向。鼻唇更立体，闭口的分寸和旧刘海都在。代价是比 A 少一点睁大眼睛的直接感。\n\nC 的偏分、露眉和靠近脸颊的长鬓发，在 96 px 仍能区分。它更显警觉，年龄感也略偏成熟。下颌投影稍硬，辫股还有规律感。A 保留了最熟悉的原版轮廓和圆眼。\n\n作为固定角色的共用方法，我会优先迁移 B 的远近眼、眼睑和鼻唇校准。C 的发束布局与收窄脸型适合单独讨论。38 × 43 主要看发色、额带位置和披肩，不用它判定细微表情。"
+}

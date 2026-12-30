@@ -1,0 +1,12 @@
+[
+  {
+    "path_id": 18776,
+    "stage": "custom_schema_probe",
+    "error": "Expected to read 108 bytes, but only read 40 bytes"
+  },
+  {
+    "path_id": 18779,
+    "stage": "custom_schema_probe",
+    "error": "Expected to read 168 bytes, but only read 60 bytes"
+  }
+]

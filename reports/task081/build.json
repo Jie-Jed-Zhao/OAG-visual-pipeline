@@ -1,0 +1,21 @@
+{
+ "allowlistSHA256": "f0c97768fb6675e40c409489212388d42b91312cd6101d2df1ec7f2d54722109",
+ "blocks": 24057,
+ "candidate": "artifacts\\task081\\package",
+ "delta": "artifacts\\task081\\undo.zlib",
+ "deltaBytes": 248755,
+ "deltaSHA256": "fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec",
+ "files": {
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets2.assets.resS": "b37d919db0cc0c4631760f8674a51ad4722fe93105aa15a543756d999e23320b"
+ },
+ "identity": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+ "parent": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "selected": "artifacts/task080/B.png",
+ "selectedSHA256": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+ "state": "BUILT_AWAITING_INDEPENDENT_VERIFICATION"
+}

@@ -1,0 +1,84 @@
+{
+  "parent": "2e2e466396e760f0f5cbe86361ce722fe1beb70b",
+  "acceptance": "Conditional / Human and Mira / scoped field review only",
+  "batch": {
+    "MH": [
+      1,
+      12,
+      24,
+      29
+    ],
+    "FH": [
+      4,
+      15,
+      26,
+      32
+    ],
+    "MF": [
+      3,
+      5,
+      6
+    ],
+    "FF": [
+      2,
+      8,
+      10
+    ],
+    "MB": [
+      2,
+      4,
+      9
+    ]
+  },
+  "originalSHA256": {
+    "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+    "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+    "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+    "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+  },
+  "jointSHA256": {
+    "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+    "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+    "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "task037SHA256": {
+    "sharedassets2.assets": "f764cdeb5739b239a64a1b215d7f887be3cdc15658e30fcee55b52ca8000e6b7",
+    "sharedassets2.assets.resS": "d6c3b6e399080ee15c3ec6bc2c84336065b21cefac3ca19250f0666cac7d4474",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "task039SHA256": {
+    "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+    "sharedassets2.assets.resS": "19cd02eb70e237801a27286ae9d36d73091d8613a46dffd784022480d5d4e62c",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "companionSHA256": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+  "manifestSHA256": "eb6b5960d66c86de7dc10251942b02a9c25d02ab36f95539f46a36cfe27483d9",
+  "restoreUTC": "2026-12-21T11:52:52.397767+00:00",
+  "readbackUTC": "2026-12-21T11:53:10.103941+00:00",
+  "reviewSHA256": {
+    "decision": "b422d22281d36ee1b695cef3490cd8a059f6105efc91c0c6eaf306c7dce5a411",
+    "split": "30edd9acfa0e754db0290e652d4e29bbc1eb238bbe48b7b86af82f7d393d7a0f",
+    "scale": "eb626b8188154514886ade5866e1023c6b83819234a45c9a9725faf363606dd2",
+    "b3": "01a8ab03b00f1933f88a1f0076380eec608ae3a95e286e76ecc01d822a7200c5",
+    "b4": "c6b370b1ff986a75c6064621772707ee6b206782458ad20f90b51055ef57460b"
+  },
+  "qaRun": "7d477d35dc4043c6adbc158196bcb7bf",
+  "qaRecordsSHA256": {
+    "39-review": "7e055b21df6f7aecd548f5f3c887976c717e4d0156d3d3e7000d37f62ac05d76",
+    "39-combat": "4fa16e63856ec32cbdb248ef60ef6869907eabd5f9129e7b08c8fa126900ed30",
+    "39-audit": "50a72861126bad7995604abd47aaa6d46d78efefe98d02d7f642adb560eec9e5",
+    "40-review": "303ea97d77014ee7063759b1b301f0a340be5ca88ed1fa5376aeee839611d011",
+    "40-combat": "d867f728f3d37987a8bac217bf09e3c9aa1679761304c6caffe1e213c182f48f",
+    "40-isolate": "1d9f77cc2eaacaee320b4c5f744e389078e99f86f2015298ceef252c144292d0"
+  },
+  "isolatedTestsPassed": 12,
+  "protected040": 120,
+  "combatFramesPerStage": 26
+}

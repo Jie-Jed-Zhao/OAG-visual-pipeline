@@ -7,7 +7,7 @@
 - 正式基线 CP016 · M3-3 · Git `fddfb318183a0ac4dcbad9d7975c30fa378f8c66` · `artifacts/task052/r2/package/` · 54/98。
 - 人工通过的离线父包 Task058 r3 · `artifacts/task058/r3/package/` · 65/98。保留全部既有验收结果。未部署、未经实机验证。首包、r2 与 055 均不可替代 r3。
 
-本次逐文件复算 SHA-256，各 5/5，分别核对[冻结证据](../reports/checkpoint016/evidence.json)和[构建摘要](../reports/task058/summary.json)。
+本次逐文件复算 SHA-256，各 5/5，分别核对[冻结证据](../reports/checkpoint016/evidence.json)和构建摘要（仅本地）。
 
 |文件|CP016|r3|
 |---|---|---|

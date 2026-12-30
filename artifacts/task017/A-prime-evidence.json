@@ -1,0 +1,14 @@
+{
+  "file": "artifacts/task017/A-prime.png",
+  "sha256": "4ec1a6ed50344ee6929e97b294a58593203916fcfcce04522621b03a071ec72c",
+  "bytes": 876385,
+  "format": "PNG",
+  "size": [
+    1021,
+    826
+  ],
+  "source": "User-supplied image now present at requested archive path; inspected against chat A-prime",
+  "user_confirmation": "Static portrait and dynamic model preview restored to original appearance",
+  "visual_review": "Pink portrait beard and cyan/green preview beard markers absent; original dark beard lines restored",
+  "scope": "Qualitative editor screenshot; no combat or pixel-registration claim"
+}

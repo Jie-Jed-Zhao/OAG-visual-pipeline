@@ -1,0 +1,55 @@
+{
+  "checkpoint": "CP012",
+  "fieldDecision": "Human PASS: Rogue shoulder, Face01/06, switching and combat preview, attack and hit, joint UI cohesion",
+  "originalSHA256": {
+    "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+    "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+    "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+    "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+  },
+  "jointSHA256": {
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+    "sharedassets2.assets": "8f01cdb42f177a3a890caf54dd8770c1851058eb9e57d100136359d29706f37f",
+    "sharedassets2.assets.resS": "6f272bb9d3c689f50c69fb26a370f57e9a40834bfb9fe4df808988168cf12fc3",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "verified": [
+    "live original",
+    "original backup",
+    "retained candidate",
+    "parent chain CP011 -> 032 -> 033 -> 034"
+  ],
+  "offlinePoseBranches": [
+    "Idle",
+    "Attack",
+    "Hit",
+    "Casting1",
+    "Hostile_Casting"
+  ],
+  "shoulderMipBlockCounts": [
+    1087,
+    299,
+    86
+  ],
+  "localEvidenceSHA256": {
+    "partial": "aedcb7c5112987f1746955bf2bacba1d5c40cd20fe65f03eb5d42c79dbad70da",
+    "partial-restored": "3629a12015f2655b2682943076cfe2fd59ed4e7cedc3a0d992dea441f48f283f",
+    "full": "9fc952eae44dee79ef0bd25fc5621b5f35d3fc85c9c80df493ee8f8c8b19f84d",
+    "full-restored": "eff9d9b5997470d5d524d14863a45d3128409de24f99378f5d3e72df45f04346",
+    "before": "07aba0f81e52862fc928b72b18f0f1d3cc6bb6b4635d36824a15fabb697e797e",
+    "deployed": "2888a43d7bda5fc7e972ca6ff552ebd4ce1d972855989d871d09c5c60468358f",
+    "restore": "b0de692101f1a091e1085e1f58ac7518a09759d0c37a5e805237782fc62bb154",
+    "task032/silver.png": "919e5df42d09e4e28d30399aae2c391937dd0ef3d99398fc5b02457a06a9eee7",
+    "task032/check.json": "27011d03b5fc7675df6b4817ef9babc3eeacbeea89e1869203ead33f32b80dd0",
+    "task032/build.json": "a11c9ca63f97858a614d9c060877ae8647df550c25ef4d16bd9c92c17b72f17a",
+    "task033/check.json": "bec2e672b96aea0f147f84d51d619f2bdd278efeb592745d021c5554b6cacb96",
+    "task033/build.json": "eb5532d6779388005f7beb867de35eb6102e8f072326813dff79b204a33b0d50",
+    "task034/audit.json": "f60bbb0376bd6e193e85ef16006474cad752d355e501ee781a890f909c244a3c",
+    "task034/installation/recovery.json": "58953ac3240f83ced099863c283e562c07857997bd6eb0a58ef024eb96644837",
+    "task034/shoulder.png": "8a994002ff9cb1794f8f1c2bb138dd8075fe2e97dff775826282014229a5dbe0",
+    "task034/pair.png": "f9254b202d765fafa713c5dbeeeff1d3f7153d24e033b7396237bf8fbcecf228",
+    "task034/color.png": "6d41397d6425fe459762ec6c74ad83d5c89c98e6608e77cba00838ecb97ff411"
+  }
+}

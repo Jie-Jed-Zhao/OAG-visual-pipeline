@@ -4,7 +4,7 @@
 
 **人工实机 PASS　·　ORIGINAL_A_VERIFIED**。当前安装为原版 A。Task076 候选与 Stage A 部署证据保留。无待处理的安装操作。正式基线仍为 CP017。
 
-[人工验收](../reports/task077/runtime-acceptance.json) · [恢复预检](../artifacts/task077/restore-bc5350c05d2544a58cf6e3ba29d89f45/preflight.json) · [恢复日志](../artifacts/task077/restore-bc5350c05d2544a58cf6e3ba29d89f45/) · [新进程回读](../artifacts/task077/restore-bc5350c05d2544a58cf6e3ba29d89f45/readback.json) · [Stage B 结果](../reports/task077/stageB.json) · [历史证据哈希](../reports/task077/stageA-preservation.json)
+[人工验收](../reports/task077/runtime-acceptance.json) · 恢复预检（仅本地） · 恢复日志（仅本地） · 新进程回读（仅本地） · [Stage B 结果](../reports/task077/stageB.json) · [历史证据哈希](../reports/task077/stageA-preservation.json)
 
 ### 人工实机观察
 
@@ -13,7 +13,7 @@ Human 反馈游戏运行正常，角色立绘和队伍编成界面正常，职�
 ### 恢复与存档
 
 - 人工确认结束测试、退出游戏并授权本次恢复。主机复核游戏已关闭，Steam 2026000 构建 22403730 未见更新。恢复前 Task076 六件的哈希和文件标识与 Stage A 批次一致。
-- 批次 `restore-bc5350c05d2544a58cf6e3ba29d89f45` 使用[独立恢复清单](../artifacts/task077/recovery.json)指定的 Task029 原版五件和 Task069 原版 `resources.assets`。恢复进程 13748，独立回读进程 22588。六组来源、暂存标识、替换意图和完成日志相符。安装与备份各 6/6，身份均为 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。Task076 源包 6/6，未残留暂存文件。
+- 批次 `restore-bc5350c05d2544a58cf6e3ba29d89f45` 使用独立恢复清单（仅本地）指定的 Task029 原版五件和 Task069 原版 `resources.assets`。恢复进程 13748，独立回读进程 22588。六组来源、暂存标识、替换意图和完成日志相符。安装与备份各 6/6，身份均为 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。Task076 源包 6/6，未残留暂存文件。
 - 游玩后摘要已变化。以本次恢复前重新采集的 5 件存档为准，替换后及独立回读时均与之相同，SHA-256 为 `7d5134e5d23d4a68c6bebb90c525696188d39506f4cfd01752d45b4fb30b6a67`。未写入存档。
 
 如需复核当前状态，可在项目根目录用主机 PowerShell 只读执行以下命令。
@@ -52,7 +52,7 @@ Human 反馈游戏运行正常，角色立绘和队伍编成界面正常，职�
 
 ## Stage A 证据
 
-[现场初检](../reports/task077/initial.json) · [生产证据核对](../reports/task077/evidence.json) · [隔离演练](../reports/task077/rehearsal.json) · [部署预检](../artifacts/task077/deploy-4346543626a5483d9b83141ab75212c4/preflight.json) · [操作日志](../artifacts/task077/deploy-4346543626a5483d9b83141ab75212c4/) · [新进程回读](../artifacts/task077/deploy-4346543626a5483d9b83141ab75212c4/readback.json) · [阶段结果](../reports/task077/stageA.json)
+[现场初检](../reports/task077/initial.json) · [生产证据核对](../reports/task077/evidence.json) · 隔离演练（仅本地） · 部署预检（仅本地） · 操作日志（仅本地） · 新进程回读（仅本地） · [阶段结果](../reports/task077/stageA.json)
 
 | 对象 | SHA-256 |
 |---|---|
@@ -69,7 +69,7 @@ Human 反馈游戏运行正常，角色立绘和队伍编成界面正常，职�
 
 ## 换会话与恢复
 
-从主机 PowerShell 进入 `__WORK_VOLUME__\OAG-Workspace`。先读[交接记录](../reports/task077/handoff.json)、[独立清单](../artifacts/task077/recovery.json)和最新批次日志，再核对现场。以下两条命令只读，分别报告现场状态和复核指定部署。第二条在安装仍为本批 T 时使用。游玩后的存档可自然变化。
+从主机 PowerShell 进入 `__WORK_VOLUME__\OAG-Workspace`。先读[交接记录](../reports/task077/handoff.json)、独立清单（仅本地）和最新批次日志，再核对现场。以下两条命令只读，分别报告现场状态和复核指定部署。第二条在安装仍为本批 T 时使用。游玩后的存档可自然变化。
 
 ```powershell
 .\.venv\Scripts\python.exe -B -X utf8 scripts\task077_install.py status

@@ -1,0 +1,241 @@
+{
+ "parent": {
+  "sharedassets2.assets.resS": "6374e79114b70e09eef4f696f6bdafd80112af2910ace92837cc3ff49afe4a41",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "candidate": {
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+ },
+ "measurements": {
+  "067 r3": {
+   "MH18": {
+    "ear": [],
+    "temple": [
+     [
+      40,
+      [
+       697,
+       446,
+       702,
+       462
+      ]
+     ],
+     [
+      2,
+      [
+       702,
+       466,
+       703,
+       468
+      ]
+     ]
+    ],
+    "upper": 161,
+    "rear": 134,
+    "far": 349,
+    "notch": 238
+   },
+   "MH24": {
+    "ear": [],
+    "temple": [],
+    "upper": 175,
+    "rear": 134,
+    "far": 0,
+    "notch": 273
+   },
+   "FH01": {
+    "ear": [
+     [
+      213,
+      [
+       444,
+       474,
+       462,
+       500
+      ]
+     ]
+    ],
+    "temple": [],
+    "upper": 108,
+    "rear": 288,
+    "far": 0,
+    "notch": 176
+   },
+   "MH07": {
+    "ear": [
+     [
+      352,
+      [
+       441,
+       474,
+       465,
+       516
+      ]
+     ],
+     [
+      2,
+      [
+       442,
+       501,
+       443,
+       503
+      ]
+     ]
+    ],
+    "temple": [
+     [
+      1,
+      [
+       699,
+       438,
+       700,
+       439
+      ]
+     ],
+     [
+      2,
+      [
+       700,
+       439,
+       701,
+       441
+      ]
+     ],
+     [
+      1,
+      [
+       701,
+       441,
+       702,
+       442
+      ]
+     ],
+     [
+      1,
+      [
+       705,
+       452,
+       706,
+       453
+      ]
+     ]
+    ],
+    "upper": 172,
+    "rear": 48,
+    "far": 93,
+    "notch": 262
+   }
+  },
+  "068": {
+   "MH18": {
+    "ear": [],
+    "temple": [
+     [
+      40,
+      [
+       697,
+       446,
+       702,
+       462
+      ]
+     ],
+     [
+      2,
+      [
+       702,
+       466,
+       703,
+       468
+      ]
+     ]
+    ],
+    "upper": 5,
+    "rear": 134,
+    "far": 349,
+    "notch": 16
+   },
+   "MH24": {
+    "ear": [],
+    "temple": [],
+    "upper": 7,
+    "rear": 134,
+    "far": 0,
+    "notch": 19
+   },
+   "FH01": {
+    "ear": [],
+    "temple": [],
+    "upper": 0,
+    "rear": 288,
+    "far": 0,
+    "notch": 0
+   },
+   "MH07": {
+    "ear": [],
+    "temple": [
+     [
+      1,
+      [
+       699,
+       438,
+       700,
+       439
+      ]
+     ],
+     [
+      2,
+      [
+       700,
+       439,
+       701,
+       441
+      ]
+     ],
+     [
+      1,
+      [
+       701,
+       441,
+       702,
+       442
+      ]
+     ],
+     [
+      1,
+      [
+       705,
+       452,
+       706,
+       453
+      ]
+     ]
+    ],
+    "upper": 0,
+    "rear": 48,
+    "far": 93,
+    "notch": 0
+   }
+  }
+ },
+ "conditions": [
+  "W cold white dark skin face07 Shield/Rogue",
+  "K dark light skin face01 Shield/Rogue",
+  "N chestnut medium skin face03 Archer/Mage"
+ ],
+ "files": {
+  "artifacts/task068/review/01.png": "280710bed5c3026123469521a2093a8429b3a7cbd189608893d305e3cf742189",
+  "artifacts/task068/review/02.png": "108e487581b612ac3b5864eea5644fa3ec86026a9232b73a70eb1249784e65c2",
+  "artifacts/task068/review/03.png": "5dab408493c3e56d8d98134ddf56225e78b54d25b3c39dcfee121c235206c058",
+  "artifacts/task068/review/04.png": "4599446e2dcec671b267457f959fc76ce2c9c5f00da87452ae35c0eff6188004",
+  "artifacts/task068/review/05.png": "eec9fba89241957fb944b15d8fac9222baf5a1360064078528a22817329926fc"
+ }
+}

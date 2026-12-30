@@ -1,0 +1,9 @@
+{
+  "checks": "passed",
+  "object_count": 22828,
+  "reference_count": 37053,
+  "script_sha256": {
+    "inspect_assets.py": "6162b28e012b312cb7be528f6cceeba8a98e88703bb297562cc0dc2293b5bcdb",
+    "run_inspection.py": "f3cada1d7ae9a142228776e0378dbdfa2d950f2bd3810ac85d09747cee4f4849"
+  }
+}

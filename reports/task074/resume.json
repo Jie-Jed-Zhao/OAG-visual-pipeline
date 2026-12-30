@@ -1,0 +1,93 @@
+{
+ "task": "074",
+ "cp017": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "parent": "47e48c73eecf617fd81bfa4b737ed9ef07c99476a71e5d8fa7b5b3af2cd22556",
+ "stages": {
+  "A": {
+   "files": {
+    "reports\\task074\\plan.json": "e31822840859debb21ea8d41664ffee3cca9c0c4dc2a2eca8a35588aacc00c66",
+    "artifacts\\task074\\layers.png": "ce7c00fe6128e88d68574066d5420113be77b4d221a1091c20918f69e630c02b",
+    "artifacts\\task074\\qualification\\source.jpg": "8c686e98081efe10ec5f8ebfb373fa217240bea7c3e629b04e3e7a97f2ec5db3"
+   },
+   "validation": "CP017, 073, original, backups, class and layers"
+  },
+  "B": {
+   "files": {
+    "artifacts\\task074\\hands.png": "c73d1326c27b08ee4c0e48b29158df4ca8bdb5c85959a56ceaab258941c5edd2",
+    "artifacts\\task074\\2718-fit.png": "ad7e5e707e1931b0c89b153baf219bbfc6fba79c465cafa34b0ff58f65c2e8f0",
+    "artifacts\\task074\\2948-fit.png": "0da9ac09e3c8d5b60775563a179142bef9d43f617cb3333be2c4e415806bd4be",
+    "artifacts\\task074\\3656-fit.png": "cdda5a7ce34165ca8b6d0aa5482352e4795a29ce14fbde593d13b507064ba8a4"
+   },
+   "ratios": [
+    0.86,
+    0.77
+   ],
+   "choice": 0.77
+  },
+  "C": {
+   "files": {
+    "artifacts\\task074\\robe-A.png": "7bf83c89bb810623bdf33c31017902764d7710cfef19f4ee48615793f912999c",
+    "artifacts\\task074\\robe-B.png": "a3e794c0e005f496d4145873ecbc457c9149bec0a1b532ea55794f5c2c5a575e",
+    "artifacts\\task074\\review\\02-design.png": "bd5d2a0e79e57587350c04e6cb7f138f16e4e16554fd44f4718152ad43c03a7e"
+   },
+   "recommend": "B",
+   "alternative": "A"
+  },
+  "D": {
+   "files": {
+    "reports\\task074\\build.json": "50db9cb16d490f5dd4defaad6f1bb21508142a6e6b290689c77932554c2c68ca",
+    "artifacts\\task074\\undo.zlib": "c6e0ca9689aecdf412c4fdacd6bb8e7c655089d5244684c77bd84e8d2c420dfc",
+    "artifacts\\task074\\package\\resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts\\task074\\package\\resources.assets.resS": "fbee6387cde03f5aa83c6c06592fc1c26a2890d57eebb7bc44793f06de554c57",
+    "artifacts\\task074\\package\\sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts\\task074\\package\\sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+    "artifacts\\task074\\package\\sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts\\task074\\package\\sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4"
+   },
+   "validation": "six files, pending independent reload"
+  },
+  "E": {
+   "files": {
+    "artifacts\\task074\\qualification\\3474.png": "00254a896953b07ff3951e5976d96368d0411b01c2421a564219f1bea0676391",
+    "artifacts\\task074\\qualification\\3576.png": "1b41d92ee5fb42825c1507cefaaf63396512de7c2a48dc5b65e4eb63de645f23",
+    "artifacts\\task074\\qualification\\3670.png": "b5fbb3d8e5b09678f82e7a6eded103b857b5fbf6b08d33aff7701fd520efa9a2",
+    "artifacts\\task074\\review\\07-studies.png": "1f2e22aa71821e3fc5970c14bec0a66b2be91dac9fdbf6006a58df6f875899c0",
+    "artifacts\\task074\\review\\08-helmet.png": "e13e5a7b53d28ed9fcd94f02ca6bded5ff387ef6167e8908972e9fabf8756625"
+   },
+   "samples": [
+    "R:3474",
+    "R:3576",
+    "R:3670"
+   ],
+   "inPackage": false
+  },
+  "F": {
+   "files": {
+    "reports\\task074\\audit.json": "7197796329fbec4c68635fa70299a82ebd1b24d3063203e6811b0cf5df50b501",
+    "reports\\task074\\remaining.json": "1644c888054823808e037fd86e4ce2f8fc513ffa7c19ae7e75ff425c2d46dd41",
+    "scripts\\task074.py": "93f2960a5245f701c9e79abc58b4d29d64018770d9f45deb103b7a27a622b9a4",
+    "docs\\task074.md": "a4e6a0ff66172d6a97f518c6518d5660685688216a8181a608056e4dc1490cac",
+    "docs\\class-art-production-guide.md": "3127f9e045a4c219d7798f44f805857d49c0ea618c8259a5b3a193e2813d28bc",
+    "artifacts\\task074\\review\\01-hands.png": "a03b511a37d6286ac5faa67441aa7aadd4bd9ce667e443abe22f24ea0f95e619",
+    "artifacts\\task074\\review\\02-design.png": "bd5d2a0e79e57587350c04e6cb7f138f16e4e16554fd44f4718152ad43c03a7e",
+    "artifacts\\task074\\review\\03-saint.png": "6f39205cbaf62ef70c737eb216fcdc3757ceeceef4977a48e792ca1ed6293c8a",
+    "artifacts\\task074\\review\\04-tiers.png": "ed945a2c4843e18473a5260608cf49d863157b753b6942a47b34bf6b35ca4125",
+    "artifacts\\task074\\review\\05-garments.png": "f063a0ed3f21dce12de0f43f0bd0b0bffc9975aa8d59f61bbdbaf2f7a693b7dc",
+    "artifacts\\task074\\review\\06-ui.png": "39cefc09e681a1d6589866200349b11cd9dbd40f97a121ca185ccc0c3872d482",
+    "artifacts\\task074\\review\\07-studies.png": "1f2e22aa71821e3fc5970c14bec0a66b2be91dac9fdbf6006a58df6f875899c0",
+    "artifacts\\task074\\review\\08-helmet.png": "e13e5a7b53d28ed9fcd94f02ca6bded5ff387ef6167e8908972e9fabf8756625",
+    "artifacts\\task074\\review\\09-fit.png": "aa980a1373735fa8de31fade73bc4fc297b0f0e311f5882e4dbb68b23fef21d3",
+    "artifacts\\task074\\review\\10-style.png": "b6014aa9228c0cc9e2bd22276b06c70ab6a6c896987c2bddfaa8affd75e2cbf0"
+   },
+   "validation": "OFFLINE_VERIFIED",
+   "readiness": "READY WITH LIMITATIONS",
+   "runtime": "RUNTIME_NOT_TESTED",
+   "art": "PENDING_HUMAN",
+   "commands": "Run .venv/Scripts/python.exe -B scripts/task074.py with A B C D E verify views finish as separate commands in that order. For completed F repeat verify only."
+  }
+ },
+ "externalRequests": 0,
+ "USD": 0,
+ "remaining": "",
+ "next": "Human review"
+}

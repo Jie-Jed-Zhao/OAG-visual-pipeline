@@ -2,11 +2,11 @@
 
 **COMPLETE · OFFLINE_VERIFIED · INTERNAL_ART_REVIEWED · ART_ACCEPTED 待 Human · RUNTIME_NOT_TESTED**
 
-[本地审图入口](../artifacts/task075/review/index.html)　[逐套台账](../reports/task075/ledger.json)　[例外](../reports/task075/exceptions.json)　[恢复](../reports/task075/resume.json)
+[审图入口](../artifacts/task075/review/index.md)　[逐套台账](../reports/task075/ledger.json)　[例外](../reports/task075/exceptions.json)　[恢复](../reports/task075/resume.json)
 
 ## 最短审图路线
 
-先看三张立绘 [01–09](../artifacts/task075/review/all-09F.png) / [10–18](../artifacts/task075/review/all-18F.png) / [19–27](../artifacts/task075/review/all-27F.png)，再看战斗 [01–09](../artifacts/task075/review/battle-09F.png) / [10–18](../artifacts/task075/review/battle-18F.png) / [19–27](../artifacts/task075/review/battle-27F.png)。有疑问才查索引的前后对照或原尺寸图。用编号、部位、姿态报告，例如「05F 枪刃」。[七套参考](../artifacts/task075/review/reference.png) 已更新至圣者 C。[指南](class-art-production-guide.md) 保持三尺度和职业差异要求。
+先看三张立绘 [01–09](../artifacts/task075/review/all-09F.png) / [10–18](../artifacts/task075/review/all-18F.png) / [19–27](../artifacts/task075/review/all-27F.png)，再看战斗 [01–09](../artifacts/task075/review/battle-09F.png) / [10–18](../artifacts/task075/review/battle-18F.png) / [19–27](../artifacts/task075/review/battle-27F.png)。有疑问才查索引的前后对照或原尺寸图。用编号、部位、姿态报告，例如「05F 枪刃」。七套参考（仅本地） 已更新至圣者 C。[指南](class-art-production-guide.md) 保持三尺度和职业差异要求。
 
 总览采用局部近景。索引提供每套 1300 方图与同框 2600×1300 左父右新对照，独立头饰见压力图。战斗为候选读取的默认件与代表头脸装配，每个姿态独立缩放，衣装按节点原始排序与挂点投影。完整姿态名查 [poses](../reports/task075/poses.json)。source0–4 是父包定位用图，qa 是工作诊断，均不作为最终验收图。
 
@@ -34,10 +34,10 @@
 
 ## 工程、身份与恢复
 
-[输入](../reports/task075/input.json) · [前置白名单](../reports/task075/plan.json) · [构建](../reports/task075/build.json) · [实际变更](../reports/task075/audit.json) · [前后指纹](../reports/task075/fingerprints.json) · [逆恢复和 mip](../reports/task075/reverse.json) · [正向重放](../reports/task075/replay.json)
+[输入](../reports/task075/input.json) · [前置白名单](../reports/task075/plan.json) · [构建](../reports/task075/build.json) · [实际变更](../reports/task075/audit.json) · 前后指纹（仅本地） · [逆恢复和 mip](../reports/task075/reverse.json) · [正向重放](../reports/task075/replay.json)
 
 - 正式 CP017，HEAD 4b5db0ad1220ae4af887658cdf03bdf9f61d731d。Task070 六件 1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11。直接父包 074-R1 为 995bb2ab86fd9281c6b42cb57d47fad3fb8a2bd31f542289fbd6a6985275e9b8。
-- 唯一交付包 [artifacts/task075/package](../artifacts/task075/package/) 身份 **66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c**。只改 resources.assets.resS、sharedassets1.assets.resS。三个序列化文件和 sharedassets2.assets.resS 未变，保留 Mage B。P0 98/98、男备用光头、默认武器与历史资源继续保护。安装 A 及 029/069 独立备份均复核为 829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c。
+- 唯一交付包 artifacts/task075/package（仅本地） 身份 **66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c**。只改 resources.assets.resS、sharedassets1.assets.resS。三个序列化文件和 sharedassets2.assets.resS 未变，保留 Mage B。P0 98/98、男备用光头、默认武器与历史资源继续保护。安装 A 及 029/069 独立备份均复核为 829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c。
 - [生产脚本](../scripts/task075.py) 按 13 个白名单分组、26 张纹理累计。每次集成核六件，按原图集槽位合并。独立重载比对 2710 个 Sprite，其中 1547 个命中计划、1163 个保护不变。比对中含前期保护样本和本轮同图集邻居，未逐一遍历全部游戏资源。仅写 BC3 颜色半块 3087604 个。mip 0–4 邻居保护区与 Alpha 零差异，分别跳过 1、246、1577、2464、2202 个候选块。更远 mip 保留原状。压缩和远距简化存在色差。
 - 工作区根目录只读复核用 `.venv\Scripts\python.exe -B -X utf8 scripts\task075_replay.py`。脚本从 074-R1 内存重放首轮和返工版，逐文件对照并校验交付审图。回退直接选择 074-R1，未部署，无需恢复安装。patch 每条为小端 Q8s8s 偏移、旧色、新色，整体 zlib 压缩。首轮使用 patch；最终版按 [revision](../reports/task075/revision.json) 对其中 11 张改用 patch2，二者都相对 074-R1。保留第一轮台账、证据与变化稿，未重复存整包。
 - 需要重建缺失候选时，先复核 [resume](../reports/task075/resume.json) 与 [review](../reports/task075/review.json)。从现有 art、patch、patch2 和报告执行 `.venv\Scripts\python.exe -B -X utf8 scripts\task075.py integrate`，再以同一命令前缀分进程执行 verify、views、poses、contact、compare、locate、extraCheck、index。保留所有历史工具和输入，避免重跑初始建账和绘制入口。不同内容的未知候选会被拒绝。无需写游戏或 Git。

@@ -1,0 +1,81 @@
+{
+ "parent": {
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "candidate": {
+  "sharedassets2.assets.resS": "cbc71415d4c5e3773b20bce5159b9894ee12bcca04fee965794c09289189b30f",
+  "sharedassets2.assets": "25f8262e8794f1508fcdf595759fe2e598d360fb56c5bcf2d4727f6aa0c3e46f",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f"
+ },
+ "textures": {
+  "S2:101": {
+   "levels": [
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 164332,
+     "neighborDelta": 0,
+     "alphaMAE": 0.0,
+     "maxAlpha": 0
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 42746,
+     "neighborDelta": 0,
+     "alphaMAE": 0.7546241526298988,
+     "maxAlpha": 50
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 11390,
+     "neighborDelta": 0,
+     "alphaMAE": 1.9935393877101535,
+     "maxAlpha": 255
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 3189,
+     "neighborDelta": 0,
+     "alphaMAE": 4.334858450100086,
+     "maxAlpha": 249
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 992,
+     "neighborDelta": 0,
+     "alphaMAE": 10.579741379310345,
+     "maxAlpha": 180
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "9140d39cd8b45d48f1e525ae9a911cf4db37c546a8608c9f6d1ba0d50370d5d1"
+  }
+ }
+}

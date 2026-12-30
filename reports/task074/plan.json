@@ -1,0 +1,338 @@
+{
+ "commit": "4b5db0ad1220ae4af887658cdf03bdf9f61d731d",
+ "baseline": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "original": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1"
+ },
+ "parent": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "49028b82a8a0b4e23398bd70de0d4dfabb0e9b54ddb321e06363b7fb0ccfb69d",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "targets": {
+  "R:3656": {
+   "consumer": {
+    "S1:44492": [
+     "CharacterClass",
+     "Saint",
+     [
+      [
+       464,
+       "R:3202"
+      ],
+      [
+       488,
+       "R:3638"
+      ],
+      [
+       500,
+       "R:3082"
+      ],
+      [
+       512,
+       "R:3656"
+      ],
+      [
+       536,
+       "R:2718"
+      ],
+      [
+       548,
+       "R:2948"
+      ],
+      [
+       560,
+       "R:3225"
+      ],
+      [
+       572,
+       "R:3157"
+      ]
+     ]
+    ]
+   },
+   "meta": {
+    "file": "R",
+    "name": "Saintess_Portrait_Female",
+    "texture": 240,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     942,
+     1079
+    ],
+    "bbox": [
+     81,
+     450,
+     910,
+     1300
+    ]
+   },
+   "vertices": 167,
+   "pixels": "e6aa61897f4d5773d9824001ab3c9b2521c46d875bcd6be58b394acbe1b27d28",
+   "texture": "R:240",
+   "neighbors": [
+    "R:1514",
+    "R:1875",
+    "R:1952",
+    "R:2059",
+    "R:2420",
+    "R:2509",
+    "R:2959",
+    "R:3120",
+    "R:3137",
+    "R:3180",
+    "R:3584",
+    "R:3762",
+    "R:3823",
+    "R:3840",
+    "R:4050",
+    "R:4298",
+    "R:4333",
+    "R:4367",
+    "R:4485",
+    "R:4718",
+    "R:4743",
+    "R:4750",
+    "R:3478"
+   ],
+   "mesh": [
+    78,
+    448,
+    912,
+    1300
+   ]
+  },
+  "R:2718": {
+   "consumer": {
+    "S1:44492": [
+     "CharacterClass",
+     "Saint",
+     [
+      [
+       464,
+       "R:3202"
+      ],
+      [
+       488,
+       "R:3638"
+      ],
+      [
+       500,
+       "R:3082"
+      ],
+      [
+       512,
+       "R:3656"
+      ],
+      [
+       536,
+       "R:2718"
+      ],
+      [
+       548,
+       "R:2948"
+      ],
+      [
+       560,
+       "R:3225"
+      ],
+      [
+       572,
+       "R:3157"
+      ]
+     ]
+    ]
+   },
+   "meta": {
+    "file": "R",
+    "name": "Saintess_Portrait_Female_SkinColorBase",
+    "texture": 245,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     786,
+     1307
+    ],
+    "bbox": [
+     491,
+     585,
+     909,
+     1064
+    ]
+   },
+   "vertices": 34,
+   "pixels": "4b1edb9ebadf8bff132e57a620b7b2ee53a44d3ebad8ff4ad4ea82a35b4bc89d",
+   "texture": "R:245",
+   "neighbors": [
+    "R:1733",
+    "R:1772",
+    "R:1813",
+    "R:2034",
+    "R:2153",
+    "R:2228",
+    "R:2311",
+    "R:2315",
+    "R:2732",
+    "R:2789",
+    "R:2877",
+    "R:3009",
+    "R:3036",
+    "R:3057",
+    "R:3419",
+    "R:3501",
+    "R:3518",
+    "R:3605",
+    "R:3725",
+    "R:3747",
+    "R:3905",
+    "R:4130",
+    "R:4208",
+    "R:4227",
+    "R:4256",
+    "R:4594",
+    "R:4600",
+    "R:4605",
+    "R:4641",
+    "R:4677",
+    "R:3480"
+   ],
+   "mesh": [
+    488,
+    582,
+    911,
+    1066
+   ]
+  },
+  "R:2948": {
+   "consumer": {
+    "S1:44492": [
+     "CharacterClass",
+     "Saint",
+     [
+      [
+       464,
+       "R:3202"
+      ],
+      [
+       488,
+       "R:3638"
+      ],
+      [
+       500,
+       "R:3082"
+      ],
+      [
+       512,
+       "R:3656"
+      ],
+      [
+       536,
+       "R:2718"
+      ],
+      [
+       548,
+       "R:2948"
+      ],
+      [
+       560,
+       "R:3225"
+      ],
+      [
+       572,
+       "R:3157"
+      ]
+     ]
+    ]
+   },
+   "meta": {
+    "file": "R",
+    "name": "Saintess_Portrait_Female_SkinColorShade",
+    "texture": 232,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     -490,
+     1269
+    ],
+    "bbox": [
+     492,
+     586,
+     908,
+     1065
+    ]
+   },
+   "vertices": 102,
+   "pixels": "c84ba80f8614fb2e6a0e5297546d6d24b3d46dde6d4ecf32b7aa5d7be0490da6",
+   "texture": "R:232",
+   "neighbors": [
+    "R:1598",
+    "R:1712",
+    "R:1760",
+    "R:1899",
+    "R:1930",
+    "R:1945",
+    "R:2056",
+    "R:2129",
+    "R:2166",
+    "R:2273",
+    "R:2361",
+    "R:2957",
+    "R:2982",
+    "R:3105",
+    "R:3144",
+    "R:3202",
+    "R:4074",
+    "R:4145",
+    "R:4462",
+    "R:4624",
+    "R:4691"
+   ],
+   "mesh": [
+    489,
+    583,
+    910,
+    1068
+   ]
+  }
+ },
+ "root": "S1:9157",
+ "allow": [
+  "R:3656",
+  "R:2718",
+  "R:2948"
+ ],
+ "rule": "mips 0-4 changed BC3 blocks within target meshes only. No adjacent mesh intersections.",
+ "inputs": {
+  "scripts/task073.py": "5cb85091b97d8e2277999350f4ca569e8bf3677988e5da00ab78601ddee00401",
+  "scripts/task073_art.py": "8ae29b57c45bac33b308e1bd56953d7cfc7d76759b39ec8d0cda3dcbe553e881",
+  "scripts/task024_assemble.py": "73013baee77333dc369a2b90da2f3c4c24e98540e32661ec863c31159d35d1b8",
+  "scripts/task026.py": "34eaf28834ab4feb50617624f41de9c8633e27d562f91a43b4b1531dd85c498f",
+  "reports/task072/consumers.json": "1ee06caf8c11ae685944b57a1874278177508d78286add0c4daabee71f274f32",
+  "reports/task073/resume.json": "16124093d95c2370e3b3d3887651ea1528889992e422f95eb1c373161a97e4f1"
+ }
+}

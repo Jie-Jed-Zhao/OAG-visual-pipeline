@@ -1,0 +1,117 @@
+{
+ "FH13": {
+  "A": {
+   "front": 52771,
+   "rear": 112718,
+   "rawIntersection": 38514,
+   "visibleRear": 32338,
+   "visibleTotal": 85109
+  },
+  "B": {
+   "front": 49548,
+   "rear": 106128,
+   "rawIntersection": 36330,
+   "visibleRear": 27934,
+   "visibleTotal": 77482
+  },
+  "C": {
+   "front": 47473,
+   "rear": 102446,
+   "rawIntersection": 35080,
+   "visibleRear": 25499,
+   "visibleTotal": 72972
+  }
+ },
+ "MH19": {
+  "A": {
+   "front": 89162,
+   "rear": 107146,
+   "rawIntersection": 32835,
+   "visibleRear": 23305,
+   "visibleTotal": 112467
+  },
+  "B": {
+   "front": 80472,
+   "rear": 102850,
+   "rawIntersection": 30354,
+   "visibleRear": 21776,
+   "visibleTotal": 102248
+  },
+  "C": {
+   "front": 75227,
+   "rear": 100611,
+   "rawIntersection": 29123,
+   "visibleRear": 20946,
+   "visibleTotal": 96173
+  }
+ },
+ "FH30": {
+  "A": {
+   "front": 83733,
+   "rear": 107119,
+   "rawIntersection": 54643,
+   "visibleRear": 18614,
+   "visibleTotal": 102347
+  },
+  "B": {
+   "front": 77324,
+   "rear": 101252,
+   "rawIntersection": 51090,
+   "visibleRear": 16327,
+   "visibleTotal": 93651
+  },
+  "C": {
+   "front": 73685,
+   "rear": 98032,
+   "rawIntersection": 49305,
+   "visibleRear": 14912,
+   "visibleTotal": 88597
+  }
+ },
+ "FH32": {
+  "A": {
+   "front": 45407,
+   "rear": 133845,
+   "rawIntersection": 43869,
+   "visibleRear": 53537,
+   "visibleTotal": 98944
+  },
+  "B": {
+   "front": 45407,
+   "rear": 120898,
+   "rawIntersection": 43819,
+   "visibleRear": 40669,
+   "visibleTotal": 86076
+  },
+  "C": {
+   "front": 45407,
+   "rear": 113697,
+   "rawIntersection": 43301,
+   "visibleRear": 34029,
+   "visibleTotal": 79436
+  }
+ },
+ "FH36": {
+  "A": {
+   "front": 85054,
+   "rear": 204727,
+   "rawIntersection": 81783,
+   "visibleRear": 46073,
+   "visibleTotal": 131127
+  },
+  "B": {
+   "front": 85054,
+   "rear": 173705,
+   "rawIntersection": 75245,
+   "visibleRear": 28113,
+   "visibleTotal": 113167
+  },
+  "C": {
+   "front": 85054,
+   "rear": 157165,
+   "rawIntersection": 70672,
+   "visibleRear": 20789,
+   "visibleTotal": 105843
+  }
+ }
+}

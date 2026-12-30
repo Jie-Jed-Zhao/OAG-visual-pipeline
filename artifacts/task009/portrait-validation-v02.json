@@ -1,0 +1,79 @@
+{
+  "pillow_version": "13.0.0",
+  "output": {
+    "file": "task009_C08_aola_import_v02.png",
+    "sha256": "73164e2f028cfa1e7ed42f307c38571f9479b98135a8616d08d7364fbc75b8ca",
+    "bytes": 694666,
+    "format": "PNG",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_bbox": [
+      104,
+      256,
+      837,
+      1024
+    ],
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_zero": 710120,
+    "alpha_partial": 336345,
+    "alpha_opaque": 2111
+  },
+  "source_sha256": "fac894473cb6af304272d1b611c662a361655f849667a4c0f593cfdc13f470d3",
+  "scaled_size": [
+    768,
+    768
+  ],
+  "offset": [
+    80,
+    256
+  ],
+  "scale_vs_v01": 0.8,
+  "scale_xy": [
+    0.6124401913875598,
+    0.6124401913875598
+  ],
+  "resampling": "premultiplied-alpha LANCZOS from archived source",
+  "transform_v01_to_v02": "x2=0.8*x1+54.4; y2=0.8*y1+204.8",
+  "protected_hashes_before": {
+    "task009_C08_aola_source_v01.png": "fac894473cb6af304272d1b611c662a361655f849667a4c0f593cfdc13f470d3",
+    "task009_C08_aola_import_v01.png": "52fbd193cab6c86572aed6e633c1a9e50e4247db210318339cb3fd14f802fa1a",
+    "portrait-validation-v01.json": "145bfc65af9310d02e2effdc4f82d5507c896075d09be64b3226ae66990bb571",
+    "task009_C08_aola_preview_v01.png": "72e3f64a23df21e49979536ed5c24d773ff498717d5edbb26c8002a08d1572e9"
+  },
+  "protected_hashes_after": {
+    "task009_C08_aola_source_v01.png": "fac894473cb6af304272d1b611c662a361655f849667a4c0f593cfdc13f470d3",
+    "task009_C08_aola_import_v01.png": "52fbd193cab6c86572aed6e633c1a9e50e4247db210318339cb3fd14f802fa1a",
+    "portrait-validation-v01.json": "145bfc65af9310d02e2effdc4f82d5507c896075d09be64b3226ae66990bb571",
+    "task009_C08_aola_preview_v01.png": "72e3f64a23df21e49979536ed5c24d773ff498717d5edbb26c8002a08d1572e9"
+  },
+  "evidence": [
+    {
+      "source": "[local]",
+      "archive": "evidence-v01-appearance.png",
+      "sha256": "da25f85282586d7ff4c6ded7704dfca2755b33f65aea83d4c49ecd31ef4c896d"
+    },
+    {
+      "source": "[local]",
+      "archive": "evidence-v01-detail.png",
+      "sha256": "88a8a926356c67ace5cbb0902a660124971c08bc6f4e4866eb361bbfd450e559"
+    },
+    {
+      "source": "[local]",
+      "archive": "evidence-v01-overview.png",
+      "sha256": "90a22a415529b8aa62cb8b5ac802d97486d5e707fc7cf0820047748f88ac93d0"
+    }
+  ],
+  "preview": "task009_C08_aola_comparison_v02.png",
+  "game_status": "v01: Human PASS WITH MINOR REVISIONS; v02: NOT TESTED",
+  "limitations": [
+    "No inferred game transform or safe area proven",
+    "No redraw, warp, RGB/alpha cleanup",
+    "Bottom flush preserves existing half-body cut; smaller thumbnail needs Human review"
+  ]
+}

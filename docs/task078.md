@@ -2,7 +2,7 @@
 
 M3-5 · P2 固定角色与叙事美术调查 · 本地只读 · 2026-12-27
 
-**[打开离线图录](../artifacts/task078/review/index.html)**　[五人横排](../artifacts/task078/review/fixed.png)　[34 组表情](../artifacts/task078/review/expressions.png)　[事件接触表](../artifacts/task078/review/narrative.png)　[续查索引](../reports/task078/resume.json)
+**打开离线图录（仅本地）**　五人横排（仅本地）　34 组表情（仅本地）　事件接触表（仅本地）　[续查索引](../reports/task078/resume.json)
 
 建议从 **Daryl** 试一套有明确角色链、动作变化小且可对照双容器的静态样本。第二套用 **Alissa** 检查抱臂、侧脸和哭泣。此次仅完成盘点、评价和本地审图，未开展生产。图录可能包含剧情线索。
 
@@ -10,7 +10,7 @@ M3-5 · P2 固定角色与叙事美术调查 · 本地只读 · 2026-12-27
 
 - 根目录 `__WORK_VOLUME__\OAG-Workspace`。HEAD `3b1787b7365a70cb5a320069c6beac8d20441baa`，父提交 `4b5db0ad1220ae4af887658cdf03bdf9f61d731d`。既有 AGENTS.md 差异和未跟踪维护材料保留。
 - [基线](../reports/task078/baseline.json) 对文件名排序的小写 SHA-256 映射做紧凑 JSON 哈希。唯一父包 artifacts/task076/package 六件 `1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444`。安装 A 与独立恢复源各 6/6，均为 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。沙箱内严格路径解析出现 WinError 5，保留检查在获准的主机环境完成。R、S1、S2 分别为 resources、sharedassets1、sharedassets2，CP018 的每条资源流只取同包。女法师 B 的 R:3001 沿用冻结网格。
-- [身份](../reports/task078/identities.json) 从 [对象与反查](../reports/task078/inventory.json)、[场景、字段与本地化](../reports/task078/containers.json) 交叉核对。R、S0–4 与 level0–4 共 665,669 对象，映射行为 192,172，SpriteRenderer 4,991。六个序列化资源文件独立检索 6,326 个 Sprite。场景按 UI 层级与目标引用检查。用本地包自带同类 TypeTree 与三个引用类型描述补齐解析，未反编译。字段解码、树内引用与对齐偏移候选分列。
+- 身份（仅本地） 从 对象与反查（仅本地）、场景、字段与本地化（仅本地） 交叉核对。R、S0–4 与 level0–4 共 665,669 对象，映射行为 192,172，SpriteRenderer 4,991。六个序列化资源文件独立检索 6,326 个 Sprite。场景按 UI 层级与目标引用检查。用本地包自带同类 TypeTree 与三个引用类型描述补齐解析，未反编译。字段解码、树内引用与对齐偏移候选分列。
 - CP018 已冻结通用静态 98 槽、单列光头、27 职和静态与战斗各 54 套、4 组职业附件。独立武器保留。下列差异仅为 mip0 网格遮罩后的逻辑 RGBA，不用 atlas 或流变化代替单图结论。
 
 ## A　记录、身份与画面
@@ -36,7 +36,7 @@ S2:8021 的 +44 数组为 5 人，+108 为 59 个 NPC。15 个 Character 逐条�
 
 ## B　显示与验证边界
 
-[显示矩阵](../reports/task078/display.json) 列 11 个场景、代表对象、24 组 Task013 历史方法及证伪所需的最小证据。386 个 PortraitUI 由 378 个场景对象和 8 个资源对象去重组成。实例、预置、实际调用与运行值须分开。
+显示矩阵（仅本地） 列 11 个场景、代表对象、24 组 Task013 历史方法及证伪所需的最小证据。386 个 PortraitUI 由 378 个场景对象和 8 个资源对象去重组成。实例、预置、实际调用与运行值须分开。
 
 - 历史 setCharacter 的 IL 91–119 分支，123–218 原生组装，309–320 用户图，805–822 专像。36 个用户图居中槽预设不能充当专像数量。GetCustomPortrat 缺完整指令，未补写实现。详情、编成、招募、事件、回合与隐藏头像有入口线索，实际选图仍取决于类型、用户图与运行值。
 - 55 条 NPC 记录在场景中有 6,110 次非空引用，含 585 次 HideNPC。460 行指向空配置，另 5 行在非空配置中缺同值槽，涉及 Alissa、圣谕者和 TrainerPaladin。Alissa 的 R:20909 第 4 行（零基）为 10，配置为 0、1、13。优先比对该行与相邻已匹配行的实际来源，未判漏画或故障。
@@ -52,7 +52,7 @@ S2:8021 的 +44 数组为 5 人，+108 为 59 个 NPC。15 个 Character 逐条�
 - AA 为 defaultlocalgroup_assets_all_6f0febe18f12f003f31c475d8d33d372.bundle。DLC 为 dlc_package_assets_all_33a5642fad1a8da55b8698073f33f0f9.bundle。已查 534 个对话帧、122 个战斗肖像、9 个标准图对象。另 199 个对象均与六件内对应图同像素，含 3 专像、48 对话相关图和 148 事件或背景图。
 - Daryl、Misasa 在 AA 有独立 Character 和专像链，另有无印记版。14 NPC、240 Base 包内记录按 ID 回接，未据此加人。合计抽查 1,674 个 Sprite 对象，按尺寸与当前 RGBA 去重 1,274 种，含职业、战斗、物件与候选。相同哈希不等于同一可写对象。需先区分使用哪个容器、是否要同步与如何独立恢复。CP018 六件和现有恢复源未覆盖包外写入。包外变更需新增授权、独立基线、目录和依赖核验、恢复方案。未扩包。
 
-[制作单元](../reports/task078/production.json) 以 [帧差](../reports/task078/variants.json)、[姿态一](../artifacts/task078/review/poses1.png) 和 [姿态二](../artifacts/task078/review/poses2.png) 为依据。以下为嵌套方案。姿态数为目测可共用构图的工作假设，槽内还有表情、开闭口、手势和遮挡细修。技术位置含同图候选，实际修改数待核。
+[制作单元](../reports/task078/production.json) 以 [帧差](../reports/task078/variants.json)、姿态一（仅本地） 和 姿态二（仅本地） 为依据。以下为嵌套方案。姿态数为目测可共用构图的工作假设，槽内还有表情、开闭口、手势和遮挡细修。技术位置含同图候选，实际修改数待核。
 
 |方案|主构图约数|专像输出|槽 / 帧|不同像素 / 关联位置|
 |---|---:|---:|---:|---:|

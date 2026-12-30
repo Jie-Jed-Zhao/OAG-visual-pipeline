@@ -1,0 +1,53 @@
+{
+ "task": "074-R1",
+ "stages": {
+  "A": {
+   "files": {
+    "artifacts\\task074-r1\\space.png": "47213878847224d380e8f5a1cb95a8197636bf12dcbd90030fcca2a09aa992b5",
+    "reports\\task074-r1\\plan.json": "5882028f8b74fd987c1e13a0120bfbe5bf6aab8d3b1868244eea10203a64d5d0"
+   }
+  },
+  "B": {
+   "files": {
+    "artifacts\\task074-r1\\A.png": "ba0222939d77bfdab6f4562dca2830420c1e5e8f132d930084c5f63d66895d17",
+    "artifacts\\task074-r1\\B.png": "19d28781be3a2da413a6914a43fd82862104a2dd98ce66bf376487835262929f",
+    "artifacts\\task074-r1\\C.png": "710bedaa63c9a044ce8b9d0e6be5511d4b705b621ab89231e102f9a8c2992d43",
+    "artifacts\\task074-r1\\D.png": "b90d9433c8734cb016508b5e0cf01168d74903fdedc350ceb4d89e941c0122b8"
+   }
+  },
+  "C": {
+   "files": {
+    "artifacts\\task074-r1\\C.png": "710bedaa63c9a044ce8b9d0e6be5511d4b705b621ab89231e102f9a8c2992d43"
+   }
+  },
+  "D": {
+   "files": {
+    "reports\\task074-r1\\build.json": "3876a4b8a3d8e28824469195b72ddbf60b1c4981d946cecfe527f6552ca10774",
+    "artifacts\\task074-r1\\undo.zlib": "d55fc1d8968b5be5533bc5abc575b3cdabfaf332d70894a4fdeb39edbd459355",
+    "artifacts\\task074-r1\\package\\resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts\\task074-r1\\package\\resources.assets.resS": "60a303a19786721846a3acbcd3a88274cde97ad4741ab91da48116b0b448a015",
+    "artifacts\\task074-r1\\package\\sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts\\task074-r1\\package\\sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+    "artifacts\\task074-r1\\package\\sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts\\task074-r1\\package\\sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4"
+   },
+   "validation": "six files, pending independent reload"
+  },
+  "verify": {
+   "files": {
+    "reports\\task074-r1\\audit.json": "df70b8cb047b2a3bbee05098470055e33c5e8b6f5dc7f64c08f3e0801b0b9688"
+   }
+  },
+  "review": {
+   "files": {
+    "artifacts\\task074-r1\\review\\01-ui.png": "6e4cf2dc7bb039ff9ca10b00541707fc3bb1c644932a7fa5149835eae82b780c",
+    "artifacts\\task074-r1\\review\\02-mantles.png": "2e14f8c2ca2e766bfcc5f45fe264bbf30299d61e58bd7402608030e08890ea17",
+    "artifacts\\task074-r1\\review\\03-joins.png": "2fb9acacb39a99c5664e8e97e473023d94e03de512323585bcdec796eff319df",
+    "artifacts\\task074-r1\\review\\04-detail.png": "9648833f6553305913770fc58950f441f87cfa4c066e491f2bf04a678df53c72",
+    "scripts\\task074r1.py": "15f762ffe6e45c9c1a1ce41e998c008b8170835544d8701851d614f942f02a3f"
+   },
+   "next": "Human"
+  }
+ },
+ "parent": "0233c48e07509868ba56f613e55847e122de87d06e19b1f96710e4cbb9bc5d50"
+}

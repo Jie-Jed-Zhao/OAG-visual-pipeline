@@ -1,0 +1,77 @@
+{
+ "A": {
+  "front": 52771,
+  "rear": 112718,
+  "rawIntersection": 38514,
+  "visibleRear": 32338,
+  "visibleTotal": 85109,
+  "skinInROI": 552,
+  "skinROI": [
+   248,
+   260,
+   312,
+   345
+  ],
+  "newSkin": 0
+ },
+ "B": {
+  "front": 47473,
+  "rear": 102446,
+  "rawIntersection": 35080,
+  "visibleRear": 25499,
+  "visibleTotal": 72972,
+  "skinInROI": 574,
+  "skinROI": [
+   248,
+   260,
+   312,
+   345
+  ],
+  "newSkin": 1
+ },
+ "C": {
+  "front": 54017,
+  "rear": 112718,
+  "rawIntersection": 39760,
+  "visibleRear": 31595,
+  "visibleTotal": 85612,
+  "skinInROI": 124,
+  "skinROI": [
+   248,
+   260,
+   312,
+   345
+  ],
+  "newSkin": 0
+ },
+ "D": {
+  "front": 48682,
+  "rear": 102446,
+  "rawIntersection": 36289,
+  "visibleRear": 24820,
+  "visibleTotal": 73502,
+  "skinInROI": 121,
+  "skinROI": [
+   248,
+   260,
+   312,
+   345
+  ],
+  "newSkin": 0
+ },
+ "E": {
+  "front": 48682,
+  "rear": 102446,
+  "rawIntersection": 36289,
+  "visibleRear": 24820,
+  "visibleTotal": 73502,
+  "skinInROI": 121,
+  "skinROI": [
+   248,
+   260,
+   312,
+   345
+  ],
+  "newSkin": 0
+ }
+}

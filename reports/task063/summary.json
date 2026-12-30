@@ -1,0 +1,119 @@
+{
+ "parent": {
+  "sharedassets2.assets.resS": "5dcad6b5c808bbc3e9970d726c103ade5a6a1de66b1cb17f68609e05958543f9",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "candidate": {
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c"
+ },
+ "package": "artifacts/task063/package",
+ "official": "CP016",
+ "accepted062": "FH13 D, MH19 D, FH30 D, FH32 B, highlights, joins, FH36 near side and jaw clearance",
+ "pendingHuman": [
+  "FH36 far side",
+  "Mage direction"
+ ],
+ "humanAccepted": false,
+ "gameVerified": false,
+ "deployed": false,
+ "checkpoint": false,
+ "status": "offline verified",
+ "changes": {
+  "S2:1384": [
+   "FH36",
+   "F",
+   "local far-side turn"
+  ],
+  "S2:2190": [
+   "FH36",
+   "H",
+   "registered glow"
+  ]
+ },
+ "totals": {
+  "MH": "27/27",
+  "FH": "29/29",
+  "hair": "56/56",
+  "general": "91/98"
+ },
+ "fingerprints": 2612,
+ "battleControls": 340,
+ "changedBattle": 0,
+ "mageProduction": false,
+ "magePreview": "B preferred, experimental only",
+ "reverse": [
+  "062",
+  "059",
+  "058 r3",
+  "055",
+  "CP016"
+ ],
+ "regression": 18,
+ "protected": true,
+ "externalCostUSD": 0,
+ "interruption": "G volume disconnected during audit, verified parent, candidate and undo before completing verification",
+ "review": {
+  "artifacts/task063/review/01.png": "8daa7dd7ed544b1c1eab5dc7db2e2dea2d30c7f6374e1b9f7c03de2fef12a7e1",
+  "artifacts/task063/review/02.png": "4392f7ae910c33a3088826f9e972e6661f66bb446698cd8961b1d7b5bc082a51",
+  "artifacts/task063/review/03.png": "c14efa4f69d7ea2c80773ff73e05158fb3951aac8989bf03a167f6c2df7bcf5d",
+  "artifacts/task063/review/04.png": "83c0cb347f2a3f2533e8b2978bab272dfdc58cb2cd246273a728999b5d9d5733",
+  "artifacts/task063/review/04b.png": "9f6de3513902219d1f55617879c4bcb60db4dc9537140fef199b14959d478bf2",
+  "artifacts/task063/review/05.png": "1861cc4d12b8f87269186e90039cc6b19f77afbcc2338ef464402ffd28751054",
+  "artifacts/task063/review/06.png": "a6ccca4c345f5c4800c5c890762a87cd8880811b14c38ed48454d79d9be1de32",
+  "artifacts/task063/review/06b.png": "1a36a3a5fce884e45a75b5edf9833c7d0c75e74f66529d3239e11a3b2fc31bd1",
+  "artifacts/task063/review/07.png": "0bf626ded0c2dae3bb64b7ac343c803270d11d224a849f0fadf92cc34055334e"
+ },
+ "SHA256": {
+  "artifacts/task063/review/01.png": "8daa7dd7ed544b1c1eab5dc7db2e2dea2d30c7f6374e1b9f7c03de2fef12a7e1",
+  "artifacts/task063/review/02.png": "4392f7ae910c33a3088826f9e972e6661f66bb446698cd8961b1d7b5bc082a51",
+  "artifacts/task063/review/03.png": "c14efa4f69d7ea2c80773ff73e05158fb3951aac8989bf03a167f6c2df7bcf5d",
+  "artifacts/task063/review/04.png": "83c0cb347f2a3f2533e8b2978bab272dfdc58cb2cd246273a728999b5d9d5733",
+  "artifacts/task063/review/04b.png": "9f6de3513902219d1f55617879c4bcb60db4dc9537140fef199b14959d478bf2",
+  "artifacts/task063/review/05.png": "1861cc4d12b8f87269186e90039cc6b19f77afbcc2338ef464402ffd28751054",
+  "artifacts/task063/review/06.png": "a6ccca4c345f5c4800c5c890762a87cd8880811b14c38ed48454d79d9be1de32",
+  "artifacts/task063/review/06b.png": "1a36a3a5fce884e45a75b5edf9833c7d0c75e74f66529d3239e11a3b2fc31bd1",
+  "artifacts/task063/review/07.png": "0bf626ded0c2dae3bb64b7ac343c803270d11d224a849f0fadf92cc34055334e",
+  "artifacts/task063/mage/B.png": "657938d9750fbc9bfb094b69ef2246c676aac87b8c36b4ff924c7bc39ab6d1b2",
+  "artifacts/task063/mage/C.png": "6ae6ef4e1fee8348ac3f5aa5d4bac459e8016cff6db5d76cd8add344ad3364b3",
+  "artifacts/task063/mage/history.json": "a37c8a7c5ce2e2d3dd64ca23272e100691d6b74f5f9b9dffe956f3046760407f",
+  "artifacts/task063/allow.json": "1d36f443df7196bfa64c7150e20fcb34fbb7df5a6d41fd2e0e7f0aa27b6b0d99",
+  "artifacts/task063/audit.json": "4e2ea9122069fd8d2d1fcf102afdb54024cab31c00b7bc25593608459c59df82",
+  "artifacts/task063/build.json": "74a79345d925f1a9fc48ab19c89df11b7803ea03fb5f2fd8203f3bc73c06f4cf",
+  "artifacts/task063/recovery.json": "60f409bb805fa68aa246c4ed29f6d09d39c3b70da857ce138d7aa207032bd968",
+  "artifacts/task063/sharedassets2.assets.resS.undo": "f399adf697612fe0525d7c1c151334c16afb5dcea5674da57fab00a508398220",
+  "artifacts/task063/S2_1384.png": "d2c43484d215daac266ec61ef67d9d5095f30457aa47c17cbfe4270b68213b81",
+  "artifacts/task063/S2_2190.png": "457216dfe45a586f7d365d63c442855ba9405552d1e683a43cfa24cf54c1fc37",
+  "reports/task063/after.json": "67240a18cfb73bc7c2c094870e579a2a6a0f2ec30e33721f1bdc9ebc13dbb0d4",
+  "reports/task063/before.json": "d7c087902cc6ea72fbb66b82d38f27550c5474e4bea6b5f4c263f28b59998386",
+  "reports/task063/coverage.json": "b46f4deb99b576e124bd390fbfb4adbe51b688a5f9b753576f9672bc3bb6c16a",
+  "reports/task063/edge.json": "87d42785c01f6f0ee28902cb9d7363fbfeb7fc5281261c4f957228056f5e12f0",
+  "reports/task063/errors.json": "1ad4b87dc27fa3c0c0c4054947a450cf1f8dac1622ff417e0c68dd388abb0ed9",
+  "reports/task063/fit.json": "f5db0fbb9ccf6ea2933c50bb18ac7b2877aa4aaf9b4fe02ff7177e3deefd4ae1",
+  "reports/task063/layers.json": "184d667a2f0ec097028cfd2759e7f50518d67d1a3334c898791abaa7992780e1",
+  "reports/task063/mage.json": "5f61bab7f807769c3cfb5d7ce7dbec0be38a6526c3ab4852f1ac0b7be87a2acc",
+  "reports/task063/mips.json": "11680a5b67c81a4149e5fffbfc901baf3a64e7af1075dc0427fdff37b2c9b47c",
+  "reports/task063/visual.json": "6c252aae1534528072899a2cb5c0bb5cc60d4fca202c5178368c996a8efff9aa",
+  "reports/task063/regression.txt": "ba68a3cb30107286f445a723d8443d748575a5dbf0d5c3c9527979df0a545f4e",
+  "scripts/task063_art.py": "7c181ba6848833ad380564ca7871813b0fd6970f4b78979f8fe229725445f066",
+  "scripts/task063_audit.py": "e200de1bcb243a11509599382501ba12556bb541502eec157652596fbdd97833",
+  "scripts/task063_base.py": "58566150b4240aac0cf19475eb339850d571ee4ab1218b0d9dc5392268c459b3",
+  "scripts/task063_build.py": "49db7070953d6a17dce415dce89a3aabbc78c054bc4d096d0aa807849885af04",
+  "scripts/task063_detail.py": "67382c4e5970b3132925dccc2a228ca6e1fe163e6feee1ec7d45acc2c0f0168b",
+  "scripts/task063_finish.py": "b7e0fd5434cb67edccf827611d0816db226483b3061dbf5f9a58956112c2ca3e",
+  "scripts/task063_long.py": "267811f0f70960a2f83fa3a8636ee5ac07667773e745a0a6ddfb1cb7e7ea87db",
+  "scripts/task063_mage.py": "6c105748da1f1d1cecade6cb940f30f682f245a323126154ebe5854279194c43",
+  "scripts/task063_mips.py": "c15e24994a554f8c4e3c0e0b36dd7e974c62eb484f1ece3fd66ed4ed2770aa2d",
+  "scripts/task063_review.py": "237a5a97b936fafbf14f595dbe5c533eb950e05b301212dc7e68d2268a9ef361",
+  "artifacts/task063/shoulder.png": "a65d289fbe1a4ff11c07ae4c0a9115f16fc5ce63c772c83d8110a16a00b9691f",
+  "artifacts/task063/head.png": "fab588a10e3f01bf8dfe9e8d6a601153084ccc60287075f7c1328beac05bb532",
+  "artifacts/task063/body.png": "20f44efd169a11e7f2db327f963cb7b8f792dc35b65970da397af8dde81b49cf",
+  "artifacts/task063/trial.png": "5d2d294c07b4f6b1a70ddf17494877434069751712928ecc83bd1a205a7ca33c"
+ }
+}

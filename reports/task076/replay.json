@@ -1,0 +1,15 @@
+{
+  "forward": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+  "reverse": "66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c",
+  "blocks": 682383,
+  "art": 204,
+  "review": 133,
+  "evidence": 28,
+  "installed": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+  "original": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+  "sourcePixelRecheck": {
+    "tested": 204,
+    "mismatched": 0,
+    "method": "Regenerate Studio.draw and battle in memory from 075 and compare decoded RGBA to saved art; separate local check."
+  }
+}

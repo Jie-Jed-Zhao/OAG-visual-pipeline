@@ -1,6 +1,6 @@
 # REPORT ← Codex @Task080
 
-[打开艾莉莎三稿审图页](../artifacts/task080/review/index.html) · [日常立绘](../artifacts/task080/review/daily.png) · [面部近景](../artifacts/task080/review/faces.png) · [小头像](../artifacts/task080/review/small.png)
+[打开艾莉莎三稿审图页](../artifacts/task080/review/index.md) · [日常立绘](../artifacts/task080/review/daily.png) · [面部近景](../artifacts/task080/review/faces.png) · [小头像](../artifacts/task080/review/small.png)
 
 [透明全幅 A](../artifacts/task079/selected.png) · [透明全幅 B](../artifacts/task080/B.png) · [透明全幅 C](../artifacts/task080/C.png)
 

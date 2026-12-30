@@ -1,0 +1,78 @@
+{
+ "utc": "2026-12-27T12:06:17.993401+00:00",
+ "candidate": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+ "checkpoint": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "inputs": {
+  "reports/task082/resume.json": "0ef513ce6763780dac74990388fd7451015d334f6a894fd74a76d46ff50f1f05",
+  "reports/task082/verification.json": "f82888c9f018e2bbc7fe4d40106c2adba311569183791a138b5850d21baa4aa0",
+  "reports/task082/allowlist.json": "f4e89b844d61d3a635224efbcdafcc55757a030017dd52cc941ffcfbb592dda7",
+  "reports/task082/build.json": "e99d1f40aec94e3e941c7dfa3aa6fbc04c4a7c72dbed0af4cf11bd82668a26f2",
+  "reports/task082/preflight.json": "fd60eccf7a49291b45876ae417155fc9137153884cca13737bdaaaae0a56b812",
+  "reports/task081/verification.json": "ab7ced4c01d054e05efc5f9af11033eb0ec02efada4403918eeb14c9d6d6cfbd",
+  "reports/task081/allowlist.json": "f0c97768fb6675e40c409489212388d42b91312cd6101d2df1ec7f2d54722109",
+  "reports/checkpoint018/evidence.json": "409827e0da7ffb2768fa9539a4664167f1681d77607f58d6bddca4ba0ae11701"
+ },
+ "portraits": [
+  [
+   10937,
+   10725,
+   1631,
+   435
+  ],
+  [
+   9089,
+   10728,
+   1598,
+   418
+  ],
+  [
+   10282,
+   10727,
+   1776,
+   518
+  ],
+  [
+   9131,
+   9134,
+   2291,
+   802
+  ],
+  [
+   10944,
+   10726,
+   2313,
+   816
+  ],
+  [
+   9040,
+   10724,
+   1562,
+   400
+  ]
+ ],
+ "protected": 131,
+ "alissa": "fa0df339bfadd3e8c57ab8d25986dd2c77be40e122189cae065100a9e0048589",
+ "recovery": [
+  {
+   "identity": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+   "records": 140700,
+   "changedBytes": 1059073,
+   "delta": "586a8429396a6bf3244a75fed0e7c75226360544d7f688e48b86a6b148249e41"
+  },
+  {
+   "identity": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+   "records": 24057,
+   "changedBytes": 179617,
+   "delta": "fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec"
+  }
+ ],
+ "engineeringOnly": true,
+ "originalRecovery": {
+  "resources.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task069\\original\\resources.assets",
+  "resources.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\resources.assets.resS",
+  "sharedassets1.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets1.assets",
+  "sharedassets1.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets1.assets.resS",
+  "sharedassets2.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets2.assets",
+  "sharedassets2.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets2.assets.resS"
+ }
+}

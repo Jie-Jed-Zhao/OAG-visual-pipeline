@@ -1,0 +1,782 @@
+{
+ "files": {
+  "sharedassets1.assets": {
+   "before": "5f25fff517c46f49afdf148d87dbe66ca01de7916be68ff1da58810e824bad3a",
+   "candidate": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+   "restored": "5f25fff517c46f49afdf148d87dbe66ca01de7916be68ff1da58810e824bad3a",
+   "undo": "58592387d376d2341978fd5dc3a6af73fc62e278397b2135ac336cb432651f82",
+   "ranges": 12
+  },
+  "sharedassets1.assets.resS": {
+   "before": "9d105b1cdd572c216a5c28a8d6da941c49c518efb1bff72fa27cac694aa19cd9",
+   "candidate": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+   "restored": "9d105b1cdd572c216a5c28a8d6da941c49c518efb1bff72fa27cac694aa19cd9",
+   "undo": "6dfa60402f6d864244b4393b832a7a3bcb35961117298477f128275238d5a1ab",
+   "ranges": 20
+  },
+  "sharedassets2.assets": {
+   "before": "6e3774dbbd5ae0b1a41c521dc51081a2ff48bc12a31c90d1a8c0f34b2114a99e",
+   "candidate": "4ee969ea8d5ec8cd818e00955ca38f5340b832df54b79fe58e4da6601bfc0007",
+   "restored": "6e3774dbbd5ae0b1a41c521dc51081a2ff48bc12a31c90d1a8c0f34b2114a99e",
+   "undo": "4158ab3fb62bdcbe5863927262a7ecdb020a8b500299fc821d1900b83a3e576a",
+   "ranges": 17
+  },
+  "sharedassets2.assets.resS": {
+   "before": "69d812ebf8c3227d7c96f33b93b9d451aa22c594538ca2afbe93a741141fe0ed",
+   "candidate": "6807f25c44f288d8ecca06a7cd2da0199d7cec4aa7d298d5a8a62081fd8af042",
+   "restored": "69d812ebf8c3227d7c96f33b93b9d451aa22c594538ca2afbe93a741141fe0ed",
+   "undo": "9c5c378fd054d98997f004a3cccef7f403c019f62228c20f2a038ac4558b34eb",
+   "ranges": 1442
+  },
+  "resources.assets.resS": {
+   "before": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "candidate": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "restored": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  }
+ },
+ "slots": {
+  "S1:1764": {
+   "before": [
+    533,
+    466,
+    694,
+    491
+   ],
+   "after": [
+    523,
+    466,
+    700,
+    492
+   ],
+   "slot": [
+    8,
+    8,
+    193,
+    42
+   ],
+   "atlas": 43864,
+   "oldVertices": 14,
+   "activeVertices": 4,
+   "outsideOldMesh": 17
+  },
+  "S1:1646": {
+   "before": [
+    543,
+    489,
+    694,
+    517
+   ],
+   "after": [
+    543,
+    491,
+    694,
+    518
+   ],
+   "slot": [
+    8,
+    49,
+    167,
+    84
+   ],
+   "atlas": 43864,
+   "oldVertices": 14,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:1992": {
+   "before": [
+    560,
+    489,
+    682,
+    517
+   ],
+   "after": [
+    560,
+    491,
+    682,
+    518
+   ],
+   "slot": [
+    8,
+    91,
+    138,
+    126
+   ],
+   "atlas": 43864,
+   "oldVertices": 20,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:1818": {
+   "before": [
+    533,
+    466,
+    699,
+    609
+   ],
+   "after": [
+    523,
+    465,
+    701,
+    612
+   ],
+   "slot": [
+    8,
+    133,
+    194,
+    288
+   ],
+   "atlas": 43864,
+   "oldVertices": 68,
+   "activeVertices": 4,
+   "outsideOldMesh": 17
+  },
+  "S1:2409": {
+   "before": [
+    566,
+    492,
+    677,
+    513
+   ],
+   "after": [
+    566,
+    493,
+    677,
+    515
+   ],
+   "slot": [
+    8,
+    295,
+    127,
+    325
+   ],
+   "atlas": 43864,
+   "oldVertices": 14,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:2087": {
+   "before": [
+    520,
+    478,
+    685,
+    503
+   ],
+   "after": [
+    518,
+    478,
+    687,
+    507
+   ],
+   "slot": [
+    8,
+    8,
+    185,
+    45
+   ],
+   "atlas": 43863,
+   "oldVertices": 14,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:2010": {
+   "before": [
+    529,
+    508,
+    685,
+    550
+   ],
+   "after": [
+    529,
+    514,
+    685,
+    549
+   ],
+   "slot": [
+    8,
+    52,
+    172,
+    95
+   ],
+   "atlas": 43863,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:1895": {
+   "before": [
+    542,
+    508,
+    676,
+    550
+   ],
+   "after": [
+    542,
+    514,
+    676,
+    549
+   ],
+   "slot": [
+    8,
+    102,
+    150,
+    145
+   ],
+   "atlas": 43863,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:2300": {
+   "before": [
+    519,
+    478,
+    690,
+    620
+   ],
+   "after": [
+    518,
+    477,
+    690,
+    622
+   ],
+   "slot": [
+    8,
+    152,
+    188,
+    305
+   ],
+   "atlas": 43863,
+   "oldVertices": 59,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S1:2313": {
+   "before": [
+    550,
+    516,
+    670,
+    541
+   ],
+   "after": [
+    549,
+    517,
+    670,
+    543
+   ],
+   "slot": [
+    8,
+    312,
+    137,
+    346
+   ],
+   "atlas": 43863,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1376": {
+   "before": [
+    533,
+    449,
+    694,
+    492
+   ],
+   "after": [
+    525,
+    448,
+    701,
+    496
+   ],
+   "slot": [
+    8,
+    8,
+    192,
+    64
+   ],
+   "atlas": 7028,
+   "oldVertices": 18,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:2267": {
+   "before": [
+    543,
+    479,
+    693,
+    522
+   ],
+   "after": [
+    543,
+    479,
+    693,
+    522
+   ],
+   "slot": [
+    8,
+    71,
+    166,
+    122
+   ],
+   "atlas": 7028,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1731": {
+   "before": [
+    563,
+    481,
+    680,
+    522
+   ],
+   "after": [
+    566,
+    482,
+    678,
+    520
+   ],
+   "slot": [
+    8,
+    129,
+    128,
+    175
+   ],
+   "atlas": 7028,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1854": {
+   "before": [
+    533,
+    449,
+    698,
+    623
+   ],
+   "after": [
+    525,
+    447,
+    702,
+    628
+   ],
+   "slot": [
+    8,
+    182,
+    193,
+    371
+   ],
+   "atlas": 7028,
+   "oldVertices": 52,
+   "activeVertices": 4,
+   "outsideOldMesh": 2
+  },
+  "S2:1302": {
+   "before": [
+    569,
+    490,
+    675,
+    513
+   ],
+   "after": [
+    570,
+    491,
+    674,
+    510
+   ],
+   "slot": [
+    8,
+    378,
+    120,
+    405
+   ],
+   "atlas": 7028,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1492": {
+   "before": [
+    543,
+    485,
+    693,
+    522
+   ],
+   "after": [
+    542,
+    488,
+    693,
+    524
+   ],
+   "slot": [
+    8,
+    8,
+    167,
+    52
+   ],
+   "atlas": 7032,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1603": {
+   "before": [
+    561,
+    486,
+    681,
+    522
+   ],
+   "after": [
+    563,
+    490,
+    683,
+    523
+   ],
+   "slot": [
+    8,
+    59,
+    136,
+    100
+   ],
+   "atlas": 7032,
+   "oldVertices": 19,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:2085": {
+   "before": [
+    533,
+    459,
+    698,
+    609
+   ],
+   "after": [
+    529,
+    452,
+    698,
+    608
+   ],
+   "slot": [
+    8,
+    107,
+    185,
+    271
+   ],
+   "atlas": 7032,
+   "oldVertices": 55,
+   "activeVertices": 4,
+   "outsideOldMesh": 5
+  },
+  "S2:2250": {
+   "before": [
+    567,
+    493,
+    676,
+    515
+   ],
+   "after": [
+    568,
+    492,
+    678,
+    513
+   ],
+   "slot": [
+    8,
+    278,
+    126,
+    307
+   ],
+   "atlas": 7032,
+   "oldVertices": 18,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:2186": {
+   "before": [
+    520,
+    470,
+    685,
+    513
+   ],
+   "after": [
+    509,
+    469,
+    690,
+    517
+   ],
+   "slot": [
+    8,
+    8,
+    197,
+    64
+   ],
+   "atlas": 7027,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 6
+  },
+  "S2:1393": {
+   "before": [
+    527,
+    499,
+    685,
+    553
+   ],
+   "after": [
+    527,
+    499,
+    685,
+    553
+   ],
+   "slot": [
+    8,
+    71,
+    174,
+    133
+   ],
+   "atlas": 7027,
+   "oldVertices": 14,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1263": {
+   "before": [
+    544,
+    500,
+    674,
+    553
+   ],
+   "after": [
+    547,
+    500,
+    672,
+    551
+   ],
+   "slot": [
+    8,
+    140,
+    141,
+    199
+   ],
+   "atlas": 7027,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  },
+  "S2:1833": {
+   "before": [
+    518,
+    470,
+    690,
+    634
+   ],
+   "after": [
+    509,
+    468,
+    691,
+    640
+   ],
+   "slot": [
+    8,
+    206,
+    198,
+    386
+   ],
+   "atlas": 7027,
+   "oldVertices": 59,
+   "activeVertices": 4,
+   "outsideOldMesh": 5
+  },
+  "S2:1648": {
+   "before": [
+    551,
+    511,
+    668,
+    541
+   ],
+   "after": [
+    552,
+    512,
+    667,
+    539
+   ],
+   "slot": [
+    8,
+    393,
+    131,
+    428
+   ],
+   "atlas": 7027,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 0
+  }
+ },
+ "atlas": {
+  "43864": {
+   "texture": 63,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "43863": {
+   "texture": 57,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7028": {
+   "texture": 100,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7032": {
+   "texture": 124,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7027": {
+   "texture": 135,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "stats": {
+  "S2:101": {
+   "targets": [
+    "S2:1279",
+    "S2:1900"
+   ],
+   "others": 26,
+   "mips": [
+    {
+     "mip": 0,
+     "blocks": 1041,
+     "rgbMAE": [
+      3.132779004807068,
+      3.1429128231778614,
+      3.0334545926984537
+     ]
+    },
+    {
+     "mip": 1,
+     "blocks": 277,
+     "rgbMAE": [
+      3.752216873574867,
+      3.794780846212313,
+      3.8756017228274637
+     ]
+    },
+    {
+     "mip": 2,
+     "blocks": 73,
+     "rgbMAE": [
+      9.314779270633398,
+      9.501919385796546,
+      9.450095969289828
+     ]
+    },
+    {
+     "mip": 3,
+     "blocks": 18,
+     "rgbMAE": [
+      25.075812274368232,
+      25.169675090252706,
+      25.061371841155236
+     ]
+    },
+    {
+     "mip": 4,
+     "blocks": 3,
+     "rgbMAE": [
+      56.166666666666664,
+      55.34615384615385,
+      56.14102564102564
+     ]
+    }
+   ]
+  }
+ },
+ "targets": [
+  "S1:1646",
+  "S1:1764",
+  "S1:1818",
+  "S1:1895",
+  "S1:1992",
+  "S1:2010",
+  "S1:2087",
+  "S1:2300",
+  "S1:2313",
+  "S1:2409",
+  "S2:1263",
+  "S2:1279",
+  "S2:1302",
+  "S2:1376",
+  "S2:1393",
+  "S2:1492",
+  "S2:1603",
+  "S2:1648",
+  "S2:1731",
+  "S2:1833",
+  "S2:1854",
+  "S2:1900",
+  "S2:2085",
+  "S2:2186",
+  "S2:2250",
+  "S2:2267"
+ ],
+ "allow": "2f863fbc4c7cc21e24c608dffc9d82808e822f5c8993ac514e79b7f6636ece8a"
+}

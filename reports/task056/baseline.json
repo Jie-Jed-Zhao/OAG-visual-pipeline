@@ -1,0 +1,25 @@
+{
+ "HEAD": "fddfb318183a0ac4dcbad9d7975c30fa378f8c66",
+ "CP016": {
+  "sharedassets1.assets.resS": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+  "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "Task055": {
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "1c1fad687addf0cb1d46cdf8982dcd0b1adeddff7a0ba39bb7c11c23e3a6e629",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "fa25c81bde191089573b402f988b621b110b175cb955a7ec9495b39fec9c6c76",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "installation": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+ },
+ "summary": "96a205bf0a0302ab74b6492f306a92e96a006ff34588c2d88951c6f073087077"
+}

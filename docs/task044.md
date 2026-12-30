@@ -1,6 +1,6 @@
 # Task044 ｜ 女性 Mage 职业装备首件
 
-M3，正式基线 CP013（3abb11f）。[独立候选 v1](../artifacts/task044/v1/package/) 供 Human 与 Mira 离线审阅。用户已确认 Task043 Archer v2 获离线美术认可。本轮未启动游戏或部署，未改动安装、存档、CP013 或 Archer v2，未提交或推送。未将美术结论写入历史任务。
+M3，正式基线 CP013（3abb11f）。独立候选 v1（仅本地） 供 Human 与 Mira 离线审阅。用户已确认 Task043 Archer v2 获离线美术认可。本轮未启动游戏或部署，未改动安装、存档、CP013 或 Archer v2，未提交或推送。未将美术结论写入历史任务。
 
 ## 审阅入口
 
@@ -28,7 +28,7 @@ Archer 依靠胸甲硬反光和铆钉表现结构。Mage 保留深色袍、金�
 
 ## 资源与复用证据
 
-[本地调查](../artifacts/task044/survey.json) · [分件索引图](../artifacts/task044/map.png) · [待机与施法配对](../artifacts/task044/pairs.json) · [Task043 职业索引](../reports/task043/coverage.json)
+[本地调查](../artifacts/task044/survey.json) · 分件索引图（仅本地） · [待机与施法配对](../artifacts/task044/pairs.json) · [Task043 职业索引](../reports/task043/coverage.json)
 
 - Mage S1:44428 的女性槽为 R:3001、空、R:3057、R:2767。改主图，保留肤色底与阴影。静态杖内嵌主图。自动存档 A 的头发、五官引用为 S2:7520、S2:7473，B 为 S2:7490、S2:7477。两人均已招募、无自定义立绘或附加脸饰。角色色值及 111 对照见[摘要](../reports/task044/summary.json)。
 - 女性战斗根 S1:3799，27 个蒙皮 Renderer。所有组都含独立 WeaponSlot，五个挂点引用同一 StandardStaff S1:1677。两人均无 EquippedWeapon 记录，默认杖显隐未知。原生战斗杖是素木杆，未把立绘杖球强加到共享武器。施法效果、释放时机和手杖替换待实机确认。

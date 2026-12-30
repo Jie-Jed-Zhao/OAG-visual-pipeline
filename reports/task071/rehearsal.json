@@ -1,0 +1,743 @@
+{
+ "utc": "2026-12-26T13:05:32.359834+00:00",
+ "original": {
+  "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862"
+ },
+ "candidate": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "interrupted": {
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862"
+ },
+ "missingDone": true,
+ "simulated": [
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "state": "A"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "state": "mixed"
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "state": "T"
+  }
+ ],
+ "refused": 12,
+ "runs": [
+  "trial-da210110771c4e3292261ae9b2f2a396",
+  "trial-73d6f786b4354af6b468f5a54dae266c",
+  "trial-4d4cd8c00be54b3797bcf0aca8cb8710",
+  "trial-38442794a0be461a83edff72a2066ab6"
+ ],
+ "engine": "f986a0db8f938d6119a74864452140fab7b5fa5fc7bbc83a3eb3daaadfe89498",
+ "manifest": "41fb9ca669f5e9462c635a7b838a6bd5e9bc7b947dbfd992d51252d60103ff71"
+}

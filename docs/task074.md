@@ -5,13 +5,13 @@
 ## 建议先审衣服，再看整体
 
 - [05 裁除头脸、遮去大背饰](../artifacts/task074/review/05-garments.png) 为诊断图。保留手和嵌入武器，局部遮罩边缘不作验收依据。[02 两案](../artifacts/task074/review/02-design.png) 为同手势未压缩合成。A 以一体斜披和宽幅浅色袖为主。B 用扇形礼肩、绒衬、层叠胸襟与红色翻袖形成上宽下垂的礼服。保留红白金、蓝色领石、背饰与祈祷动作。选择 B 的理由是去掉背饰后仍能从肩部层次与袖型看出工艺差别。主教蓝色披带的视觉重量仍强，位阶由 Human 最终判断。
-- [01 三版手势](../artifacts/task074/review/01-hands.png) 和 [03 比例](../artifacts/task074/review/03-saint.png) 均按各自六件回读。073 原手指叠在掌背，掌宽与脸部接近，掌腕一体偏厚。[两档手部试验](../artifacts/task074/hands.png) 左至右为原输入、0.86、0.77，试验图早于服装重绘。0.86 留下较宽掌面，选 0.77。该值是指掌区域局部映射系数，非全臂缩放比。保留交叠指节和两手远近，横向从 y846 起、纵向从 y879 起分别渐回原前臂。补齐露出的远肩、背饰切面、袖口，未移动脸和头。
+- [01 三版手势](../artifacts/task074/review/01-hands.png) 和 [03 比例](../artifacts/task074/review/03-saint.png) 均按各自六件回读。073 原手指叠在掌背，掌宽与脸部接近，掌腕一体偏厚。两档手部试验（仅本地） 左至右为原输入、0.86、0.77，试验图早于服装重绘。0.86 留下较宽掌面，选 0.77。该值是指掌区域局部映射系数，非全臂缩放比。保留交叠指节和两手远近，横向从 y846 起、纵向从 y879 起分别渐回原前臂。补齐露出的远肩、背饰切面、袖口，未移动脸和头。
 - [04 完整同人三阶](../artifacts/task074/review/04-tiers.png)、[06 UI 与缩图](../artifacts/task074/review/06-ui.png)、[09 发型肤色](../artifacts/task074/review/09-fit.png) 为 074 回读，主对照 FH13、F02。另看 FH36 辫子遮领与 FH27 蓬发。UI 沿用 044 裁框，不能代表全部运行时缩放。
-- [07 跨职业试装](../artifacts/task074/review/07-studies.png)、[08 头盔压力](../artifacts/task074/review/08-helmet.png)、[10 工艺参考](../artifacts/task074/review/10-style.png)。骑士 R:3474 验证冷色钢板反光与铆接，游侠 R:3576 验证熟革、布料和交叠手臂，龙骑士 R:3670 验证叠鳞、深金属与头盔 R:2789。强制叠加 MH24 时发束穿出，手动去发仅为诊断。首件试稿可从 [qualification](../artifacts/task074/qualification/) 续用，未入包，未作生产验收。
+- [07 跨职业试装](../artifacts/task074/review/07-studies.png)、[08 头盔压力](../artifacts/task074/review/08-helmet.png)、[10 工艺参考](../artifacts/task074/review/10-style.png)。骑士 R:3474 验证冷色钢板反光与铆接，游侠 R:3576 验证熟革、布料和交叠手臂，龙骑士 R:3670 验证叠鳞、深金属与头盔 R:2789。强制叠加 MH24 时发束穿出，手动去发仅为诊断。首件试稿可从 qualification（仅本地） 续用，未入包，未作生产验收。
 
 ## 技术证据
 
-[输入与白名单](../reports/task074/plan.json) · [分层与网格](../artifacts/task074/layers.png) · [构建记录](../reports/task074/build.json) · [独立核验](../reports/task074/audit.json) · [六文件候选](../artifacts/task074/package/)
+[输入与白名单](../reports/task074/plan.json) · 分层与网格（仅本地） · [构建记录](../reports/task074/build.json) · [独立核验](../reports/task074/audit.json) · 六文件候选（仅本地）
 
 CP017 4b5db0ad1220ae4af887658cdf03bdf9f61d731d 正式冻结不变。070、073、安装 A 及 029/069 备份均按六件 SHA-256 复核。直接父包 073 身份 47e48c73eecf617fd81bfa4b737ed9ef07c99476a71e5d8fa7b5b3af2cd22556。074 身份 0233c48e07509868ba56f613e55847e122de87d06e19b1f96710e4cbb9bc5d50。
 

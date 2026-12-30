@@ -1,0 +1,37 @@
+{
+ "units": [
+  "01M",
+  "01F",
+  "02M",
+  "03F",
+  "05M",
+  "05F",
+  "06F",
+  "07M",
+  "07F",
+  "11M",
+  "14M",
+  "14F",
+  "15M",
+  "17M",
+  "17F",
+  "22F",
+  "26M",
+  "26F"
+ ],
+ "textures": [
+  "R:189",
+  "R:212",
+  "R:220",
+  "R:223",
+  "R:226",
+  "R:229",
+  "R:236",
+  "R:242",
+  "R:245",
+  "S1:58",
+  "S1:77"
+ ],
+ "first": "31bbc28e1f021251e114784950c5da7c6d4e576fd34461fb55f833ab095dfc65",
+ "changes": "Emblem and blade alignment, remove overlapping trims, adjust panel shading"
+}

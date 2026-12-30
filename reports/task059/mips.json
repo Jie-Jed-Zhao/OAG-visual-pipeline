@@ -1,0 +1,4774 @@
+{
+ "parent": {
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets.resS": "a48df34ea243af7f057f605e1f8cbaf97bc067d57c0772543ab284fa5b1d6ac8",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "candidate": {
+  "sharedassets2.assets.resS": "9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9"
+ },
+ "textures": {
+  "S2:63": {
+   "levels": [
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 37560,
+     "maxDelta": [
+      [
+       0,
+       94
+      ],
+      [
+       0,
+       96
+      ],
+      [
+       0,
+       77
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 9816,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 2592,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 704,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 200,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "f64e182aa9f99ddb1357cc2267066af8275174193329f31bed9e7e64ce1f418e"
+  },
+  "S2:823": {
+   "levels": [
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 4270,
+     "maxDelta": [
+      [
+       0,
+       99
+      ],
+      [
+       0,
+       102
+      ],
+      [
+       0,
+       74
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 1188,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 369,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       251
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 123,
+     "maxDelta": [
+      [
+       0,
+       231
+      ],
+      [
+       0,
+       223
+      ],
+      [
+       0,
+       231
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      16
+     ],
+     "changed": true,
+     "guard": 48,
+     "maxDelta": [
+      [
+       0,
+       69
+      ],
+      [
+       0,
+       72
+      ],
+      [
+       0,
+       69
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "4308e9b68664c08a0f39800f31324789aac8b9c105ee0f5d637a34432ef9dee8"
+  },
+  "S2:60": {
+   "levels": [
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 21602,
+     "maxDelta": [
+      [
+       0,
+       74
+      ],
+      [
+       0,
+       79
+      ],
+      [
+       0,
+       63
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 5707,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 1534,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 438,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 142,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 208,
+   "tailSHA256": "b58db501bc205b5b8b4f3ae2f5e67465a653022ab2eaab9adc04a099e5c69202"
+  },
+  "S2:825": {
+   "levels": [
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 3141,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 920,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 292,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       222
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 89,
+     "maxDelta": [
+      [
+       0,
+       140
+      ],
+      [
+       0,
+       136
+      ],
+      [
+       0,
+       123
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      16
+     ],
+     "changed": false,
+     "guard": 33,
+     "maxDelta": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "b6a991b5717ccfa078431ad39325e60626adb7609115f77fbc7fc7675ce18f76"
+  },
+  "S2:111": {
+   "levels": [
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 31020,
+     "maxDelta": [
+      [
+       0,
+       80
+      ],
+      [
+       0,
+       80
+      ],
+      [
+       0,
+       69
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 8024,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 2100,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 589,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 176,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 368,
+   "tailSHA256": "493f35338eec8ceccf8c0b0c692f8392a20555ebc316350fcadd726a7945c25f"
+  },
+  "S2:26": {
+   "levels": [
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 2356,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 672,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 204,
+     "maxDelta": [
+      [
+       0,
+       231
+      ],
+      [
+       0,
+       235
+      ],
+      [
+       0,
+       231
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 72,
+     "maxDelta": [
+      [
+       0,
+       131
+      ],
+      [
+       0,
+       138
+      ],
+      [
+       0,
+       115
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      8
+     ],
+     "changed": false,
+     "guard": 25,
+     "maxDelta": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 48,
+   "tailSHA256": "4624bfbb8feac7319c4cfbb25bba52654ead87ea25a12cdd7adec4af7dd7a44b"
+  },
+  "S2:108": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      2048
+     ],
+     "changed": true,
+     "guard": 70074,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 17993,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 4782,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 1348,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 386,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 2768,
+   "tailSHA256": "d9379d8543c3bc656a815a370893b042abb584e641b66924122f19f983fa3439"
+  },
+  "S2:24": {
+   "levels": [
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 2800,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       46
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 780,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 224,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 72,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 30,
+     "maxDelta": [
+      [
+       0,
+       214
+      ],
+      [
+       0,
+       207
+      ],
+      [
+       0,
+       214
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 208,
+   "tailSHA256": "f95e5d966246dbc77fe8664abab17412cc47bd31e89aa862c091477819b327ac"
+  },
+  "S2:90": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 69751,
+     "maxDelta": [
+      [
+       0,
+       80
+      ],
+      [
+       0,
+       84
+      ],
+      [
+       0,
+       69
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 17932,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 4646,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 1274,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 388,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "a18d1d217d1f7e46db4c5e3f9fc135d0c2e27e08809800f1c03e84aa305d20f5"
+  },
+  "S2:19": {
+   "levels": [
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 5148,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 1464,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 444,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 140,
+     "maxDelta": [
+      [
+       0,
+       206
+      ],
+      [
+       0,
+       203
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      16
+     ],
+     "changed": true,
+     "guard": 55,
+     "maxDelta": [
+      [
+       0,
+       66
+      ],
+      [
+       0,
+       65
+      ],
+      [
+       0,
+       90
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "9534a3e0fa2af98399ecb0b636293f2971e5dd60c8f64f690ee5e98d34c2a072"
+  },
+  "S2:97": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 52351,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 13431,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 3475,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 959,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 285,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "f41897708015ee2e7d06e2698f37c8884b9af6607fc5a2d6566ae9a0e6753842"
+  },
+  "S2:11": {
+   "levels": [
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 4302,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1233,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 360,
+     "maxDelta": [
+      [
+       0,
+       247
+      ],
+      [
+       0,
+       243
+      ],
+      [
+       0,
+       247
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 107,
+     "maxDelta": [
+      [
+       0,
+       140
+      ],
+      [
+       0,
+       142
+      ],
+      [
+       0,
+       140
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 38,
+     "maxDelta": [
+      [
+       0,
+       150
+      ],
+      [
+       0,
+       150
+      ],
+      [
+       0,
+       150
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 112,
+   "tailSHA256": "94f881afc92ff8fec6a7b734b4f525a91a6d8a8920273919b6e00d93131b53d6"
+  },
+  "S2:59": {
+   "levels": [
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 47316,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 12198,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 3163,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 869,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 260,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "f7978d01eaa0a987b8c46f6c472677219e184d55406aa53616924e3e0b613304"
+  },
+  "S2:39": {
+   "levels": [
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 4232,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       46
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1214,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 390,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 126,
+     "maxDelta": [
+      [
+       0,
+       159
+      ],
+      [
+       0,
+       155
+      ],
+      [
+       0,
+       159
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 48,
+     "maxDelta": [
+      [
+       0,
+       74
+      ],
+      [
+       0,
+       77
+      ],
+      [
+       0,
+       74
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 112,
+   "tailSHA256": "7fd487812ae9949931734b444d828856806f294f8d1d8c521803b9cfda149c43"
+  },
+  "S2:84": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 44091,
+     "maxDelta": [
+      [
+       0,
+       141
+      ],
+      [
+       0,
+       146
+      ],
+      [
+       0,
+       124
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 11659,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 3187,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 967,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 329,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "322e933a42772137d1cd71aaed80051f104fbae02f4a76d8c534fe3650cbda19"
+  },
+  "S2:121": {
+   "levels": [
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 29998,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 7743,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 2067,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 588,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 192,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "c41d91117ea35b98be778cea8a43128b56f8e2a6788e9a7ea9e944dc5728b0b0"
+  },
+  "S2:102": {
+   "levels": [
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 22097,
+     "maxDelta": [
+      [
+       0,
+       157
+      ],
+      [
+       0,
+       154
+      ],
+      [
+       0,
+       132
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 5722,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1568,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 438,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 137,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 368,
+   "tailSHA256": "62eff08db572a7800dca369d884d6fb7c1978f397b8598835c64b079c05dd15f"
+  },
+  "S2:106": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 31502,
+     "maxDelta": [
+      [
+       0,
+       157
+      ],
+      [
+       0,
+       154
+      ],
+      [
+       0,
+       173
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 8258,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 2265,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 667,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 228,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "e2f99018962f1f4d220df2b2c5c1804e3685e828e62aaaa82463777c9d4a27d1"
+  },
+  "S2:55": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       165
+      ],
+      [
+       0,
+       162
+      ],
+      [
+       0,
+       140
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "03efdf294f868686bd1a0c5c99fe259979b54bf174f6457d44c6d968602814d6"
+  },
+  "S2:127": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 21390,
+     "maxDelta": [
+      [
+       0,
+       83
+      ],
+      [
+       0,
+       86
+      ],
+      [
+       0,
+       66
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 5605,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 1519,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 442,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 150,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "ad98aee0715142e27657bb6eb3a35cb7c9dac826a174da87b504a0c8df2b05d7"
+  },
+  "S2:114": {
+   "levels": [
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 10527,
+     "maxDelta": [
+      [
+       0,
+       91
+      ],
+      [
+       0,
+       97
+      ],
+      [
+       0,
+       107
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 2790,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 792,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 234,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      16
+     ],
+     "changed": true,
+     "guard": 80,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 208,
+   "tailSHA256": "c57cf259dc6421ffe1f65e307e55c529cd70e86ca9c4fb33ef45d16f4c8966b7"
+  },
+  "S2:104": {
+   "levels": [
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 49443,
+     "maxDelta": [
+      [
+       0,
+       77
+      ],
+      [
+       0,
+       80
+      ],
+      [
+       0,
+       69
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 12827,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 3361,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 935,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 292,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       251
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 368,
+   "tailSHA256": "830b43994472c868e75e9d5d4b7ffda7c059e57bd0b31dc03ee124e1f0d018ef"
+  },
+  "S2:43": {
+   "levels": [
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 5330,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 1513,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 448,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 150,
+     "maxDelta": [
+      [
+       0,
+       90
+      ],
+      [
+       0,
+       85
+      ],
+      [
+       0,
+       90
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      16
+     ],
+     "changed": true,
+     "guard": 48,
+     "maxDelta": [
+      [
+       0,
+       60
+      ],
+      [
+       0,
+       63
+      ],
+      [
+       0,
+       66
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "fb4909a99432f49e620e2d779605f1cd425a697b763632eacbb5b5ae6e522dbc"
+  },
+  "S2:76": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 44951,
+     "maxDelta": [
+      [
+       0,
+       79
+      ],
+      [
+       0,
+       84
+      ],
+      [
+       0,
+       58
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 11552,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 2988,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 804,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 224,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "0893bebafd68abde777875e423eb75dd769b164dc5d03cccb3d1cb95325b6bba"
+  },
+  "S2:47": {
+   "levels": [
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 6552,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1880,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 540,
+     "maxDelta": [
+      [
+       0,
+       239
+      ],
+      [
+       0,
+       243
+      ],
+      [
+       0,
+       239
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 161,
+     "maxDelta": [
+      [
+       0,
+       239
+      ],
+      [
+       0,
+       243
+      ],
+      [
+       0,
+       239
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 60,
+     "maxDelta": [
+      [
+       0,
+       206
+      ],
+      [
+       0,
+       203
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 112,
+   "tailSHA256": "ba8b98748fb463becdda6e1ee7e1ad603be60ec9a293e984e757041cce1f625c"
+  },
+  "S2:133": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      1024
+     ],
+     "changed": true,
+     "guard": 55438,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 14524,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 3936,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1150,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 392,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 1392,
+   "tailSHA256": "95050d9ee19ee316aa6f4a48bb6b9765980fb65cb2555ec295954141eec6f2e7"
+  },
+  "S2:25": {
+   "levels": [
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 3418,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1043,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 316,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       251
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 108,
+     "maxDelta": [
+      [
+       0,
+       247
+      ],
+      [
+       0,
+       243
+      ],
+      [
+       0,
+       247
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 43,
+     "maxDelta": [
+      [
+       0,
+       181
+      ],
+      [
+       0,
+       178
+      ],
+      [
+       0,
+       181
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 112,
+   "tailSHA256": "550d0a012beb894638253ebe5c2df2c55396448751015083d09616cab99accb6"
+  },
+  "S2:69": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 58386,
+     "maxDelta": [
+      [
+       0,
+       82
+      ],
+      [
+       0,
+       88
+      ],
+      [
+       0,
+       66
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 14946,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 3965,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 1102,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 322,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "6513f82cfc69990070d364e88999f9af00d55c498df7a5c6b176a735d1822913"
+  },
+  "S2:28": {
+   "levels": [
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 1659,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 492,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 176,
+     "maxDelta": [
+      [
+       0,
+       115
+      ],
+      [
+       0,
+       117
+      ],
+      [
+       0,
+       132
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 60,
+     "maxDelta": [
+      [
+       0,
+       83
+      ],
+      [
+       0,
+       77
+      ],
+      [
+       0,
+       99
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      16
+     ],
+     "changed": true,
+     "guard": 28,
+     "maxDelta": [
+      [
+       0,
+       83
+      ],
+      [
+       0,
+       80
+      ],
+      [
+       0,
+       77
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "e91de7d535d369c1902f82a31d202c2c38f4ae096efc5eb5afe6076409ed0859"
+  },
+  "S2:113": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 63777,
+     "maxDelta": [
+      [
+       0,
+       90
+      ],
+      [
+       0,
+       93
+      ],
+      [
+       0,
+       66
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 16336,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 4374,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 1257,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 394,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "47213a6f07b857e81e27768603b10587105b741bcda3095e7bca8a7774f88cf3"
+  },
+  "S2:29": {
+   "levels": [
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 3596,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 960,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 289,
+     "maxDelta": [
+      [
+       0,
+       214
+      ],
+      [
+       0,
+       215
+      ],
+      [
+       0,
+       214
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      32
+     ],
+     "changed": true,
+     "guard": 90,
+     "maxDelta": [
+      [
+       0,
+       132
+      ],
+      [
+       0,
+       130
+      ],
+      [
+       0,
+       149
+      ]
+     ]
+    },
+    {
+     "size": [
+      8,
+      16
+     ],
+     "changed": true,
+     "guard": 35,
+     "maxDelta": [
+      [
+       0,
+       83
+      ],
+      [
+       0,
+       81
+      ],
+      [
+       0,
+       108
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "c779d7fc9fd6620a46eed9ce7589941dc26756943816d50f11a63fd272bad8db"
+  },
+  "S2:115": {
+   "levels": [
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 48739,
+     "maxDelta": [
+      [
+       0,
+       156
+      ],
+      [
+       0,
+       158
+      ],
+      [
+       0,
+       140
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 12594,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 3326,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 921,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 264,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "4cee5b00117e0693483a45518d8d87b83799fdd9a2f248c2758e7e705cff339c"
+  },
+  "S2:37": {
+   "levels": [
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 3414,
+     "maxDelta": [
+      [
+       0,
+       41
+      ],
+      [
+       0,
+       36
+      ],
+      [
+       0,
+       57
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 978,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 304,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 98,
+     "maxDelta": [
+      [
+       0,
+       164
+      ],
+      [
+       0,
+       160
+      ],
+      [
+       0,
+       164
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 33,
+     "maxDelta": [
+      [
+       0,
+       66
+      ],
+      [
+       0,
+       69
+      ],
+      [
+       0,
+       66
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 112,
+   "tailSHA256": "2650986ddd12d2d596f0b46aaef51d0b09fe6f55ee3d57ed0828eb2bd51b72fd"
+  },
+  "S2:93": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 68616,
+     "maxDelta": [
+      [
+       0,
+       85
+      ],
+      [
+       0,
+       88
+      ],
+      [
+       0,
+       68
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 17700,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 4651,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 1287,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 372,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "13f86468825423abe6413aef23a5092334ac37a805eb6a2e11ddcb7e5f6ca9ff"
+  },
+  "S2:21": {
+   "levels": [
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 4670,
+     "maxDelta": [
+      [
+       0,
+       99
+      ],
+      [
+       0,
+       106
+      ],
+      [
+       0,
+       74
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 1326,
+     "maxDelta": [
+      [
+       0,
+       239
+      ],
+      [
+       0,
+       239
+      ],
+      [
+       0,
+       247
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 425,
+     "maxDelta": [
+      [
+       0,
+       115
+      ],
+      [
+       0,
+       109
+      ],
+      [
+       0,
+       115
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      16
+     ],
+     "changed": true,
+     "guard": 133,
+     "maxDelta": [
+      [
+       0,
+       75
+      ],
+      [
+       0,
+       77
+      ],
+      [
+       0,
+       99
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      8
+     ],
+     "changed": true,
+     "guard": 50,
+     "maxDelta": [
+      [
+       0,
+       123
+      ],
+      [
+       0,
+       113
+      ],
+      [
+       0,
+       132
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 80,
+   "tailSHA256": "5a6b0f192d08fbd09ac4bd043b8a11c36eb693e2f7669a7d2415a6ba850252bd"
+  },
+  "S2:92": {
+   "levels": [
+    {
+     "size": [
+      512,
+      1024
+     ],
+     "changed": true,
+     "guard": 38133,
+     "maxDelta": [
+      [
+       0,
+       165
+      ],
+      [
+       0,
+       166
+      ],
+      [
+       0,
+       148
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      512
+     ],
+     "changed": true,
+     "guard": 9811,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      256
+     ],
+     "changed": true,
+     "guard": 2588,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      128
+     ],
+     "changed": true,
+     "guard": 716,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      64
+     ],
+     "changed": true,
+     "guard": 212,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "951dab7076c42688c34b606eb5e0a338c46af659cc70e9f2b1c2eaca710e8c50"
+  },
+  "S2:40": {
+   "levels": [
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 4399,
+     "maxDelta": [
+      [
+       0,
+       116
+      ],
+      [
+       0,
+       114
+      ],
+      [
+       0,
+       91
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 1241,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 392,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 130,
+     "maxDelta": [
+      [
+       0,
+       132
+      ],
+      [
+       0,
+       126
+      ],
+      [
+       0,
+       132
+      ]
+     ]
+    },
+    {
+     "size": [
+      16,
+      16
+     ],
+     "changed": true,
+     "guard": 55,
+     "maxDelta": [
+      [
+       0,
+       66
+      ],
+      [
+       0,
+       63
+      ],
+      [
+       0,
+       74
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 112,
+   "tailSHA256": "79f75595ae3c180cd3533984709b3210ac4c3b327274f2285eb1ef657f435348"
+  },
+  "S2:81": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      1024
+     ],
+     "changed": true,
+     "guard": 45349,
+     "maxDelta": [
+      [
+       0,
+       96
+      ],
+      [
+       0,
+       100
+      ],
+      [
+       0,
+       80
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 11853,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 3151,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 894,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 288,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 1392,
+   "tailSHA256": "e18e7f0439e8834d68e75bc429aac224f3c75fd21c9e91a50313889037e4e6c6"
+  },
+  "S2:123": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      1024
+     ],
+     "changed": true,
+     "guard": 16650,
+     "maxDelta": [
+      [
+       0,
+       222
+      ],
+      [
+       0,
+       227
+      ],
+      [
+       0,
+       206
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 4332,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 1200,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 374,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 120,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 1392,
+   "tailSHA256": "a0973461b451876a4519523cbb3e8390a7e4d6dbb1663e912d9559b43f9913b3"
+  },
+  "S2:109": {
+   "levels": [
+    {
+     "size": [
+      1024,
+      512
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       156
+      ],
+      [
+       0,
+       150
+      ],
+      [
+       0,
+       173
+      ]
+     ]
+    },
+    {
+     "size": [
+      512,
+      256
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      128
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      64
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      32
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 720,
+   "tailSHA256": "90682115647c2bbaf1f1b0fc9fcd24a197df370fdd3ce23718075ae686512a76"
+  },
+  "S2:134": {
+   "levels": [
+    {
+     "size": [
+      512,
+      512
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       91
+      ],
+      [
+       0,
+       93
+      ],
+      [
+       0,
+       66
+      ]
+     ]
+    },
+    {
+     "size": [
+      256,
+      256
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      128,
+      128
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      64,
+      64
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    },
+    {
+     "size": [
+      32,
+      32
+     ],
+     "changed": true,
+     "guard": 0,
+     "maxDelta": [
+      [
+       0,
+       247
+      ],
+      [
+       0,
+       243
+      ],
+      [
+       0,
+       247
+      ]
+     ]
+    }
+   ],
+   "tailBytes": 368,
+   "tailSHA256": "df04a0d658453c9a307b07b33f780ad3e1a44ac682c59f20aff1533ebeb08fc2"
+  }
+ }
+}

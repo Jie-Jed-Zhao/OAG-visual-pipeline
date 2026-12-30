@@ -1,0 +1,35 @@
+{
+ "utc": "2026-12-27T07:44:10.421632+00:00",
+ "checkpoint": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "parentFiles": {
+  "sharedassets1.assets.resS": "e737f4aebcdbcd65711cba1f73ca28fcecabdeb054b14a4f542c838fc4171e5b",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "e2d82cc27f288d03580bd9bb854b9fc81b3037b86e841f7695a09f44319959f5",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "parent": "66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c",
+ "candidate": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "evidenceSHA256": {
+  "reports/checkpoint017/evidence.json": "0139d83a386eafd39b3fda7a58b6c649dc2b24093a21030beb3cf729934e4137",
+  "reports/task076/resume.json": "6935dd9b91a291b7ad28a62f72d29002c37171031f71f952ad5e66fb7c0638e8",
+  "reports/task076/replay.json": "b194f3ad4c27f01efefac2470ddd61efe4021b9c9816a0c02da1c4f2a7e0e014",
+  "reports/task076/input.json": "bee363537f380240c400e0c0f91758fc6429bc4818489ee89ab3fa223a0d8c71",
+  "reports/task076/build.json": "fcd1796e8959fc62a562969c1e5b22f607646ff585872502f3e9cdb21a3e2195",
+  "reports/task076/audit.json": "132ace1674249ebb663d50711d6e413fb6ee449ec22555313c962545e638980c",
+  "reports/task076/reverse.json": "5ad5805453665e270e1aa8a70334b3cae42751e654bc5421e5ccbc1a0da9a148",
+  "reports/task076/plan.json": "d528d19be7fac219c7780f4750f3b1dae393b2202218e0c3241860db20104fb8",
+  "reports/task076/fingerprints.json": "70fd753982134e4a3ca101bcfacc66d030f97f8ca453fd572bb98bcfef766c6f",
+  "reports/task075/build.json": "3fdfd95150c591bdb661f39cc8a3c8b0cc70fbecda5b8ecd37bc5d890f82a506"
+ },
+ "resumeEvidence": 28,
+ "planDependencies": 18,
+ "changed": 204,
+ "protected": 2506,
+ "verifiedPatches": 25,
+ "blocks": 682383,
+ "recordedReverse": "66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c",
+ "recordedForward": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "technical": "OFFLINE_VERIFIED"
+}

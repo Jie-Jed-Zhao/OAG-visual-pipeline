@@ -1,0 +1,36 @@
+{
+  "parent": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+  "source": "75815ab54484dabb851e49374be25654b57f882d87cb9d6463bc2537f0720fda",
+  "editable": "scripts/task079_art.py",
+  "artSHA256": "5b526a1f9f10a6dc6f8ec01ff4ee0cd8aee7135795a9ab05a1b0ec300df0ceb3",
+  "target": "S2:1562",
+  "selection": "A 左 · 栗棕虹膜与低强度断续发丝光。B 右 · 更亮琥珀与金色光带。小图 B 更亮，但 A 更接近原瞳色与克制神情。只保留 A 全图。",
+  "layers": [
+    "linen / belt",
+    "nape",
+    "skin",
+    "cape",
+    "collar",
+    "braids",
+    "crown",
+    "eyes",
+    "clasp / glove",
+    "edge"
+  ],
+  "revisions": [
+    "收窄手背投影，接顺颈部与衣领、辫股交叠并按原 alpha 向内收轮廓线。",
+    "将右披肩的平头三角阴影改为渐尖弧面，柔化左肩与前臂的平行笔触。"
+  ],
+  "alphaEqual": true,
+  "changedBox": [
+    129,
+    225,
+    671,
+    1024
+  ],
+  "rgbaSHA256": "97933d841ab318a1320225bfcb257b43c55140b4e5d1df0353a106b6d4291cb1",
+  "outputs": {
+    "artifacts\\task079\\study.png": "2153c62206cd68bc0a44895a1d3f9d3940d2fbf5a162f04d44b16cd5c721815b",
+    "artifacts\\task079\\selected.png": "7e919d7f2c7a66aed10aafa1437eeec03eceba59f87aa4743fee0ccb94aa97ea"
+  }
+}

@@ -1,0 +1,1768 @@
+{
+ "samples": [
+  {
+   "recruited": true,
+   "Gender": 0,
+   "Hair": "S2:7520",
+   "Beard": "R:18776",
+   "HairColor": [
+    0.0,
+    0.7264150977134705,
+    0.6745790839195251,
+    1.0
+   ],
+   "SkinColor": "MEDIUM",
+   "EyeColor": [
+    0.3679245114326477,
+    0.3679245114326477,
+    0.3679245114326477,
+    1.0
+   ],
+   "Face": "S2:7473",
+   "FaceExtras": [],
+   "CharacterClass": "S1:44428",
+   "CustomPortraitID": false,
+   "UserPortraitFilePath": false,
+   "DaysHired": 22,
+   "weapon": null
+  },
+  {
+   "recruited": true,
+   "Gender": 0,
+   "Hair": "S2:7490",
+   "Beard": "R:18776",
+   "HairColor": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "SkinColor": "DARK",
+   "EyeColor": [
+    0.3679245114326477,
+    0.3679245114326477,
+    0.3679245114326477,
+    1.0
+   ],
+   "Face": "S2:7477",
+   "FaceExtras": [],
+   "CharacterClass": "S1:44428",
+   "CustomPortraitID": false,
+   "UserPortraitFilePath": false,
+   "DaysHired": 21,
+   "weapon": null
+  }
+ ],
+ "slots": {
+  "category": "Class",
+  "name": "Mage",
+  "M": [
+   "R:3162",
+   null,
+   "R:3255",
+   "R:3191"
+  ],
+  "F": [
+   "R:3001",
+   null,
+   "R:3057",
+   "R:2767"
+  ],
+  "roots": [
+   "S1:16249",
+   "S1:3799"
+  ],
+  "offset": 444,
+  "helmet": null,
+  "icons": [
+   "R:2675",
+   "R:2596"
+  ]
+ },
+ "manager": {
+  "manager": "S1:48214",
+  "hair": "S1:9860",
+  "face": "S1:13276",
+  "main": [
+   "S1:47853",
+   "S1:48902",
+   "S1:48652",
+   "S1:48149",
+   "S1:47563"
+  ],
+  "off": [],
+  "base": [
+   "S1:41803",
+   "S1:42747",
+   "S1:42177",
+   "S1:42842",
+   "S1:40743",
+   "S1:42405",
+   "S1:41043",
+   "S1:42472",
+   "S1:43330",
+   "S1:40774",
+   "S1:41189",
+   "S1:42717"
+  ],
+  "shade": [
+   "S1:42806",
+   "S1:41988",
+   "S1:41627",
+   "S1:43575",
+   "S1:43364",
+   "S1:40668",
+   "S1:41679",
+   "S1:40391",
+   "S1:42441",
+   "S1:42577",
+   "S1:43204",
+   "S1:42211"
+  ],
+  "mounts": [
+   "WholeBody/Head/Hair",
+   "WholeBody/Head/Face"
+  ],
+  "weapons": [
+   "S1:41019",
+   "S1:41307",
+   "S1:41782",
+   "S1:42372",
+   "S1:42862"
+  ]
+ },
+ "paint": [
+  "R:1580",
+  "R:1606",
+  "R:1663",
+  "R:1707",
+  "R:1718",
+  "R:1737",
+  "R:1795",
+  "R:1957",
+  "R:1959",
+  "R:2002",
+  "R:2015",
+  "R:2052",
+  "R:2074",
+  "R:2118",
+  "R:2120",
+  "R:2144",
+  "R:2149",
+  "R:2150",
+  "R:2162",
+  "R:2206",
+  "R:2259",
+  "R:2279",
+  "R:2302",
+  "R:2323",
+  "R:2350",
+  "R:2426",
+  "R:2462",
+  "R:2463",
+  "R:3730",
+  "R:3792",
+  "R:3852",
+  "R:3860",
+  "R:3929",
+  "R:4009",
+  "R:4021",
+  "R:4207",
+  "R:4383",
+  "R:4437",
+  "R:4569",
+  "R:4590",
+  "R:4663",
+  "R:4685",
+  "R:4746",
+  "R:4755"
+ ],
+ "protected": [
+  "R:1543",
+  "R:1700",
+  "R:1730",
+  "R:1733",
+  "R:2035",
+  "R:2250",
+  "R:2310",
+  "R:2311",
+  "R:2448",
+  "R:3778",
+  "R:3782",
+  "R:3816",
+  "R:3896",
+  "R:3899",
+  "R:3974",
+  "R:4044",
+  "R:4060",
+  "R:4094",
+  "R:4116",
+  "R:4195",
+  "R:4317",
+  "R:4347",
+  "R:4410",
+  "R:4639",
+  "S1:1677"
+ ],
+ "poses": {
+  "Idle": [
+   [
+    "S1:42291",
+    "R:4021",
+    151,
+    "WholeBody/Armor_03_Idle/Ebene 44",
+    true
+   ],
+   [
+    "S1:41988",
+    "R:2035",
+    150,
+    "WholeBody/Armor_03_Idle/Shade1",
+    true
+   ],
+   [
+    "S1:42747",
+    "R:2448",
+    150,
+    "WholeBody/Armor_03_Idle/Base1",
+    true
+   ],
+   [
+    "S1:41739",
+    "R:2462",
+    39,
+    "WholeBody/Armor_03_Idle/Ebene 40",
+    true
+   ],
+   [
+    "S1:40919",
+    "R:4207",
+    37,
+    "WholeBody/Armor_03_Idle/Ebene 42",
+    true
+   ],
+   [
+    "S1:42643",
+    "R:2426",
+    35,
+    "WholeBody/Armor_03_Idle/Ebene 46",
+    true
+   ],
+   [
+    "S1:43336",
+    "R:4746",
+    33,
+    "WholeBody/Armor_03_Idle/Ebene 48",
+    true
+   ],
+   [
+    "S1:41627",
+    "R:4094",
+    31,
+    "WholeBody/Armor_03_Idle/Shade2",
+    true
+   ],
+   [
+    "S1:42177",
+    "R:4195",
+    30,
+    "WholeBody/Armor_03_Idle/Base2",
+    true
+   ],
+   [
+    "S1:41210",
+    "R:4569",
+    29,
+    "WholeBody/Armor_03_Idle/Ebene 50",
+    true
+   ],
+   [
+    "S1:42043",
+    "R:3852",
+    27,
+    "WholeBody/Armor_03_Idle/Ebene 52",
+    true
+   ],
+   [
+    "S1:41216",
+    "R:1606",
+    25,
+    "WholeBody/Armor_03_Idle/Ebene 54",
+    true
+   ],
+   [
+    "S1:43026",
+    "R:4383",
+    23,
+    "WholeBody/Armor_03_Idle/Ebene 74",
+    true
+   ],
+   [
+    "S1:40843",
+    "R:1795",
+    21,
+    "WholeBody/Armor_03_Idle/Ebene 76",
+    true
+   ],
+   [
+    "S1:41765",
+    "R:2323",
+    19,
+    "WholeBody/Armor_03_Idle/Ebene 56",
+    true
+   ],
+   [
+    "S1:40797",
+    "R:2162",
+    17,
+    "WholeBody/Armor_03_Idle/Ebene 58",
+    true
+   ],
+   [
+    "S1:43372",
+    "R:4685",
+    15,
+    "WholeBody/Armor_03_Idle/Ebene 60",
+    true
+   ],
+   [
+    "S1:42339",
+    "R:1737",
+    13,
+    "WholeBody/Armor_03_Idle/Ebene 62",
+    true
+   ],
+   [
+    "S1:41366",
+    "R:2002",
+    11,
+    "WholeBody/Armor_03_Idle/Ebene 63",
+    true
+   ],
+   [
+    "S1:43450",
+    "R:3792",
+    9,
+    "WholeBody/Armor_03_Idle/Ebene 65",
+    true
+   ],
+   [
+    "S1:42301",
+    "R:4663",
+    7,
+    "WholeBody/Armor_03_Idle/Ebene 67",
+    true
+   ],
+   [
+    "S1:43310",
+    "R:1707",
+    5,
+    "WholeBody/Armor_03_Idle/Ebene 69",
+    true
+   ],
+   [
+    "S1:43682",
+    "R:2279",
+    3,
+    "WholeBody/Armor_03_Idle/Ebene 71",
+    true
+   ],
+   [
+    "S1:43575",
+    "R:2310",
+    2,
+    "WholeBody/Armor_03_Idle/Shade3",
+    true
+   ],
+   [
+    "S1:42842",
+    "R:1700",
+    1,
+    "WholeBody/Armor_03_Idle/Base3",
+    true
+   ],
+   [
+    "S1:41019",
+    "S1:1677",
+    145,
+    "WholeBody/Armor_03_Idle/bone_1/bone_2/bone_3/bone_4/bone_5/bone_6/WeaponSlot/StandardStaff",
+    false
+   ]
+  ],
+  "Casting1": [
+   [
+    "S1:40947",
+    "R:3860",
+    44,
+    "WholeBody/Armor_03_Casting1/Ebene 44",
+    false
+   ],
+   [
+    "S1:42441",
+    "R:3778",
+    43,
+    "WholeBody/Armor_03_Casting1/Shade1 Kopie",
+    false
+   ],
+   [
+    "S1:43330",
+    "R:3782",
+    42,
+    "WholeBody/Armor_03_Casting1/Base1 Kopie",
+    false
+   ],
+   [
+    "S1:40531",
+    "R:2463",
+    40,
+    "WholeBody/Armor_03_Casting1/Ebene 40",
+    false
+   ],
+   [
+    "S1:42780",
+    "R:2120",
+    38,
+    "WholeBody/Armor_03_Casting1/Ebene 42",
+    false
+   ],
+   [
+    "S1:40652",
+    "R:2206",
+    36,
+    "WholeBody/Armor_03_Casting1/Ebene 46",
+    false
+   ],
+   [
+    "S1:40585",
+    "R:3929",
+    34,
+    "WholeBody/Armor_03_Casting1/Ebene 48",
+    false
+   ],
+   [
+    "S1:42577",
+    "R:3899",
+    32,
+    "WholeBody/Armor_03_Casting1/Shade2 Kopie",
+    false
+   ],
+   [
+    "S1:40774",
+    "R:4347",
+    31,
+    "WholeBody/Armor_03_Casting1/Base2 Kopie",
+    false
+   ],
+   [
+    "S1:43077",
+    "R:4755",
+    30,
+    "WholeBody/Armor_03_Casting1/Ebene 50",
+    false
+   ],
+   [
+    "S1:40744",
+    "R:1959",
+    28,
+    "WholeBody/Armor_03_Casting1/Ebene 52",
+    false
+   ],
+   [
+    "S1:42300",
+    "R:1718",
+    26,
+    "WholeBody/Armor_03_Casting1/Ebene 54",
+    false
+   ],
+   [
+    "S1:42785",
+    "R:2302",
+    24,
+    "WholeBody/Armor_03_Casting1/Ebene 74",
+    false
+   ],
+   [
+    "S1:43425",
+    "R:2052",
+    22,
+    "WholeBody/Armor_03_Casting1/Ebene 76",
+    false
+   ],
+   [
+    "S1:42906",
+    "R:2150",
+    20,
+    "WholeBody/Armor_03_Casting1/Ebene 56",
+    false
+   ],
+   [
+    "S1:40533",
+    "R:4009",
+    18,
+    "WholeBody/Armor_03_Casting1/Ebene 58",
+    false
+   ],
+   [
+    "S1:43396",
+    "R:3730",
+    16,
+    "WholeBody/Armor_03_Casting1/Ebene 60",
+    false
+   ],
+   [
+    "S1:41672",
+    "R:2015",
+    14,
+    "WholeBody/Armor_03_Casting1/Ebene 62",
+    false
+   ],
+   [
+    "S1:42463",
+    "R:2118",
+    12,
+    "WholeBody/Armor_03_Casting1/Ebene 63",
+    false
+   ],
+   [
+    "S1:41349",
+    "R:2144",
+    10,
+    "WholeBody/Armor_03_Casting1/Ebene 65",
+    false
+   ],
+   [
+    "S1:43644",
+    "R:1663",
+    8,
+    "WholeBody/Armor_03_Casting1/Ebene 67",
+    false
+   ],
+   [
+    "S1:43204",
+    "R:4044",
+    6,
+    "WholeBody/Armor_03_Casting1/Shade3",
+    false
+   ],
+   [
+    "S1:41189",
+    "R:4060",
+    5,
+    "WholeBody/Armor_03_Casting1/Base3",
+    false
+   ],
+   [
+    "S1:40355",
+    "R:2149",
+    4,
+    "WholeBody/Armor_03_Casting1/Ebene 1",
+    false
+   ],
+   [
+    "S1:43347",
+    "R:1580",
+    2,
+    "WholeBody/Armor_03_Casting1/Ebene 69",
+    false
+   ],
+   [
+    "S1:42372",
+    "S1:1677",
+    41,
+    "WholeBody/Armor_03_Casting1/WeaponSlot/StandardStaff",
+    false
+   ]
+  ],
+  "HostileCasting": [
+   [
+    "S1:43569",
+    "R:2259",
+    7,
+    "WholeBody/Armor_03_HostileCasting/Ebene 80 Kopie 2",
+    false
+   ],
+   [
+    "S1:43364",
+    "R:4317",
+    6,
+    "WholeBody/Armor_03_HostileCasting/Shade1 Kopie",
+    false
+   ],
+   [
+    "S1:40743",
+    "R:1543",
+    5,
+    "WholeBody/Armor_03_HostileCasting/Base1 Kopie",
+    false
+   ],
+   [
+    "S1:42670",
+    "R:4437",
+    3,
+    "WholeBody/Armor_03_HostileCasting/Ebene 80 Kopie",
+    false
+   ],
+   [
+    "S1:42715",
+    "R:2074",
+    3,
+    "WholeBody/Armor_03_HostileCasting/Ebene 80",
+    false
+   ],
+   [
+    "S1:41307",
+    "S1:1677",
+    4,
+    "WholeBody/Armor_03_HostileCasting/WeaponSlot/StandardStaff",
+    false
+   ],
+   [
+    "S1:40668",
+    "R:2250",
+    2,
+    "WholeBody/Armor_03_HostileCasting/Shade2 Kopie",
+    false
+   ],
+   [
+    "S1:42405",
+    "R:3816",
+    1,
+    "WholeBody/Armor_03_HostileCasting/Base2 Kopie",
+    false
+   ]
+  ],
+  "Strike": [
+   [
+    "S1:42211",
+    "R:1733",
+    3,
+    "WholeBody/Armor_03_Strike/Shade1",
+    false
+   ],
+   [
+    "S1:42717",
+    "R:2311",
+    2,
+    "WholeBody/Armor_03_Strike/Base1",
+    false
+   ],
+   [
+    "S1:43021",
+    "R:4590",
+    1,
+    "WholeBody/Armor_03_Strike/1",
+    false
+   ],
+   [
+    "S1:42862",
+    "S1:1677",
+    0,
+    "WholeBody/Armor_03_Strike/WeaponSlot/StandardStaff",
+    false
+   ]
+  ],
+  "Hit": [
+   [
+    "S1:41679",
+    "R:4116",
+    6,
+    "WholeBody/Armor_03_Hit/Shade2",
+    false
+   ],
+   [
+    "S1:41043",
+    "R:4410",
+    5,
+    "WholeBody/Armor_03_Hit/Base2",
+    false
+   ],
+   [
+    "S1:41883",
+    "R:1957",
+    3,
+    "WholeBody/Armor_03_Hit/Ebene 83 Kopie",
+    false
+   ],
+   [
+    "S1:40391",
+    "R:3896",
+    3,
+    "WholeBody/Armor_03_Hit/Shade1",
+    false
+   ],
+   [
+    "S1:42472",
+    "R:3974",
+    2,
+    "WholeBody/Armor_03_Hit/Base1",
+    false
+   ],
+   [
+    "S1:43223",
+    "R:2350",
+    1,
+    "WholeBody/Armor_03_Hit/Ebene 83",
+    false
+   ],
+   [
+    "S1:41782",
+    "S1:1677",
+    2,
+    "WholeBody/Armor_03_Hit/WeaponSlot/StandardStaff",
+    false
+   ]
+  ]
+ },
+ "mapping": {
+  "H34": {
+   "category": "Hair",
+   "name": "Hair34",
+   "M": [
+    null
+   ],
+   "F": [
+    "S2:2260",
+    "S2:1692",
+    "S2:1582",
+    null,
+    "S2:1581"
+   ],
+   "roots": [
+    "S2:3205"
+   ],
+   "alternate": false,
+   "gender": 1,
+   "frontBack": [
+    0,
+    0,
+    3,
+    1
+   ]
+  },
+  "H4": {
+   "category": "Hair",
+   "name": "Hair_04",
+   "M": [
+    "S2:1364",
+    "S2:1306",
+    "S2:1486",
+    null,
+    "S2:2029"
+   ],
+   "F": [
+    "S2:1623",
+    "S2:1781",
+    "S2:1297",
+    null,
+    "S2:1783"
+   ],
+   "roots": [
+    "S2:2756"
+   ],
+   "alternate": false,
+   "gender": 1,
+   "frontBack": [
+    3,
+    1,
+    3,
+    1
+   ]
+  },
+  "F6": {
+   "category": "Face",
+   "name": "Face06",
+   "M": [
+    "S2:1399",
+    "S2:1949",
+    "S2:1536",
+    "S2:1891",
+    "S2:2285"
+   ],
+   "F": [
+    "S2:1346",
+    "S2:1903",
+    "S2:2258",
+    "S2:1795",
+    "S2:1849"
+   ],
+   "roots": [
+    "S2:3126"
+   ],
+   "gender": 0,
+   "tail": 4
+  },
+  "F10": {
+   "category": "Face",
+   "name": "Face10",
+   "M": [
+    "S2:1763",
+    "S2:1191",
+    "S2:1805",
+    "S2:1568",
+    "S2:1616"
+   ],
+   "F": [
+    "S2:2215",
+    "S2:2293",
+    "S2:1499",
+    "S2:1635",
+    "S2:1596"
+   ],
+   "roots": [
+    "S2:2579"
+   ],
+   "gender": 0,
+   "tail": 4
+  }
+ },
+ "111": [
+  false,
+  2
+ ],
+ "autosave": [
+  true,
+  2
+ ],
+ "records": {
+  "R:1580": {
+   "file": "R",
+   "name": "Ebene 69",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    59,
+    73
+   ],
+   "translation": [
+    291,
+    1416
+   ],
+   "bbox": [
+    0,
+    2,
+    59,
+    71
+   ]
+  },
+  "R:1606": {
+   "file": "R",
+   "name": "Ebene 54",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    65,
+    147
+   ],
+   "translation": [
+    1571,
+    0
+   ],
+   "bbox": [
+    0,
+    0,
+    65,
+    147
+   ]
+  },
+  "R:1663": {
+   "file": "R",
+   "name": "Ebene 67",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    51,
+    99
+   ],
+   "translation": [
+    225,
+    729
+   ],
+   "bbox": [
+    1,
+    0,
+    50,
+    98
+   ]
+  },
+  "R:1707": {
+   "file": "R",
+   "name": "Ebene 69",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    32,
+    77
+   ],
+   "translation": [
+    1592,
+    634
+   ],
+   "bbox": [
+    0,
+    0,
+    32,
+    77
+   ]
+  },
+  "R:1718": {
+   "file": "R",
+   "name": "Ebene 54",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    65,
+    147
+   ],
+   "translation": [
+    978,
+    1228
+   ],
+   "bbox": [
+    0,
+    0,
+    65,
+    147
+   ]
+  },
+  "R:1737": {
+   "file": "R",
+   "name": "Ebene 62",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    42,
+    58
+   ],
+   "translation": [
+    1434,
+    1189
+   ],
+   "bbox": [
+    0,
+    0,
+    42,
+    58
+   ]
+  },
+  "R:1795": {
+   "file": "R",
+   "name": "Ebene 76",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    42,
+    164
+   ],
+   "translation": [
+    1978,
+    1001
+   ],
+   "bbox": [
+    0,
+    0,
+    41,
+    164
+   ]
+  },
+  "R:1957": {
+   "file": "R",
+   "name": "Ebene 83 Kopie",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    42,
+    42
+   ],
+   "translation": [
+    1374,
+    1675
+   ],
+   "bbox": [
+    0,
+    0,
+    42,
+    42
+   ]
+  },
+  "R:1959": {
+   "file": "R",
+   "name": "Ebene 52",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    57,
+    35
+   ],
+   "translation": [
+    1713,
+    789
+   ],
+   "bbox": [
+    0,
+    1,
+    57,
+    35
+   ]
+  },
+  "R:2002": {
+   "file": "R",
+   "name": "Ebene 63",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    52,
+    94
+   ],
+   "translation": [
+    687,
+    465
+   ],
+   "bbox": [
+    1,
+    0,
+    52,
+    93
+   ]
+  },
+  "R:2015": {
+   "file": "R",
+   "name": "Ebene 62",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    42,
+    58
+   ],
+   "translation": [
+    1382,
+    1212
+   ],
+   "bbox": [
+    0,
+    0,
+    42,
+    58
+   ]
+  },
+  "R:2052": {
+   "file": "R",
+   "name": "Ebene 76",
+   "texture": 249,
+   "atlas": 18559,
+   "size": [
+    42,
+    164
+   ],
+   "translation": [
+    1941,
+    1436
+   ],
+   "bbox": [
+    0,
+    0,
+    41,
+    164
+   ]
+  },
+  "R:2074": {
+   "file": "R",
+   "name": "Ebene 80",
+   "texture": 248,
+   "atlas": 18559,
+   "size": [
+    312,
+    284
+   ],
+   "translation": [
+    1271,
+    0
+   ],
+   "bbox": [
+    3,
+    1,
+    307,
+    284
+   ]
+  },
+  "R:2118": {
+   "file": "R",
+   "name": "Ebene 63",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    52,
+    94
+   ],
+   "translation": [
+    627,
+    461
+   ],
+   "bbox": [
+    1,
+    0,
+    52,
+    93
+   ]
+  },
+  "R:2120": {
+   "file": "R",
+   "name": "Ebene 42",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    80,
+    51
+   ],
+   "translation": [
+    123,
+    1916
+   ],
+   "bbox": [
+    0,
+    0,
+    80,
+    51
+   ]
+  },
+  "R:2144": {
+   "file": "R",
+   "name": "Ebene 65",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    75,
+    53
+   ],
+   "translation": [
+    674,
+    1594
+   ],
+   "bbox": [
+    0,
+    1,
+    75,
+    53
+   ]
+  },
+  "R:2149": {
+   "file": "R",
+   "name": "Ebene 1",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    67,
+    142
+   ],
+   "translation": [
+    1385,
+    265
+   ],
+   "bbox": [
+    0,
+    0,
+    67,
+    141
+   ]
+  },
+  "R:2150": {
+   "file": "R",
+   "name": "Ebene 56",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    105,
+    79
+   ],
+   "translation": [
+    1432,
+    1561
+   ],
+   "bbox": [
+    0,
+    0,
+    105,
+    79
+   ]
+  },
+  "R:2162": {
+   "file": "R",
+   "name": "Ebene 58",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    47,
+    93
+   ],
+   "translation": [
+    681,
+    1136
+   ],
+   "bbox": [
+    0,
+    0,
+    47,
+    93
+   ]
+  },
+  "R:2206": {
+   "file": "R",
+   "name": "Ebene 46",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    45,
+    87
+   ],
+   "translation": [
+    717,
+    1778
+   ],
+   "bbox": [
+    0,
+    0,
+    44,
+    87
+   ]
+  },
+  "R:2259": {
+   "file": "R",
+   "name": "Ebene 80 Kopie 2",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    44,
+    36
+   ],
+   "translation": [
+    1375,
+    1805
+   ],
+   "bbox": [
+    0,
+    0,
+    43,
+    36
+   ]
+  },
+  "R:2279": {
+   "file": "R",
+   "name": "Ebene 71",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    49,
+    101
+   ],
+   "translation": [
+    705,
+    87
+   ],
+   "bbox": [
+    0,
+    1,
+    48,
+    101
+   ]
+  },
+  "R:2302": {
+   "file": "R",
+   "name": "Ebene 74",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    62,
+    161
+   ],
+   "translation": [
+    947,
+    0
+   ],
+   "bbox": [
+    1,
+    0,
+    61,
+    160
+   ]
+  },
+  "R:2323": {
+   "file": "R",
+   "name": "Ebene 56",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    105,
+    79
+   ],
+   "translation": [
+    1207,
+    1745
+   ],
+   "bbox": [
+    0,
+    0,
+    105,
+    79
+   ]
+  },
+  "R:2350": {
+   "file": "R",
+   "name": "Ebene 83",
+   "texture": 249,
+   "atlas": 18559,
+   "size": [
+    352,
+    289
+   ],
+   "translation": [
+    0,
+    1456
+   ],
+   "bbox": [
+    0,
+    3,
+    258,
+    284
+   ]
+  },
+  "R:2426": {
+   "file": "R",
+   "name": "Ebene 46",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    45,
+    87
+   ],
+   "translation": [
+    770,
+    1778
+   ],
+   "bbox": [
+    0,
+    0,
+    44,
+    86
+   ]
+  },
+  "R:2462": {
+   "file": "R",
+   "name": "Ebene 40",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    52,
+    50
+   ],
+   "translation": [
+    1495,
+    858
+   ],
+   "bbox": [
+    0,
+    0,
+    52,
+    50
+   ]
+  },
+  "R:2463": {
+   "file": "R",
+   "name": "Ebene 40",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    52,
+    50
+   ],
+   "translation": [
+    1252,
+    1379
+   ],
+   "bbox": [
+    0,
+    0,
+    52,
+    50
+   ]
+  },
+  "R:3730": {
+   "file": "R",
+   "name": "Ebene 60",
+   "texture": 246,
+   "atlas": 18559,
+   "size": [
+    61,
+    102
+   ],
+   "translation": [
+    303,
+    968
+   ],
+   "bbox": [
+    0,
+    1,
+    61,
+    102
+   ]
+  },
+  "R:3792": {
+   "file": "R",
+   "name": "Ebene 65",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    75,
+    53
+   ],
+   "translation": [
+    703,
+    1655
+   ],
+   "bbox": [
+    0,
+    1,
+    75,
+    53
+   ]
+  },
+  "R:3852": {
+   "file": "R",
+   "name": "Ebene 52",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    57,
+    35
+   ],
+   "translation": [
+    845,
+    498
+   ],
+   "bbox": [
+    0,
+    1,
+    57,
+    35
+   ]
+  },
+  "R:3860": {
+   "file": "R",
+   "name": "Ebene 44",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    33,
+    37
+   ],
+   "translation": [
+    1752,
+    1670
+   ],
+   "bbox": [
+    0,
+    5,
+    30,
+    35
+   ]
+  },
+  "R:3929": {
+   "file": "R",
+   "name": "Ebene 48",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    56,
+    87
+   ],
+   "translation": [
+    885,
+    177
+   ],
+   "bbox": [
+    0,
+    0,
+    55,
+    87
+   ]
+  },
+  "R:4009": {
+   "file": "R",
+   "name": "Ebene 58",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    47,
+    93
+   ],
+   "translation": [
+    387,
+    1233
+   ],
+   "bbox": [
+    0,
+    0,
+    47,
+    93
+   ]
+  },
+  "R:4021": {
+   "file": "R",
+   "name": "Ebene 44",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    31,
+    32
+   ],
+   "translation": [
+    315,
+    1929
+   ],
+   "bbox": [
+    0,
+    1,
+    30,
+    31
+   ]
+  },
+  "R:4207": {
+   "file": "R",
+   "name": "Ebene 42",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    80,
+    51
+   ],
+   "translation": [
+    738,
+    1301
+   ],
+   "bbox": [
+    1,
+    0,
+    80,
+    51
+   ]
+  },
+  "R:4383": {
+   "file": "R",
+   "name": "Ebene 74",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    62,
+    161
+   ],
+   "translation": [
+    854,
+    1471
+   ],
+   "bbox": [
+    1,
+    1,
+    61,
+    160
+   ]
+  },
+  "R:4437": {
+   "file": "R",
+   "name": "Ebene 80 Kopie",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    42,
+    37
+   ],
+   "translation": [
+    1692,
+    1317
+   ],
+   "bbox": [
+    1,
+    0,
+    42,
+    37
+   ]
+  },
+  "R:4569": {
+   "file": "R",
+   "name": "Ebene 50",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    89,
+    88
+   ],
+   "translation": [
+    1885,
+    242
+   ],
+   "bbox": [
+    0,
+    0,
+    89,
+    88
+   ]
+  },
+  "R:4590": {
+   "file": "R",
+   "name": "1",
+   "texture": 247,
+   "atlas": 18559,
+   "size": [
+    308,
+    301
+   ],
+   "translation": [
+    950,
+    0
+   ],
+   "bbox": [
+    0,
+    0,
+    308,
+    301
+   ]
+  },
+  "R:4663": {
+   "file": "R",
+   "name": "Ebene 67",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    51,
+    99
+   ],
+   "translation": [
+    169,
+    836
+   ],
+   "bbox": [
+    1,
+    0,
+    51,
+    98
+   ]
+  },
+  "R:4685": {
+   "file": "R",
+   "name": "Ebene 60",
+   "texture": 248,
+   "atlas": 18559,
+   "size": [
+    61,
+    102
+   ],
+   "translation": [
+    1471,
+    1835
+   ],
+   "bbox": [
+    0,
+    0,
+    61,
+    102
+   ]
+  },
+  "R:4746": {
+   "file": "R",
+   "name": "Ebene 48",
+   "texture": 253,
+   "atlas": 18559,
+   "size": [
+    56,
+    87
+   ],
+   "translation": [
+    592,
+    696
+   ],
+   "bbox": [
+    0,
+    0,
+    55,
+    87
+   ]
+  },
+  "R:4755": {
+   "file": "R",
+   "name": "Ebene 50",
+   "texture": 252,
+   "atlas": 18559,
+   "size": [
+    89,
+    88
+   ],
+   "translation": [
+    1685,
+    1184
+   ],
+   "bbox": [
+    0,
+    0,
+    89,
+    88
+   ]
+  },
+  "R:3057": {
+   "file": "R",
+   "name": "Armor_03_Portrait_Female_SkinColorBase",
+   "texture": 245,
+   "atlas": 18559,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -230,
+    -15
+   ],
+   "bbox": [
+    232,
+    614,
+    679,
+    1283
+   ]
+  },
+  "R:2767": {
+   "file": "R",
+   "name": "Armor_03_Portrait_Female_SkinColorShade",
+   "texture": 244,
+   "atlas": 18559,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    1312,
+    637
+   ],
+   "bbox": [
+    232,
+    614,
+    679,
+    1283
+   ]
+  },
+  "R:3001": {
+   "file": "R",
+   "name": "Armor_03_Portrait_Female",
+   "texture": 223,
+   "atlas": 18559,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    987,
+    0
+   ],
+   "bbox": [
+    43,
+    365,
+    961,
+    1300
+   ]
+  }
+ }
+}

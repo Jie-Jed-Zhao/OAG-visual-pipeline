@@ -1,0 +1,120 @@
+{
+ "identity": "93b58d3c95cd5f34687f70aa2f564dabe829504761be392974249df972146651",
+ "counts": {
+  "P1": 1,
+  "P2": 2,
+  "OBSERVATION": 4
+ },
+ "findings": [
+  {
+   "level": "P1",
+   "subject": "FH06",
+   "cases": [
+    "04F1-06",
+    "06F1-06",
+    "07F1-06",
+    "09C-10"
+   ],
+   "observation": "近耳上缘封闭三角露背景，原尺寸框 [450,476,462,493)，alpha <128 共106像素。",
+   "scopeImpactConfidence": "4/4，跨肤色、职业和发色。344画幅约5×7，正常蓝灰底较隐蔽，高反差明显。透明事实高置信，意图未知。",
+   "followUp": "后续获授权时优先核对 FH06 局部接合，预计小。"
+  },
+  {
+   "level": "P2",
+   "subject": "MH06",
+   "cases": [
+    "07M1-06",
+    "09B-02"
+   ],
+   "observation": "耳上旧修正仍有极细线，07M1-06 框 [461,493,465,496) 的封闭区6像素。",
+   "scopeImpactConfidence": "高反差单例，放大可见，正常尺寸影响小。",
+   "followUp": "局部复核即可，预计小。"
+  },
+  {
+   "level": "P2",
+   "subject": "FH36",
+   "cases": [
+    "12-01",
+    "12-02",
+    "12-03",
+    "12-04",
+    "10A-04"
+   ],
+   "observation": "远侧前束与面颊距离在冷白更明显，肩线改变参照。双辫连接、下颌负形仍可读。",
+   "scopeImpactConfidence": "两职业两配色，前倾观感轻微，主观。",
+   "followUp": "人工完整审图后依既有提示参考064 B，保留近侧、辫根、颌下及上下厚度。预计中等。"
+  },
+  {
+   "level": "OBSERVATION",
+   "subject": "MB01 / MB03 / MB04 / MB13",
+   "cases": [
+    "07B-02",
+    "07B-04",
+    "07B-05",
+    "07B-14",
+    "09B-08"
+   ],
+   "observation": "胡茬在小图接近无须，原尺寸可辨。浓髭压唇和窄齿列仍可辨认。",
+   "scopeImpactConfidence": "原图与常规尺寸，未见须根漂浮。",
+   "followUp": "保留差异，人工看口型，不建议统一密度。"
+  },
+  {
+   "level": "OBSERVATION",
+   "subject": "MH04 / mip",
+   "cases": [
+    "12-07",
+    "12-08"
+   ],
+   "observation": "本轮是 mip0 装配。MH04 远距以及 065 胡须受保护块旧采样未排除。",
+   "scopeImpactConfidence": "实机频率和影响未知。",
+   "followUp": "后续实机多尺度验证。"
+  },
+  {
+   "level": "OBSERVATION",
+   "subject": "Mage B",
+   "cases": [
+    "10A-04",
+    "10A-08",
+    "10B-06",
+    "11A-11",
+    "11A-12",
+    "11B-08",
+    "11B-09"
+   ],
+   "observation": "立绘完整杖球与肩线可辨，历史孤立图形观察保留。战斗离线杖呈直杆。",
+   "scopeImpactConfidence": "两组战斗、两姿态。动态装备替换与实际 UI 未验证。",
+   "followUp": "分开复核 UI 裁切及战斗装备，不重开肩部选型。"
+  },
+  {
+   "level": "OBSERVATION",
+   "subject": "Shared",
+   "cases": [
+    "01-13",
+    "01-14",
+    "02B-13",
+    "02B-14",
+    "09B-07"
+   ],
+   "observation": "F13、14 各自男女共用。MB10 另有 TestShield / Bernard 记录。",
+   "scopeImpactConfidence": "静态引用明确，特殊角色实际启用未知。",
+   "followUp": "保留共用决定。后续若改图须回查两性及间接消费者。"
+  }
+ ],
+ "diagnostics": "artifacts/task066/diagnostics",
+ "historical": {
+  "status": "deferred by Human",
+  "production": "Task063 via Task064",
+  "preferred": "Task064 B inward translation",
+  "reason": "D may be top-light relative to the braid",
+  "preserve": [
+   "near side",
+   "lower jaw opening",
+   "braid continuity"
+  ],
+  "inspect": [
+   "upper and lower thickness together",
+   "slight forward posture"
+  ],
+  "trigger": "after full human review before corrective packaging"
+ }
+}

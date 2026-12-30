@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-07T04:48:13.149417+00:00",
+  "method": "random.SystemRandom().sample(ids, 2)",
+  "draw_count": 1,
+  "roster_sha256": "634245f1171118d40ffefdb352aae6f36a8b197ca845b74d22c0bff8cbf15d12",
+  "population_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08"
+  ],
+  "ordered_sample_ids": [
+    "C08",
+    "C02"
+  ],
+  "ordered_sample_names": [
+    "奥拉",
+    "内莉娜"
+  ],
+  "replacement": false,
+  "scope": "Produce first sample only in Task 009; second reserved for scaling PoC"
+}

@@ -1,0 +1,187 @@
+{
+  "checkpoint": "CP020",
+  "parent": "6e4481f0d74635638265f34dcdb8cf472c88c1f9",
+  "scope": "M4 私人本地交付冻结，未归档或清理",
+  "release": {
+    "selected": "Task087 r01",
+    "folder": "OAG-Portable",
+    "platform": "Windows x64",
+    "appId": "2026000",
+    "build": "22403730",
+    "installDir": "Our Adventurer Guild",
+    "bytes": 4251988529,
+    "files": {
+      "A.pack": { "bytes": 2125725460, "sha256": "b2ea3dd3c6b5b7b1fc7fd702d1b8fcbe9b7b584e26bd65c37dadc12d233a99d1" },
+      "Install.exe": { "bytes": 267776, "sha256": "dab07f71c5990da6862ff713953026376504af71feb18d46f4e69551e9cb08fb" },
+      "README-ZH.txt": { "bytes": 2057, "sha256": "6412e213d33ee362275ebc78ce2d129763147fd9207aef12acbcf4e523aa57e5" },
+      "T.pack": { "bytes": 2125725460, "sha256": "6eaa17fd7a8cdc3edc30a8a28d32fe723781218f39e91d7b4bb8fdd140ec3dc9" },
+      "Uninstall.exe": { "bytes": 267776, "sha256": "76542f39c01485893d012613a77766e65c3ff1028ab34f9fb2953aeaa4029849" }
+    }
+  },
+  "references": {
+    "reports/checkpoint019/evidence.json": { "bytes": 26286, "sha256": "acf6d19e46bcf5e843850d64bfea888854a0e52946c6352f06f86d2eda57ed52" },
+    "reports/task087/delivery.json": { "bytes": 2907, "sha256": "b21398dcc583db608db7aff5ba79ae5db085b07cfe8f51e6cd9dc3ead612f68c" }
+  },
+  "content": {
+    "A": "artifacts/task069/original/resources.assets 与 artifacts/task029/installation/original/ 其余五件",
+    "T": "artifacts/task082/package/ 完整六件，含 Task064 女法师 B 修正",
+    "bytesPerSet": 2125724436,
+    "aggregateSHA256": {
+      "A": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+      "T": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e"
+    },
+    "convention": "按文件名排序的小写 SHA-256 映射，紧凑 JSON 编码为 ASCII 后计算 SHA-256。各 .assets 与紧随其后的同名 .resS 同套使用。",
+    "members": [
+      {
+        "name": "resources.assets",
+        "bytes": 69545712,
+        "A": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+        "T": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+      },
+      {
+        "name": "resources.assets.resS",
+        "bytes": 563917968,
+        "A": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+        "T": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2"
+      },
+      {
+        "name": "sharedassets1.assets",
+        "bytes": 51678252,
+        "A": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+        "T": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e"
+      },
+      {
+        "name": "sharedassets1.assets.resS",
+        "bytes": 955271904,
+        "A": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+        "T": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82"
+      },
+      {
+        "name": "sharedassets2.assets",
+        "bytes": 34123864,
+        "A": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+        "T": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d"
+      },
+      {
+        "name": "sharedassets2.assets.resS",
+        "bytes": 451186736,
+        "A": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+        "T": "61659825b78c45cc3940a963aaf3d7021aa269a0b727a8b76c12342f1dbc5518"
+      }
+    ]
+  },
+  "reportedAcceptance": {
+    "source": "Human 提交的 CP020 指令",
+    "task086": "后续实机装卸 PASS，保留固定路径版，不与 Task087 在同一安装上交替使用。",
+    "task087": "2026-12-28 Human 确认安装、美化可见、卸载、原版恢复可见。Mira 独立复核往返。"
+  },
+  "historicalEvidence": {
+    "task084": "仅设计",
+    "task085": "r04 隔离小样与全尺寸 PASS，全量两轮 A → T → A。",
+    "task086": "r01 固定路径交付 PACKAGE_READY，发布时实机 NOT_RUN。",
+    "task087": "r01 发布时实机 NOT_RUN。两模拟库，异目录启动，重复安装不改目标，无历史和 T.pack 时从独立 T 恢复 A，随后 A → T → A。纯字符串盘符测试通过。小样跨库中断拒绝，原库恢复 A，保留故障现场。"
+  },
+  "localChecks": {
+    "sources": "逐件比对 085 和 086 各九份与 087 全尺寸首条 previous 两张映射，087 十份与 delivery.sourceHashes，retire.py 仅按 r01-retire 首条 script 验字节。",
+    "reports": "核对依赖、两份测试摘要、终态、暂存与发布顺序、重开结果及交付清单。未重演旧流程。",
+    "pristine": "既有 verify.py 只读通过。精确五件清单、整件大小与哈希、包头与十二件内容均匹配。",
+    "retained": "A 和 T 分别 6/6 匹配 CP019，聚合一致。",
+    "live": {
+      "location": "同一台电脑的另一盘符，使用过的副本按五件单独比较。",
+      "journals": [
+        {
+          "operation": "Install",
+          "from": "A",
+          "to": "T",
+          "exitCode": 0,
+          "independentReadback": true,
+          "journalRecords": 21,
+          "replacements": 6,
+          "logBytes": 873,
+          "logSHA256": "24c19ad90f2ede809a98ed82a9e50b6b0241a71145f2f98ce44634ea5270bc0f",
+          "journalBytes": 2279,
+          "journalSHA256": "8ed6238488d285719ff0582740cce0919240b7426a7827ed9ecab8b689e127ef"
+        },
+        {
+          "operation": "Uninstall",
+          "from": "T",
+          "to": "A",
+          "exitCode": 0,
+          "independentReadback": true,
+          "journalRecords": 21,
+          "replacements": 6,
+          "logBytes": 829,
+          "logSHA256": "c5b6e44cc7529876234b11b751d79ee734f4feeef23381ec497db7c42b32f7f2",
+          "journalBytes": 2279,
+          "journalSHA256": "1ea60cc7f4ca9768bbebe4c160844d53968d22d5614b6ed733f2feca5bf72b00"
+        }
+      ],
+      "installed": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+      "liveFiles": 5,
+      "manifest": [
+        "2026000",
+        "22403730"
+      ],
+      "pending": 0,
+      "releaseMatches": true,
+      "checks": "两份日志和两份完成记录与指令摘要匹配。复算摘要链、本地归属和归档名，逐条核对 BASE、BEGIN、六项 READY、六对 INTENT/DONE、END。安装终点与卸载起点六件身份连续。末次身份与现场吻合。",
+      "activeTransaction": false,
+      "pendingSuffix": ".oag.tmp",
+      "installedFilesMatchingA": 6,
+      "observation": "冻结时点为 A，后续正常安装可改变。"
+    }
+  },
+  "limits": [
+    "视觉结果来自 Human，未重启游戏或执行装卸。",
+    "没有第二台电脑、重装系统、其他构建或断电验收。",
+    "只保留摘要和必要源码。原始证据与生产、恢复材料依赖本地保留。"
+  ],
+  "sourceAndGuideBytes": {
+    "docs/task085.md": { "bytes": 12616, "sha256": "ffad77782fcae8101140b4fa8ffa3b5b8efad89ff972e801c1a0d51222f4d6d8" },
+    "docs/task086.md": { "bytes": 9872, "sha256": "3f1f2c404cc27829e77c2c6b958b54f522c00826d8f66eab52dbf1b6166115d2" },
+    "docs/task087.md": { "bytes": 11165, "sha256": "bfff7223907ff409fa8d41b84d350207bd11a51096d977afc90ef8801a648997" },
+    "scripts/task085/faults.py": { "bytes": 11788, "sha256": "b3942c87ddc69c347f1898f3a1e181c43f9f73a82ff9d52f053fc99e6bc93029" },
+    "scripts/task085/fixture.hpp": { "bytes": 2672, "sha256": "acea5292275e835f60914e50d6470af26e2a4509f5a53b25f12a7ee5312817d9" },
+    "scripts/task085/full.py": { "bytes": 8395, "sha256": "adc00bf866d413752330a0912d155c8353b2ac56681c0ec2812ace91c43e032a" },
+    "scripts/task085/io.hpp": { "bytes": 11634, "sha256": "5bff045591b717cccc03f5290bba6a1d8412358b7ad71cb71063b6850b51376e" },
+    "scripts/task085/journal.hpp": { "bytes": 4440, "sha256": "51b77872cf1472a65addc1a5d4cdc32a9ba0aad16b6ada1d7b7a2f08470cf252" },
+    "scripts/task085/main.cpp": { "bytes": 14320, "sha256": "c3af116358b9e5a9be2bdf1fc6e5907723bcdaa3c1a1f4e859f45ab0085baf99" },
+    "scripts/task085/probe.cpp": { "bytes": 520, "sha256": "9fc40f8617c936b8e58d716664f02983bd8d34906777b1ea81e767a1b91015a7" },
+    "scripts/task085/run.py": { "bytes": 12143, "sha256": "b8c0577ee940c437c2d1af200a39bf4524adebed880559fa208938144bb80667" },
+    "scripts/task085/steam.hpp": { "bytes": 4764, "sha256": "5886d343ee23912d8b36fa9e0693438a5417d7602ef41ba118a7b68dc42470ad" },
+    "scripts/task086/build.py": { "bytes": 13704, "sha256": "88b96b2ec8cd45ceca863a6b674416c7c542fccbc63dc22f4edbb785ad16cbe2" },
+    "scripts/task086/cases.py": { "bytes": 13349, "sha256": "5ef191bdd4587949f21458ba51de3bf6987161b7fe0ac68e1adcbb7349b6616c" },
+    "scripts/task086/consolecase.py": { "bytes": 8438, "sha256": "020f959c6ec2ea30eccbd85f05bf1d239159f2ed4179814e3171ad055465d7cd" },
+    "scripts/task086/deliver.py": { "bytes": 10211, "sha256": "1ecf7a935abc99ec0bc4e78df955e10034dd237af5ddd0fefb15972d7bc60c5b" },
+    "scripts/task086/feedback.hpp": { "bytes": 3722, "sha256": "295b8a8b2f493a8f00fe4b46fa628740efd3a765d4e182285731626206ef558b" },
+    "scripts/task086/main.cpp": { "bytes": 16639, "sha256": "f40347953ff87cf759641b08c4476b1a741fab6c1b918a06d6a5e2fd42ad648e" },
+    "scripts/task086/pe.py": { "bytes": 6168, "sha256": "3b67c1a0cde1d785f1eb722066e73ca52d2597368f0f7e74d8bc128dd247eb88" },
+    "scripts/task086/profile.hpp": { "bytes": 2393, "sha256": "866f3780f4610fcc948a5e0f32c46ce616122287a036b95589bf6615cfba3417" },
+    "scripts/task086/README-ZH.txt": { "bytes": 2044, "sha256": "8685e1bf0f62ce22c8588ab9f5466f7ac4c0adbcdc238ca79b458ced15d94c41" },
+    "scripts/task087/build.py": { "bytes": 17056, "sha256": "b1a0450974eda9dd986e66f03682b74c52142e3d6a44962def48e559f4a601bc" },
+    "scripts/task087/cases.py": { "bytes": 14314, "sha256": "da11f84970f0ce6b95d22c62a33d2b1e0e137fd4f974b2dee32ee27034af378d" },
+    "scripts/task087/deliver.py": { "bytes": 8457, "sha256": "7dc7b7b60cd01271cd299d6cd486b3aeeae2ec780db923ec62427697bb7ca0a1" },
+    "scripts/task087/journal.hpp": { "bytes": 5549, "sha256": "6ffee0353125f54b681d13a19998e8fe520a415268cbf9a3926b840c13853ef2" },
+    "scripts/task087/layout.hpp": { "bytes": 1579, "sha256": "43025833bdcf809470bb835f22f644dd083e967e0f6e7bdeabc80459a6290768" },
+    "scripts/task087/main.cpp": { "bytes": 15790, "sha256": "0fff076fd2fd52218688515ecfe7687f2ccca67c144dd357fcd435a4901a0f33" },
+    "scripts/task087/pack.hpp": { "bytes": 3137, "sha256": "8ab6347ad73d3d06bafb4ae100fdf5ae2fb9c0044c011edc229ab8e947d5bcb5" },
+    "scripts/task087/README-ZH.txt": { "bytes": 2021, "sha256": "2725109d2bcec57f024a38dca97abc27f03454625293176887d6ca3cc4995fbb" },
+    "scripts/task087/resolver.cpp": { "bytes": 1293, "sha256": "40abf956927c3b7c4ff63bda2b8f1eb5d89ee592c2b3164861aef6814277d3e6" },
+    "scripts/task087/retire.py": { "bytes": 2896, "sha256": "c7b1459626180aac4c2f7fc7ecd397ec9eae4f7967e6eb6b5520e1557236a154" },
+    "scripts/task087/verify.py": { "bytes": 4599, "sha256": "d5f417354f8651536eaa418829f261130058c2d3574f8fe0f584bfa6ceec5478" }
+  },
+  "localReports": {
+    "reports/task087/r01-small.jsonl": { "bytes": 50436, "sha256": "a168edf813e70ed72151d4fde5a204ea2d4680c2e02daed6077a07d579174f10", "result": "PASS" },
+    "reports/task087/r01-full.jsonl": { "bytes": 36292, "sha256": "3978311897aba33c6e61ff51dc48c52d2f76b16848066a4e360faf7b89bf8f9b", "result": "PASS" },
+    "reports/task085/r04-small.jsonl": { "bytes": 29607, "sha256": "1be7cfd657066cf750caf01b3ccb832c0557d4e2d2be73e889101b0f2a0dcc8a", "result": "PASS" },
+    "reports/task085/r04-full.jsonl": { "bytes": 24300, "sha256": "2374e3b9b2f5520acce64bf978a4fdde672f840eab6e7b67605440ec7da0d53d", "result": "PASS" },
+    "reports/task086/r01-publish.jsonl": { "bytes": 8514, "sha256": "d1ab3bad4493981c7757cab2254dc31a073e0490f4647d4cdec26c1dde0143ac", "result": "PACKAGE_READY" },
+    "reports/task086/r01-small.jsonl": { "bytes": 40830, "sha256": "334767c00266266978c97535bcce6100153103bf780b4d632c800f5d3d4fd77f", "result": "PASS" },
+    "reports/task086/r01-full.jsonl": { "bytes": 26090, "sha256": "25828462600ba19cb1ee8742867efd72b3686a8b4afed7566e8cc9942a46f91a", "result": "PASS" },
+    "reports/task086/r01-release.jsonl": { "bytes": 17092, "sha256": "800badea408d44d285065f876498503ec10af04e5d3b6da41bd9c2267d9bde84", "result": "PASS" },
+    "reports/task086/r01-ui02.jsonl": { "bytes": 816, "sha256": "36bfe1ba61b12968956ee6413883fa41a3372226cc5ecd4dcbc363615fcbd7a6", "result": "PASS" },
+    "reports/task087/r01-retire.jsonl": { "bytes": 6102, "sha256": "f5e9ea580afd02247bd1945cae764daf5454552992a67ef9db6ce0721a899cb9", "result": "PASS" },
+    "reports/task087/r01-stage.jsonl": { "bytes": 2942, "sha256": "7cc4500dea531ed5f400334dd37b781e34d7924e59447e5faf9a1b801b03020e", "result": "STAGED_ONLY" },
+    "reports/task087/r01-publish.jsonl": { "bytes": 5342, "sha256": "aa2cc21e16c700fd4cfbebb7fb1fe881d606d73698f1e754c66d4311056574fb", "result": "PORTABLE_READY" }
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "utc": "2026-12-26T13:15:25.514442+00:00",
+ "official": "CP016",
+ "head": "fddfb318183a0ac4dcbad9d7975c30fa378f8c66",
+ "freezeCandidate": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task070\\package",
+ "identity": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "fullPackage": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "currentInstallation": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+ "stageB": "0b31a199a77ee43c03a3ff11b093328a3285f4ad526837e717ec88f98f6900af",
+ "summary070": "2dda8a07f723c8a981f66219bc8d6e9ff3d441cd02f6c4d7503c00197b1db45a",
+ "runtimeAcceptance": {
+  "utc": "2026-12-26T13:14:23.720469+00:00",
+  "source": "Human",
+  "result": "PASS",
+  "scope": "Corrected male bald appearance functions normally in game",
+  "candidate": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+  "run": "deploy-176382a96ec041fc99a4dcfe53b297e4",
+  "stageA": "23da60560f25089b60d6dccfa7e6365d6a614553cd28a68d6f5fd422d38e049c",
+  "stageARecordsVerified": true,
+  "stageBOwnershipVerified": true
+ },
+ "pending": [
+  "CP017 freeze requires separate authorization"
+ ],
+ "installationOperationsPending": []
+}

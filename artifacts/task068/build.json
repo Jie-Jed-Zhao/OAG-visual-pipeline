@@ -1,0 +1,189 @@
+{
+ "files": {
+  "sharedassets2.assets.resS": {
+   "before": "6374e79114b70e09eef4f696f6bdafd80112af2910ace92837cc3ff49afe4a41",
+   "candidate": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+   "restored": "6374e79114b70e09eef4f696f6bdafd80112af2910ace92837cc3ff49afe4a41",
+   "undo": "21e85aa8a6fba6882288310b63e9bce33f266ab5d2f7458711d0fc0573cbad26",
+   "ranges": 557
+  },
+  "sharedassets2.assets": {
+   "before": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+   "candidate": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+   "restored": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+   "undo": "aca503def43dc086a5aaa5c3d6f86bcbbc2aa6a80007ddea4a81bce2b376fceb",
+   "ranges": 0
+  },
+  "resources.assets": {
+   "before": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+   "candidate": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+   "restored": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+  },
+  "sharedassets1.assets.resS": {
+   "before": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "candidate": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "restored": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f"
+  },
+  "sharedassets1.assets": {
+   "before": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "candidate": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "restored": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c"
+  },
+  "resources.assets.resS": {
+   "before": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+   "candidate": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+   "restored": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+  }
+ },
+ "textures": {
+  "S2:111": [
+   {
+    "refined": 2,
+    "offset": 82772400,
+    "rgb": 0,
+    "bc3": 90,
+    "alphaMAE": 0.003032684326171875
+   },
+   {
+    "refined": 0,
+    "offset": 83034544,
+    "rgb": 0,
+    "bc3": 30,
+    "alphaMAE": 0.1808319091796875
+   },
+   {
+    "refined": 1,
+    "offset": 83100080,
+    "rgb": 0,
+    "bc3": 12,
+    "alphaMAE": 0.27435302734375
+   },
+   {
+    "refined": 1,
+    "offset": 83116464,
+    "rgb": 0,
+    "bc3": 5,
+    "alphaMAE": 0.429443359375
+   },
+   {
+    "refined": 1,
+    "offset": 83120560,
+    "rgb": 0,
+    "bc3": 2,
+    "alphaMAE": 0.748046875
+   }
+  ],
+  "S2:120": [
+   {
+    "refined": 0,
+    "offset": 103219936,
+    "rgb": 0,
+    "bc3": 113,
+    "alphaMAE": 0.003265380859375
+   },
+   {
+    "refined": 0,
+    "offset": 103482080,
+    "rgb": 0,
+    "bc3": 28,
+    "alphaMAE": 0.2792510986328125
+   },
+   {
+    "refined": 0,
+    "offset": 103547616,
+    "rgb": 0,
+    "bc3": 10,
+    "alphaMAE": 0.45965576171875
+   },
+   {
+    "refined": 1,
+    "offset": 103564000,
+    "rgb": 0,
+    "bc3": 4,
+    "alphaMAE": 1.950439453125
+   },
+   {
+    "refined": 0,
+    "offset": 103568096,
+    "rgb": 0,
+    "bc3": 2,
+    "alphaMAE": 2.3310546875
+   }
+  ],
+  "S2:126": [
+   {
+    "refined": 0,
+    "offset": 106021792,
+    "rgb": 0,
+    "bc3": 62,
+    "alphaMAE": 0.00096893310546875
+   },
+   {
+    "refined": 0,
+    "offset": 106546080,
+    "rgb": 0,
+    "bc3": 21,
+    "alphaMAE": 0.317138671875
+   },
+   {
+    "refined": 0,
+    "offset": 106677152,
+    "rgb": 0,
+    "bc3": 7,
+    "alphaMAE": 0.4547119140625
+   },
+   {
+    "refined": 0,
+    "offset": 106709920,
+    "rgb": 0,
+    "bc3": 3,
+    "alphaMAE": 1.5177001953125
+   },
+   {
+    "refined": 1,
+    "offset": 106718112,
+    "rgb": 0,
+    "bc3": 1,
+    "alphaMAE": 1.98876953125
+   }
+  ],
+  "S2:91": [
+   {
+    "refined": 1,
+    "offset": 46683216,
+    "rgb": 0,
+    "bc3": 113,
+    "alphaMAE": 0.001407623291015625
+   },
+   {
+    "refined": 1,
+    "offset": 47207504,
+    "rgb": 0,
+    "bc3": 33,
+    "alphaMAE": 0.2000885009765625
+   },
+   {
+    "refined": 0,
+    "offset": 47338576,
+    "rgb": 0,
+    "bc3": 13,
+    "alphaMAE": 0.31719970703125
+   },
+   {
+    "refined": 2,
+    "offset": 47371344,
+    "rgb": 0,
+    "bc3": 5,
+    "alphaMAE": 0.5169677734375
+   },
+   {
+    "refined": 2,
+    "offset": 47379536,
+    "rgb": 0,
+    "bc3": 3,
+    "alphaMAE": 0.89404296875
+   }
+  ]
+ },
+ "allow": "4789e38ba2ad86e7055625900fa6b6d33e42534a3e147c9ddb336ca69dfa5687"
+}

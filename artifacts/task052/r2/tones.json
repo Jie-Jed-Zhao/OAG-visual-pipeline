@@ -1,0 +1,136 @@
+{
+ "candidate": {
+  "sharedassets1.assets.resS": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+  "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "metrics": {
+  "1-Light-051 C1": {
+   "skin": 226,
+   "peakAboveSkin": 17
+  },
+  "1-Medium-051 C1": {
+   "skin": 170,
+   "peakAboveSkin": 60
+  },
+  "1-Dark-051 C1": {
+   "skin": 121,
+   "peakAboveSkin": 98
+  },
+  "10-Light-051 C1": {
+   "skin": 226,
+   "peakAboveSkin": 17
+  },
+  "10-Medium-051 C1": {
+   "skin": 170,
+   "peakAboveSkin": 60
+  },
+  "10-Dark-051 C1": {
+   "skin": 121,
+   "peakAboveSkin": 98
+  },
+  "14-Light-051 C1": {
+   "skin": 226,
+   "peakAboveSkin": 17
+  },
+  "14-Medium-051 C1": {
+   "skin": 170,
+   "peakAboveSkin": 60
+  },
+  "14-Dark-051 C1": {
+   "skin": 121,
+   "peakAboveSkin": 98
+  },
+  "1-Light-052 r2": {
+   "skin": 226,
+   "peakAboveSkin": 0,
+   "encodingPeak": 24
+  },
+  "1-Medium-052 r2": {
+   "skin": 170,
+   "peakAboveSkin": 0,
+   "encodingPeak": 19
+  },
+  "1-Dark-052 r2": {
+   "skin": 121,
+   "peakAboveSkin": 0,
+   "encodingPeak": 14
+  },
+  "10-Light-052 r2": {
+   "skin": 226,
+   "peakAboveSkin": 0,
+   "encodingPeak": 24
+  },
+  "10-Medium-052 r2": {
+   "skin": 170,
+   "peakAboveSkin": 0,
+   "encodingPeak": 19
+  },
+  "10-Dark-052 r2": {
+   "skin": 121,
+   "peakAboveSkin": 0,
+   "encodingPeak": 14
+  },
+  "14-Light-052 r2": {
+   "skin": 226,
+   "peakAboveSkin": 0,
+   "encodingPeak": 24
+  },
+  "14-Medium-052 r2": {
+   "skin": 170,
+   "peakAboveSkin": 0,
+   "encodingPeak": 19
+  },
+  "14-Dark-052 r2": {
+   "skin": 121,
+   "peakAboveSkin": 0,
+   "encodingPeak": 14
+  }
+ },
+ "tones": {
+  "Light": [
+   [
+    253,
+    228,
+    221,
+    255
+   ],
+   [
+    241,
+    178,
+    158,
+    255
+   ]
+  ],
+  "Medium": [
+   [
+    211,
+    166,
+    138,
+    255
+   ],
+   [
+    178,
+    119,
+    106,
+    255
+   ]
+  ],
+  "Dark": [
+   [
+    170,
+    111,
+    84,
+    255
+   ],
+   [
+    117,
+    69,
+    62,
+    255
+   ]
+  ]
+ }
+}

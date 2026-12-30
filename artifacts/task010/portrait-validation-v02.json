@@ -1,0 +1,81 @@
+{
+  "pillow_version": "13.0.0",
+  "output": {
+    "file": "task010_C02_neilina_import_v02.png",
+    "sha256": "2f8dda9f1a916444cd194a6aa3bbcf7dfe342d95e69cfd73f1560a927f3441dd",
+    "bytes": 687047,
+    "format": "PNG",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_bbox": [
+      123,
+      232,
+      803,
+      992
+    ],
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_zero": 723822,
+    "alpha_partial": 323253,
+    "alpha_opaque": 1501
+  },
+  "input_sha256": "b10b02614cde8732379331c795e7c2cb7438a55e96221563b3540d3cfdc5d649",
+  "translation": [
+    -40,
+    -32
+  ],
+  "retained_scaled_size": [
+    760,
+    760
+  ],
+  "equivalent_source_offset": [
+    108,
+    232
+  ],
+  "resampled": false,
+  "nontransparent_pixels_lost": false,
+  "alpha_histogram_unchanged": true,
+  "shifted_rgba_pixels_exact": true,
+  "protected_hashes": {
+    "portrait-validation-v01.json": "6441eb01e52147721f3ca4b179f8d958e2fcc4085223084b088e567e1606acbc",
+    "recovery-evidence.json": "69bcb3a56595fcb0ad50398a8b50927a526db2fb3500b9b26d7103de3218a474",
+    "reference-appearance.png": "d49a1777d71922a3ada102761252aedfa7544a2c479415fbfe05d4df3884a14d",
+    "reference-detail.png": "26d8d832a45049d683b17ed04b08302e93f5934ac9314238a0b39a6fdcfbe1ba",
+    "reference-evidence.json": "9782cb7e16cbf8366a161b4870229a7a147db4f8eb8f831eb8b7a72e73b5133c",
+    "reference-roster.png": "8ac89850edcea4f49177acba559865780c222930550b4310eb18218ebd9b33e2",
+    "task010_C02_neilina_import_v01.png": "b10b02614cde8732379331c795e7c2cb7438a55e96221563b3540d3cfdc5d649",
+    "task010_C02_neilina_preview_v01.png": "ce30cda364fc764986207f6b44a423ea598c25ea4a601a269ada49b0d2a7da22",
+    "task010_C02_neilina_source_v01.png": "924b1af39e3079a530b342d0dcef5e35b84281ba51ce7b87c186d0985ba89b6d"
+  },
+  "protected_unchanged": true,
+  "task009_unchanged": true,
+  "evidence": [
+    {
+      "source": "[local]",
+      "archive": "evidence-v01-appearance.png",
+      "sha256": "59ebd3a6b2f4784aacf967fd27bd80607bafd01355bfc3279bd0750c3e1a8a00"
+    },
+    {
+      "source": "[local]",
+      "archive": "evidence-v01-detail.png",
+      "sha256": "b0af6bb615b9229c2b3069d6cc7cbf1e882c4448ad146f0595b5b18d34919bbe"
+    },
+    {
+      "source": "[local]",
+      "archive": "evidence-v01-overview.png",
+      "sha256": "5dbe91f34b7bea8624664d12cb1c4623470eb0f6e8e970e58050d254dc94f95c"
+    }
+  ],
+  "preview": "task010_C02_neilina_comparison_v02.png",
+  "script_sha256": "61867e6a05ea1642ff8b05ea496b31cb4a350d030b22517a89e6062584e06f0a",
+  "game_acceptance": "v02 NOT TESTED",
+  "limitations": [
+    "32px transparent bottom gap introduced by upward translation; check game frame bottom",
+    "No inferred game transform; single conservative candidate only"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "checkpoint": "CP016",
+  "parent": "c72c136809cefcd3947ee0e6ba6d3e817eba803f",
+  "stage": "M3-3",
+  "verifiedUTC": "2026-12-24T06:39:24.279866+00:00",
+  "originalSHA256": {
+    "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+    "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+    "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+    "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+    "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+  },
+  "cp015SHA256": {
+    "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+    "sharedassets1.assets.resS": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+    "sharedassets2.assets": "4ee969ea8d5ec8cd818e00955ca38f5340b832df54b79fe58e4da6601bfc0007",
+    "sharedassets2.assets.resS": "6807f25c44f288d8ecca06a7cd2da0199d7cec4aa7d298d5a8a62081fd8af042",
+    "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  },
+  "task050SHA256": {
+    "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+    "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+    "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+    "sharedassets1.assets.resS": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+    "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  },
+  "task052r2SHA256": {
+    "sharedassets1.assets.resS": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+    "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+    "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+    "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+    "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  },
+  "companionSHA256": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+  "verifiedFolders": [
+    "__GAME_VOLUME__\\Steam\\steamapps\\common\\Our Adventurer Guild\\Our Adventuring Guild_Data",
+    "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original",
+    "artifacts/task048/r2/package",
+    "artifacts/task050/package",
+    "artifacts/task052/r2/package"
+  ],
+  "reportsSHA256": {
+    "reports/checkpoint015/evidence.json": "b118d54fd358ee28b8e2fe96a72373533695b9b241a93a2b56e84888c6aeac93",
+    "reports/task050/coverage.json": "a03980efe72ef204ef52680ed69f6c5d433fee97fca29392fb7e72e8806af65d",
+    "reports/task050/mapping.json": "0a948085abe4f7d7fa4a49a0b51ee9221cb0ef692276b2c7ae45251ee4f2a691",
+    "reports/task050/summary.json": "5fe56f532db8a4dcc9a2c07710c3a8ef2e03f29feafac97c4fd32341651d6548",
+    "reports/task051/experiment.json": "94d4a5b0d953c8a4506267894b67b0e08e7c64d5fb3882de0bf42c19b02e7630",
+    "reports/task051/summary.json": "535f031dc7f03528aba5a94825b8b197451881e88ac9d7e94da7c080be55ef96",
+    "reports/task052/summary.json": "63fffe184c1a6a37261f5476b92e5532453457edf2d6731906eee635d7549eff",
+    "reports/task053/stage-b.json": "94952ddec91d6f5f61fa38d90415c90d24646dabe87af3aec8644a53a162e78c",
+    "reports/task053/summary.json": "ac7879e63770cc6f29f851a3be57681d7e260bb9fcde3301d50e68df81cbb9f6",
+    "reports/task054/13-A.json": "806d59ff2b3287fb498767fba7faa79ba898679c6fd94d5eedfbc23a8881c479",
+    "reports/task054/13-B.json": "bc36273e358a35d7270cf771c2eec637cf1e602bb0e1083802c8a0681e9b7f9c",
+    "reports/task054/13-C.json": "cefb5fd3dc8715b4b0890c6d0bf272e970692e29e464f079f67a9518afce58cc",
+    "reports/task054/13-D.json": "f48b594902bed1d4aca2ccc25e670f22e5395ec346b0a38670dcfbcbb8bce3f3",
+    "reports/task054/13-E.json": "023caf4a348013b7d4d4a0843e66c68085adeb18199182d847002171d0d084f6",
+    "reports/task054/13-L.json": "3d8b55e2d5ead63366a6bad04327ccc3447cbaf6b9c0b77feb7101ba08f6cb47",
+    "reports/task054/13-R.json": "bb10ccb87015f541ad3a04183e584cdf46f264faf3f6036e18ec22b8c1fc3ea6",
+    "reports/task054/13-U.json": "d491d5989e019019af12ac8b9c273d22e6a8ab2357f2437be811d91582eceb6d",
+    "reports/task054/13-X.json": "c6f9a28a16569187bf40ab78865c82c8cfb53791a247a2c53796a91109df2f15",
+    "reports/task054/14-A.json": "04df9968b036ceeb3dcf4490890bf114d960f3bee199766b27aee7935cea80cb",
+    "reports/task054/14-B.json": "a4ae3fd8c555dc5f76838ecd37346427041a1fd1d3b7bd3ab4c1d8ac39c3f45c",
+    "reports/task054/14-C.json": "b60da8fcc184becc727c509b1c775db46a820c0dcfcd82d98c63d8621e0a9793",
+    "reports/task054/14-D.json": "d41bb235997bff8ce8e04913482d92a0792acc8d7cd3fa503fbd7d077d74aacd",
+    "reports/task054/14-E.json": "90489a3c36ec642d520cc889fe1ecb18b0e29717cca7dbdfb315ae372767b0f0",
+    "reports/task054/14-L.json": "25b5a43eed418553eff7b9a0f23e9a24fc16f2e4438e6f63cf6dc32d7c920df7",
+    "reports/task054/14-R.json": "e79efb4dc96e62d16daab51f6f5bf50d7b2436f35ca6dc1b3fc04d99d5eeba64",
+    "reports/task054/14-U.json": "ea23c27473342de7e27a81bc9d6e7f827dfd85425e4c91b2659f037797e02a74",
+    "reports/task054/14-X.json": "f62110d7a16a6a9d298417a9748c2b6c28e1a349dda8276c5e1af1be04f37595",
+    "reports/task054/control.json": "d544ea461dc9924c4ecbdfd184b75a1751f048bd6a09bf33dbcbd7cfb200ac5a",
+    "reports/task054/experiment.json": "5e9699aa23dcbf4edef5b40a08c51983cc0fcf27508a5d68627786499730ee43",
+    "reports/task054/landmarks.json": "dee3fd9791e99df15e1d95ac1a9b436fd2d41f6f592319c73bdf10ebc25ce756",
+    "reports/task054/mapping.json": "c8014653775add56dfa300bd6562f3b3b86aaef8d1430a3e25cc28ac1da3a79f",
+    "reports/task054/routes.json": "36e629932e59ae2dee15dd4c50aa8f6ebed9d309142a50bb9bb2917a68538f7a",
+    "reports/task054/summary.json": "5d89dfaf15c0473503a1685ca1e9c62acc8deea5bd032db5ac8047d61a9cf1d6"
+  },
+  "coverage": {
+    "MF": {
+      "total": 14,
+      "included": 14,
+      "remaining": 0,
+      "ids": [
+        "MF1",
+        "MF10",
+        "MF11",
+        "MF12",
+        "MF13",
+        "MF14",
+        "MF2",
+        "MF3",
+        "MF4",
+        "MF5",
+        "MF6",
+        "MF7",
+        "MF8",
+        "MF9"
+      ],
+      "todo": []
+    },
+    "FF": {
+      "total": 14,
+      "included": 14,
+      "remaining": 0,
+      "ids": [
+        "FF1",
+        "FF10",
+        "FF11",
+        "FF12",
+        "FF13",
+        "FF14",
+        "FF2",
+        "FF3",
+        "FF4",
+        "FF5",
+        "FF6",
+        "FF7",
+        "FF8",
+        "FF9"
+      ],
+      "todo": []
+    },
+    "MH": {
+      "total": 27,
+      "included": 8,
+      "remaining": 19,
+      "ids": [
+        "MH1",
+        "MH12",
+        "MH2",
+        "MH23",
+        "MH24",
+        "MH29",
+        "MH5",
+        "MH7"
+      ],
+      "todo": [
+        "MH10",
+        "MH14",
+        "MH18",
+        "MH19",
+        "MH20",
+        "MH28",
+        "MH3",
+        "MH31",
+        "MH33",
+        "MH37",
+        "MH38",
+        "MH39",
+        "MH4",
+        "MH45",
+        "MH46",
+        "MH47",
+        "MH6",
+        "MH8",
+        "MH9"
+      ]
+    },
+    "FH": {
+      "total": 29,
+      "included": 11,
+      "remaining": 18,
+      "ids": [
+        "FH15",
+        "FH2",
+        "FH21",
+        "FH26",
+        "FH3",
+        "FH32",
+        "FH34",
+        "FH35",
+        "FH4",
+        "FH44",
+        "FH7"
+      ],
+      "todo": [
+        "FH1",
+        "FH11",
+        "FH13",
+        "FH16",
+        "FH17",
+        "FH22",
+        "FH25",
+        "FH27",
+        "FH29",
+        "FH30",
+        "FH36",
+        "FH41",
+        "FH42",
+        "FH43",
+        "FH5",
+        "FH6",
+        "FH8",
+        "FH9"
+      ]
+    },
+    "MB": {
+      "total": 14,
+      "included": 7,
+      "remaining": 7,
+      "ids": [
+        "MB1",
+        "MB2",
+        "MB3",
+        "MB4",
+        "MB7",
+        "MB8",
+        "MB9"
+      ],
+      "todo": [
+        "MB10",
+        "MB11",
+        "MB12",
+        "MB13",
+        "MB14",
+        "MB5",
+        "MB6"
+      ]
+    }
+  },
+  "staticSlots": {
+    "total": 98,
+    "included": 54,
+    "remaining": 44,
+    "faceLogical": 14,
+    "faceSlots": 28,
+    "newFaceSlots": 12,
+    "hairRemaining": 37,
+    "beardRemaining": 7
+  },
+  "shared": {
+    "F13": [
+      "S2:1716",
+      "S2:1948",
+      "S2:1431"
+    ],
+    "F14": [
+      "S2:2043",
+      "S2:1589",
+      "S2:2005"
+    ]
+  },
+  "spriteDelta": {
+    "uniqueNewFaceSprites": 41,
+    "task050": 42,
+    "task052": [
+      "S1:2101",
+      "S1:2303"
+    ],
+    "cumulative": 44,
+    "checked": 2612,
+    "battleProtected": 340
+  },
+  "human": {
+    "selected": {
+      "F13": "A",
+      "F14": "A"
+    },
+    "baseline": "Task052 r2",
+    "shared": true,
+    "faceAccepted": true,
+    "observed": "女性共享鼻、三肤色、MB09、FF13/14、已观察战斗通过。非穷举。",
+    "limitation": "优先保留女性表现，接受低使用频率男脸眼鼻交叠，未修复。关闭五官整改。",
+    "offline": "C1 去固定高光，14 女脸已审。"
+  },
+  "recovery": [
+    "deploy-bd6cdcdd7c4c4ebaa2029b937bc19d6d",
+    "artifacts/task053/restore-f61b565d3cb64a6ca4f9c5fdd600adc2"
+  ],
+  "geminiUSD": 0
+}

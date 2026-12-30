@@ -1,0 +1,28 @@
+{
+ "candidate": {
+  "sharedassets2.assets.resS": "9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9"
+ },
+ "baseline": "CP016",
+ "parent": "058 r3",
+ "prior": "91dd2b0ccaabc404fdd935fcd2047f9307b6f61bd69fd4a81f8fae8b96a562d0",
+ "frame": [
+  210,
+  110,
+  930,
+  830
+ ],
+ "controls": "360 x 360, multiply by two for cached pixels",
+ "order": [
+  "FH13",
+  "FH36",
+  "MH19",
+  "FH30",
+  "FH32"
+ ],
+ "mode": "offline only",
+ "resume": "Run .venv/Scripts/python.exe -B scripts/task061_draw.py check then run same script with missing IDs in order. Finish with scripts/task061_review.py. Masks are RGBA alpha plus delta masks. Review pending, no native integration."
+}

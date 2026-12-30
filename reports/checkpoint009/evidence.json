@@ -1,0 +1,225 @@
+{
+  "parent": "0789da8abed7189b74adc93d86e5ec5e87abbea7",
+  "task023": {
+    "definitions": {
+      "Class": 27,
+      "Hair": 52,
+      "Face": 16,
+      "Beard": 15,
+      "Extra": 14
+    },
+    "outfits": 54,
+    "portrait": 499,
+    "battle": 2658,
+    "textures": {
+      "resources.assets.resS": 31,
+      "sharedassets1.assets.resS": 12,
+      "sharedassets2.assets.resS": 124
+    }
+  },
+  "task024": {
+    "layers": {
+      "portrait": 13,
+      "battle": 32
+    },
+    "skinned": 16,
+    "maxDisplacementPx": 86.00003848999862,
+    "variants": {
+      "save": "[local]",
+      "experiment": [
+        "S2:1098",
+        "S2:1308",
+        "S2:1896",
+        "S2:2130",
+        "S2:2197",
+        "S2:2364"
+      ]
+    }
+  },
+  "task025": {
+    "changedSpritesInSample": [
+      "R:1680",
+      "R:1688",
+      "R:1853",
+      "R:1948",
+      "R:2179",
+      "R:2411",
+      "R:3709",
+      "R:3766",
+      "R:3813",
+      "R:3838",
+      "R:3897",
+      "R:4076",
+      "R:4244",
+      "R:4309",
+      "R:4462",
+      "R:4686",
+      "R:4716",
+      "S2:1077",
+      "S2:1390",
+      "S2:1484",
+      "S2:1774",
+      "S2:1896",
+      "S2:1929",
+      "S2:2130",
+      "S2:2184",
+      "S2:2197",
+      "S2:2364",
+      "S2:2469"
+    ],
+    "streams": {
+      "R": {
+        "original": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+        "candidate": "f6974c7e76c2af9075721519c9313c836d35560d9a7dca759318e0f98c5c44b4",
+        "delta": "1cec855702d4014f24218165ececb5b8e7a979e4b46cbd743919710915efcec9",
+        "records": 48229,
+        "reverted": true
+      },
+      "S2": {
+        "original": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+        "candidate": "3c0ada58d8b3ed7616ca5391d44a728cceb0df1b2ba7e18a5efc367ff7013f2b",
+        "delta": "1e48698604c92bb6dbc22c74f234fb2bca22e0a6c787686082bc65bb11caf90f",
+        "records": 17493,
+        "reverted": true
+      }
+    },
+    "mipBlocksByTexture": {
+      "R:234": [
+        33578,
+        8555,
+        2187
+      ],
+      "R:253": [
+        1988,
+        593,
+        164
+      ],
+      "R:252": [
+        619,
+        181,
+        49
+      ],
+      "R:232": [
+        229,
+        66,
+        20
+      ],
+      "S2:110": [
+        8600,
+        2269,
+        611
+      ],
+      "S2:297": [
+        1023,
+        277,
+        78
+      ],
+      "S2:42": [
+        610,
+        181,
+        56
+      ],
+      "S2:350": [
+        252,
+        78,
+        28
+      ],
+      "S2:517": [
+        50,
+        18,
+        7
+      ]
+    }
+  },
+  "task026": {
+    "changedSpritesInSample": [
+      "R:1583",
+      "R:1658",
+      "R:1746",
+      "R:1791",
+      "R:1834",
+      "R:1886",
+      "R:1999",
+      "R:2122",
+      "R:2238",
+      "R:2293",
+      "R:2334",
+      "R:2367",
+      "R:3786",
+      "R:4100",
+      "R:4285",
+      "R:4297",
+      "R:4326",
+      "R:4497",
+      "R:4523",
+      "S2:1067",
+      "S2:1422"
+    ],
+    "streams": {
+      "R": {
+        "original": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+        "candidate": "bc1596960e8af8d7abb0bbe96d0b7fa4cd96951d1a7c30efd2619fdc248d105b",
+        "delta": "a2b9439c5cbcbbcefe9ec2f9870d8d7d7983eaee6f0de695a1c459eec2fefdda",
+        "records": 60978,
+        "reverted": true
+      },
+      "S2": {
+        "original": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+        "candidate": "d4dd45e4f14698bd6b5d64b57be74196ba82fa1d408d1ea472887ace20728398",
+        "delta": "0a470d9357e93449f68248077b20513934b3cd914bcc0db44343ffb5457b66a5",
+        "records": 18087,
+        "reverted": true
+      }
+    },
+    "mipBlocksByTexture": {
+      "R:248": [
+        4292,
+        1188,
+        349
+      ],
+      "R:246": [
+        2174,
+        606,
+        180
+      ],
+      "R:253": [
+        2016,
+        604,
+        161
+      ],
+      "R:250": [
+        363,
+        102,
+        29
+      ],
+      "R:242": [
+        236,
+        69,
+        19
+      ],
+      "R:252": [
+        266,
+        74,
+        21
+      ],
+      "S2:101": [
+        435,
+        125,
+        34
+      ]
+    }
+  },
+  "field": {
+    "recoveryTests": {
+      "partialRollback": true,
+      "fullRollback": true
+    },
+    "deploymentMatched": true,
+    "restoredMatchesOriginal": true,
+    "companionMatches": true,
+    "backupMatches": true,
+    "screenshots": 6,
+    "changedSaveCount": 2,
+    "unchangedSaveCount": 3
+  }
+}

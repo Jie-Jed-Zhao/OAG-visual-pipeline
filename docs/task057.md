@@ -53,6 +53,6 @@ CP016、Task055、安装 A 五文件各自前后校验一致，HEAD 为 fddfb318
 
 未来先对照材质和剪影。轮廓协调而内部偏硬时只用 056 C。仅肩宽或局部厚度过大时考虑 057 C。若存在两条发顶边界、连续平行侧边、发际与后层方向冲突，再考虑连续重绘。056 初筛的 MH19、MH28、MH33、FH16、FH27、FH36、FH41 仅为优先观察对象，未逐款判定或生产。
 
-参数与路径见 [design](../scripts/task057_design.py)。前两轮草图与源码在 artifacts/task057/draft1、draft2 同名 PNG 和 PY，第三轮修正投影越界、眉梢相切、右侧尖钩与后层斜切。工程顺序为 task057_base、design、render、verify、plates、summary。render 遇已完成组逐项核摘要后跳过。[原始和改绘层](../artifacts/task057/layers/) · [遮罩](../artifacts/task057/masks/) · [核心样本](../artifacts/task057/samples/) · [混搭](../artifacts/task057/mixed/) · [逐件身份与几何](../reports/task057/experiment.json) · [摘要](../reports/task057/summary.json) · [恢复记录](../artifacts/task057/resume.md)。
+参数与路径见 [design](../scripts/task057_design.py)。前两轮草图与源码在 artifacts/task057/draft1、draft2 同名 PNG 和 PY，第三轮修正投影越界、眉梢相切、右侧尖钩与后层斜切。工程顺序为 task057_base、design、render、verify、plates、summary。render 遇已完成组逐项核摘要后跳过。原始和改绘层（仅本地） · 遮罩（仅本地） · 核心样本（仅本地） · 混搭（仅本地） · [逐件身份与几何](../reports/task057/experiment.json) · [摘要](../reports/task057/summary.json) · [恢复记录](../artifacts/task057/resume.md)。
 
 新西兰夏令时 20:45 建档，20:49:24 完成渲染，20:50:06 完成几何核验，20:50:44 完成审阅图，随后目检并复核基线。Gemini 请求、费用、待付与人工阻塞均为零。未正式生产、部署、读档、提交或建立 CP017，未开始 Task058。

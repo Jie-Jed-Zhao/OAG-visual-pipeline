@@ -1,0 +1,85 @@
+{
+ "appearance": [
+  [
+   "S2:1656",
+   "hair"
+  ],
+  [
+   "R:3009",
+   "base"
+  ],
+  [
+   "R:3501",
+   "shade"
+  ],
+  [
+   "R:2826",
+   null
+  ],
+  [
+   "S1:2385",
+   "base"
+  ],
+  [
+   "S1:2101",
+   "shade"
+  ],
+  [
+   "S2:2120",
+   "shade"
+  ],
+  [
+   "S1:2303",
+   null
+  ],
+  [
+   null,
+   "hair"
+  ],
+  [
+   null,
+   null
+  ],
+  [
+   "S2:2035",
+   null
+  ],
+  [
+   "S2:1613",
+   "eye"
+  ],
+  [
+   "S2:1173",
+   null
+  ],
+  [
+   "S2:2278",
+   null
+  ],
+  [
+   "S2:1467",
+   "hair"
+  ],
+  [
+   "S2:1926",
+   null
+  ]
+ ],
+ "primary": "FH13 F02",
+ "art": "PENDING_HUMAN",
+ "runtime": "RUNTIME_NOT_TESTED",
+ "offline": "OFFLINE_VERIFIED",
+ "localDesigns": 4,
+ "reworkPasses": 1,
+ "Gemini": 0,
+ "USD": 0,
+ "files": {
+  "artifacts\\task073\\review\\01-blind.png": "7d2e80d3b4f6c6c01e7e901e86e935103be814828d3bc7521eda01a560c5640a",
+  "artifacts\\task073\\review\\02-study.png": "d0f00ad3e9b7caf4506eae9d0597947bcc424c33345bebcde872fcf07d5efb7c",
+  "artifacts\\task073\\review\\03-saint.png": "2e4635d559cb3c2ca40f425d7b66576514863f60454708fd3cc9e1ff5e035461",
+  "artifacts\\task073\\review\\04-ui.png": "1c5b08f58f5645bcfef9c18cf9240c1b1816f7befdd0ea4ef012be6258467ad5",
+  "artifacts\\task073\\review\\05-small.png": "e1db9a53c6b902a02c4d9e51de91619a2095141cb20adc8c7aec609fe0b811a9",
+  "artifacts\\task073\\review\\06-fit.png": "7954e47d636a2391db1f5fdff99b1667e42a41850a0d5ce9b880e18ed144588a",
+  "artifacts\\task073\\review\\07-detail.png": "194b426a19c810d00e2dcd0be0a6860c7da1d2cf80d99fdc96ccce1bd78b76f7"
+ }
+}

@@ -1,6 +1,6 @@
 # Task045 · Archer v2 与 Mage v1 联合候选
 
-[人工实机复验卡](task045-card.md) · [五文件身份和核验摘要](../reports/task045/summary.json) · [恢复清单](../artifacts/task045/installation/recovery.json)
+[人工实机复验卡](task045-card.md) · [五文件身份和核验摘要](../reports/task045/summary.json) · 恢复清单（仅本地）
 
 任务依据为 M3 / CP013（3abb11f）。Human 与 Mira 对两份单独候选的离线认可来自本次工单。保留旧报告出具时的状态。联合候选仍需现场验收，未启动游戏。未生产新美术、未调用生成服务，费用 0 USD。
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | A 原版 | artifacts/task029/installation/original | eff175045c53 |
 | B CP013 | artifacts/task040/package | 485cb398708a |
-| C Task045 | [独立五文件包](../artifacts/task045/package/) | 18d2077d2f4c |
+| C Task045 | 独立五文件包（仅本地） | 18d2077d2f4c |
 
 以摘要中的完整五项 SHA-256 判断状态。B 和 C 其余四项相同。A 与 C 五项全部不同。实际部署从 A 到 C。C 的逆差分仅用于离线还原 B，现场恢复使用 A 的备份。
 

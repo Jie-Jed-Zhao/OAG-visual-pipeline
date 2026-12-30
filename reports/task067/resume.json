@@ -1,0 +1,21 @@
+{
+  "identity": "be7e4f3ef4bac67b8a2b0b6a7384e9bae32273db4843eac39750a7cb76b6cdf9",
+  "parent": "93b58d3c95cd5f34687f70aa2f564dabe829504761be392974249df972146651",
+  "revision": "r3",
+  "completed": [
+    "MH01",
+    "MH05",
+    "MH06",
+    "MH08",
+    "MH14",
+    "MH38",
+    "FH05",
+    "FH06",
+    "FH07"
+  ],
+  "retained": [],
+  "pending": "Human review only",
+  "log": "[local]",
+  "verify": ".venv/Scripts/python.exe -B scripts/task067_base.py",
+  "exclude": "root package is superseded; r2 art only"
+}

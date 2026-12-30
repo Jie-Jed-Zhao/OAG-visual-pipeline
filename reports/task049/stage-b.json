@@ -1,0 +1,101 @@
+{
+  "task": "049",
+  "stage": "B",
+  "status": "RESTORED — VERIFIED",
+  "checkpoint": "CP014",
+  "head": "d4f1e1cb1da41654f8229f5dd9f4bde62f3751f4",
+  "authorization": "人工完成实机验证并明确授权恢复，操作中无需人工干预",
+  "human": {
+    "overall": "CONDITIONAL PASS",
+    "feedback": "对观察到的视觉效果非常满意",
+    "MB09": "实机正常显示比例可见轻微贴合缝隙，后续必须修正",
+    "retain": [
+      "MB03",
+      "MB04"
+    ],
+    "offlineAccepted": "17/17",
+    "rejected": [],
+    "deferred": [],
+    "coverage": "未提供其他逐项实机结论，未报告项不能推定通过或未观察"
+  },
+  "gameClosedChecks": true,
+  "operation": "artifacts/task049/restore-abf819b32f174ea68d060084cba5eba9",
+  "writerPID": 5912,
+  "readerPID": 32676,
+  "startUTC": "2026-12-23T13:59:10.034998+00:00",
+  "verifiedUTC": "2026-12-23T13:59:46.838168+00:00",
+  "secondsToReadback": 36.803,
+  "before": {
+    "installed": {
+      "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+      "sharedassets2.assets": "4ee969ea8d5ec8cd818e00955ca38f5340b832df54b79fe58e4da6601bfc0007",
+      "sharedassets2.assets.resS": "6807f25c44f288d8ecca06a7cd2da0199d7cec4aa7d298d5a8a62081fd8af042",
+      "sharedassets1.assets.resS": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+      "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+    },
+    "state": "T",
+    "backup": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "companion": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+    "saves": "[local]"
+  },
+  "after": {
+    "installed": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "state": "A",
+    "backup": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "companion": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+    "saves": "[local]"
+  },
+  "order": [
+    "resources.assets.resS",
+    "sharedassets1.assets.resS",
+    "sharedassets2.assets.resS",
+    "sharedassets2.assets",
+    "sharedassets1.assets"
+  ],
+  "events": {
+    "0-done.json": "b5d4ec5bd2ba1ad53a8facfd98950d01a991a3c176deb79b2a25253d1bbfdcad",
+    "0-intent.json": "1598b6ee74569ddc56062b3a4d4dd7db7634ada6ed454aa9b28f8aff381b05f3",
+    "1-done.json": "b6f53b8fc6b4eedaf8bc3f76dc4e3e23dca5319b80f9262823470bc73bedb86e",
+    "1-intent.json": "096fdd84edc494e030144148c37cdd5cec71dc9910c4cb478e8fcef275c39230",
+    "2-done.json": "676fe3419346c06dc1c220b8471849cbccacec30161fe548a93819a50099088c",
+    "2-intent.json": "911085922d0064bffbe5ac243381822b3de1323c1d4a05742641d963d84f7e0a",
+    "3-done.json": "f162ec62d7a45f1670a9f70af51f967ebc1bff0077b95a20705a6494662ab46b",
+    "3-intent.json": "a253945bfee09f6e21419247195ac128126e10d13641766a83fdb44716cdddfc",
+    "4-done.json": "89f873a8a7dfe5201701a732f6e6daf107061a70947322067b9f868776e4f70e",
+    "4-intent.json": "c7287ab3422a67fb50c990281bbedbabf9b3f41c4227f93b0e9fec8b4597649f",
+    "operation.json": "48361e143a7b073426f278a56c66a925b3e5b1bbe0f881881ceb6c23ce18925e",
+    "restore29-04b1b07d6a4e4163accfe13c7373c457.json": "fa9b7184207b0e04423a6a4e355a159a38508e44bad97ec9f2e978fa55b31a78",
+    "restore29-0b8ff0d882234edbb2bd818fd3c0c333.json": "2940928e21324266ae8cfc6eb77b4d797db06f9e05d74f610300f5e9d983b287",
+    "restore29-0c114777bf5846ba98fd510fe2d6aac0.json": "81d724993447ea1f8899e46e86c69aa048655892ee325a02b850f0f76f40d3e3",
+    "restore29-713f125f246c4381b2d6fc37db22ed92.json": "695d6ef4a2d7fa855a09bd9bbdaa913481f10dd22bb34861d28dee4b844223c6",
+    "restore29-e5bcf66d82e847299d0cc3f3695d9023.json": "d28570d46c96cce4b8c96118154facd8389c254b2fa4cd13150868149debe797"
+  },
+  "bound": {
+    "reports/task049/summary.json": "d9b38ddbd7cc764906a3d0655a7cf59101d383f90c7d513d3061423fe2d70236",
+    "artifacts/task049/restore-abf819b32f174ea68d060084cba5eba9/operation.json": "48361e143a7b073426f278a56c66a925b3e5b1bbe0f881881ceb6c23ce18925e",
+    "artifacts/task049/restore-abf819b32f174ea68d060084cba5eba9/readback.json": "f2bafbc4fa177df810d46081893bdbc658519db8234087821e284cce20717e02"
+  },
+  "postGameplaySavesPreserved": true,
+  "changedSinceDeployment": true,
+  "checkpointDecision": "支持后续有条件评审，保留 MB09 必修项",
+  "checkpointCreated": false,
+  "paidUSD": 0
+}

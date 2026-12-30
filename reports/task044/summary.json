@@ -1,0 +1,451 @@
+{
+ "task": "044",
+ "parent": "CP013 3abb11f",
+ "status": "Offline candidate, Human and Mira review pending",
+ "run": "artifacts/task044/v1",
+ "slots": [
+  "R:3001",
+  null,
+  "R:3057",
+  "R:2767"
+ ],
+ "cases": {
+  "autosave": [
+   {
+    "Hair": "S2:7520",
+    "Face": "S2:7473",
+    "HairColor": [
+     0.0,
+     0.7264150977134705,
+     0.6745790839195251,
+     1.0
+    ],
+    "EyeColor": [
+     0.3679245114326477,
+     0.3679245114326477,
+     0.3679245114326477,
+     1.0
+    ],
+    "SkinColor": "MEDIUM",
+    "weapon": null
+   },
+   {
+    "Hair": "S2:7490",
+    "Face": "S2:7477",
+    "HairColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "EyeColor": [
+     0.3679245114326477,
+     0.3679245114326477,
+     0.3679245114326477,
+     1.0
+    ],
+    "SkinColor": "DARK",
+    "weapon": null
+   }
+  ],
+  "slot111": [
+   {
+    "Hair": "S2:7518",
+    "Face": "S2:7469",
+    "HairColor": [
+     0.0,
+     0.7264150977134705,
+     0.6745790839195251,
+     1.0
+    ],
+    "EyeColor": [
+     0.3679245114326477,
+     0.3679245114326477,
+     0.3679245114326477,
+     1.0
+    ],
+    "SkinColor": "MEDIUM",
+    "weapon": null
+   },
+   {
+    "Hair": "S2:7490",
+    "Face": "S2:7473",
+    "HairColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "EyeColor": [
+     0.3679245114326477,
+     0.3679245114326477,
+     0.3679245114326477,
+     1.0
+    ],
+    "SkinColor": "DARK",
+    "weapon": null
+   }
+  ]
+ },
+ "matrix": {
+  "Idle": {
+   "body": 25,
+   "painted": [
+    "R:2462",
+    "R:4207",
+    "R:2426",
+    "R:4746",
+    "R:4569",
+    "R:3852",
+    "R:1606",
+    "R:4383",
+    "R:1795",
+    "R:2323",
+    "R:2162",
+    "R:4685",
+    "R:1737",
+    "R:2002",
+    "R:3792",
+    "R:4663",
+    "R:1707",
+    "R:2279"
+   ],
+   "staff": [
+    "S1:41019"
+   ],
+   "tinted": [
+    "R:2035",
+    "R:2448",
+    "R:4094",
+    "R:4195",
+    "R:2310",
+    "R:1700"
+   ]
+  },
+  "Casting1": {
+   "body": 25,
+   "painted": [
+    "R:2463",
+    "R:2120",
+    "R:2206",
+    "R:3929",
+    "R:4755",
+    "R:1959",
+    "R:1718",
+    "R:2302",
+    "R:2052",
+    "R:2150",
+    "R:4009",
+    "R:3730",
+    "R:2015",
+    "R:2118",
+    "R:2144",
+    "R:1663",
+    "R:2149",
+    "R:1580"
+   ],
+   "staff": [
+    "S1:42372"
+   ],
+   "tinted": [
+    "R:3778",
+    "R:3782",
+    "R:3899",
+    "R:4347",
+    "R:4044",
+    "R:4060"
+   ]
+  },
+  "HostileCasting": {
+   "body": 7,
+   "painted": [
+    "R:2074"
+   ],
+   "staff": [
+    "S1:41307"
+   ],
+   "tinted": [
+    "R:4317",
+    "R:1543",
+    "R:2250",
+    "R:3816"
+   ]
+  },
+  "Strike": {
+   "body": 3,
+   "painted": [
+    "R:4590"
+   ],
+   "staff": [
+    "S1:42862"
+   ],
+   "tinted": [
+    "R:1733",
+    "R:2311"
+   ]
+  },
+  "Hit": {
+   "body": 6,
+   "painted": [
+    "R:2350"
+   ],
+   "staff": [
+    "S1:41782"
+   ],
+   "tinted": [
+    "R:4116",
+    "R:4410",
+    "R:3896",
+    "R:3974"
+   ]
+  }
+ },
+ "comparisons": [
+  {
+   "combo": [
+    34,
+    6
+   ],
+   "backCovered": 40168,
+   "headOverCloth": 6990,
+   "tints": {
+    "base": [
+     232,
+     440,
+     704,
+     1283
+    ],
+    "shade": [
+     232,
+     438,
+     713,
+     1283
+    ],
+    "hair": [
+     278,
+     233,
+     772,
+     879
+    ],
+    "eye": [
+     542,
+     513,
+     682,
+     561
+    ]
+   }
+  },
+  {
+   "combo": [
+    4,
+    10
+   ],
+   "backCovered": 66029,
+   "headOverCloth": 6833,
+   "tints": {
+    "base": [
+     232,
+     367,
+     701,
+     1283
+    ],
+    "shade": [
+     232,
+     388,
+     701,
+     1283
+    ],
+    "hair": [
+     368,
+     274,
+     763,
+     948
+    ],
+    "eye": [
+     540,
+     497,
+     676,
+     561
+    ]
+   }
+  },
+  {
+   "combo": [
+    32,
+    2
+   ],
+   "backCovered": 8490,
+   "headOverCloth": 8899,
+   "tints": {
+    "base": [
+     232,
+     412,
+     704,
+     1283
+    ],
+    "shade": [
+     232,
+     414,
+     707,
+     1283
+    ],
+    "hair": [
+     318,
+     283,
+     781,
+     724
+    ],
+    "eye": [
+     541,
+     500,
+     676,
+     554
+    ]
+   }
+  },
+  {
+   "combo": [
+    4,
+    6
+   ],
+   "backCovered": 66029,
+   "headOverCloth": 6833,
+   "tints": {
+    "base": [
+     232,
+     367,
+     700,
+     1283
+    ],
+    "shade": [
+     232,
+     388,
+     701,
+     1283
+    ],
+    "hair": [
+     368,
+     274,
+     763,
+     948
+    ],
+    "eye": [
+     542,
+     513,
+     682,
+     561
+    ]
+   }
+  }
+ ],
+ "bound": {
+  "survey.json": "52f865ac2ae55b216210020c2fa3104e351044576024538f8f4a476f80020ce1",
+  "pairs.json": "957c157ecf9a05ee351a9223dda7489736afb5c150d73f83f906f9dfd7d8bc7f",
+  "build.json": "78e84f0731df22faf1534756f9b90fed53b252c6b029aef475c912f1c4707aa1",
+  "audit.json": "520ed8f0c48a8c4e4527a89e22a4e466011af7ae048bf6504b265ab07adada64",
+  "review.json": "c25478e43db852213ad80f07fba2dfe053845524384308699558189d54c8754a",
+  "fit.json": "83b4d8405372fb2520579cbfe353aed7bca8ee98c8fc224cfc3ae896d4a2dbaa",
+  "neck.json": "c0537a6c8e76196718d1fa41b45433c3241eaa017b28f585457790bd711236b6"
+ },
+ "images": {
+  "01-A.png": "bf61f41a206a00db7bf5eda8aff752ff98f58cb6819d0fbf1e332db9c6cabe93",
+  "01-B.png": "7f8e7507807df4f41556b918253f8af1b0d5f0d31c51623a1bd38e2355cfffde",
+  "02-A.png": "36c2bf909b42b6ec7a51be18aa34fc618daf65f42954e872c198ea1153941c82",
+  "02-B.png": "307f96f89089daa4c575269a29b16300d3dd65bf9dadef8e23f8697f59c1716f",
+  "03-detail.png": "613a22d4c4534dc938afe0f8c912d54671aebe06c748d8bc350f711d2a859c35",
+  "04-poses.png": "829ccb8dcf91013e1706466c6e8cbeb9c654caddc9e8ad59bd7bffe82f3db2d2",
+  "05-field.png": "c22558002c2c90ba53ae97c9bd13df13d8bafce580f22bb3a9dcf3b344c3053c",
+  "06-ui.png": "ca9cc28f967199ff9f922596e6df7b5d558466662961a4aa985d4c9e082cc71a",
+  "07-fit.png": "f64665e3542655bfa6ebdff4a40196dd023b7d11848f6bb58e6116d38887b4fa",
+  "08-staff.png": "ff551da6acfe29da81939f129d83352f3b2d407ae80e53c26ae89aec67dff50a",
+  "09-lineup.png": "ba2dd6bcfaaaa36d7cfeb2ca9911aca0a8d0d88c766ff9f5df5a9ff1e65f6ec2",
+  "10-neck.png": "cc0f3c4a34c23a4677d0b47726ebcd38179618c8f216c4da9541658e2e5f1764"
+ },
+ "gemini": {
+  "limitUSD": 1.0,
+  "usd": 0,
+  "requests": 0,
+  "records": []
+ },
+ "candidate": {
+  "resources.assets.resS": "2071d5770907f1a17b974c37bc36c974bdd12b46854df2f71543d1525e398cdb",
+  "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+  "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+  "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+  "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349"
+ },
+ "restored": {
+  "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+  "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+  "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+  "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+  "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+ },
+ "changed": [
+  "R:1580",
+  "R:1606",
+  "R:1663",
+  "R:1707",
+  "R:1718",
+  "R:1737",
+  "R:1795",
+  "R:1959",
+  "R:2002",
+  "R:2015",
+  "R:2052",
+  "R:2074",
+  "R:2118",
+  "R:2120",
+  "R:2144",
+  "R:2149",
+  "R:2150",
+  "R:2162",
+  "R:2206",
+  "R:2279",
+  "R:2302",
+  "R:2323",
+  "R:2350",
+  "R:2426",
+  "R:2462",
+  "R:2463",
+  "R:3001",
+  "R:3730",
+  "R:3792",
+  "R:3852",
+  "R:3929",
+  "R:4009",
+  "R:4207",
+  "R:4383",
+  "R:4569",
+  "R:4590",
+  "R:4663",
+  "R:4685",
+  "R:4746",
+  "R:4755"
+ ],
+ "checked": 1757,
+ "protected": 120,
+ "merge": {
+  "mageBlocks": 52120,
+  "archerBlocks": 58899,
+  "byMip": {
+   "0": 38031,
+   "1": 10333,
+   "2": 2862,
+   "3": 729,
+   "4": 165
+  },
+  "overlap": 0,
+  "conflictCount": 0,
+  "sharedTextures": [
+   "R:246",
+   "R:248",
+   "R:249",
+   "R:252",
+   "R:253"
+  ],
+  "simulatedStream": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "reverseViaArcher": true
+ },
+ "savesUnchanged": true
+}

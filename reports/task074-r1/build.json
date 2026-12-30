@@ -1,0 +1,47 @@
+{
+ "files": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "60a303a19786721846a3acbcd3a88274cde97ad4741ab91da48116b0b448a015",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "identity": "995bb2ab86fd9281c6b42cb57d47fad3fb8a2bd31f542289fbd6a6985275e9b8",
+ "mip_block_alpha_skipped": {
+  "R:3656": [
+   [
+    0,
+    5069,
+    360,
+    0
+   ],
+   [
+    1,
+    1364,
+    128,
+    0
+   ],
+   [
+    2,
+    380,
+    50,
+    0
+   ],
+   [
+    3,
+    111,
+    21,
+    0
+   ],
+   [
+    4,
+    37,
+    11,
+    0
+   ]
+  ]
+ },
+ "undo": "d55fc1d8968b5be5533bc5abc575b3cdabfaf332d70894a4fdeb39edbd459355",
+ "count": 6961
+}

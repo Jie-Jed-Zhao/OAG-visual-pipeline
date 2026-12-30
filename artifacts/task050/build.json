@@ -1,0 +1,1262 @@
+{
+ "files": {
+  "sharedassets2.assets": {
+   "before": "4ee969ea8d5ec8cd818e00955ca38f5340b832df54b79fe58e4da6601bfc0007",
+   "candidate": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+   "restored": "4ee969ea8d5ec8cd818e00955ca38f5340b832df54b79fe58e4da6601bfc0007",
+   "undo": "88e81d0e59b79917582da18749d2018471106a946220d9f30df4059a0439c6d4",
+   "ranges": 50
+  },
+  "sharedassets2.assets.resS": {
+   "before": "6807f25c44f288d8ecca06a7cd2da0199d7cec4aa7d298d5a8a62081fd8af042",
+   "candidate": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+   "restored": "6807f25c44f288d8ecca06a7cd2da0199d7cec4aa7d298d5a8a62081fd8af042",
+   "undo": "7edf8ab31fbe69d38a007cf16d25a40b5199895fba3337cd7d4275da79a2dba8",
+   "ranges": 427
+  },
+  "sharedassets1.assets": {
+   "before": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+   "candidate": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+   "restored": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d"
+  },
+  "sharedassets1.assets.resS": {
+   "before": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+   "candidate": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+   "restored": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d"
+  },
+  "resources.assets.resS": {
+   "before": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "candidate": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "restored": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  }
+ },
+ "slots": {
+  "S2:1901": {
+   "before": [
+    577,
+    484,
+    705,
+    519
+   ],
+   "after": [
+    550,
+    461,
+    699,
+    499
+   ],
+   "slot": [
+    8,
+    8,
+    165,
+    54
+   ],
+   "atlas": 7030,
+   "oldVertices": 13,
+   "activeVertices": 4,
+   "outsideOldMesh": 478
+  },
+  "S2:1956": {
+   "before": [
+    535,
+    482,
+    710,
+    644
+   ],
+   "after": [
+    534,
+    460,
+    700,
+    613
+   ],
+   "slot": [
+    8,
+    61,
+    182,
+    222
+   ],
+   "atlas": 7030,
+   "oldVertices": 74,
+   "activeVertices": 4,
+   "outsideOldMesh": 1025
+  },
+  "S2:1763": {
+   "before": [
+    550,
+    483,
+    709,
+    504
+   ],
+   "after": [
+    540,
+    448,
+    697,
+    469
+   ],
+   "slot": [
+    8,
+    8,
+    173,
+    37
+   ],
+   "atlas": 7034,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 503
+  },
+  "S2:1191": {
+   "before": [
+    554,
+    507,
+    701,
+    566
+   ],
+   "after": [
+    544,
+    471,
+    693,
+    534
+   ],
+   "slot": [
+    8,
+    44,
+    165,
+    115
+   ],
+   "atlas": 7034,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 2861
+  },
+  "S2:1805": {
+   "before": [
+    562,
+    513,
+    691,
+    565
+   ],
+   "after": [
+    553,
+    479,
+    690,
+    533
+   ],
+   "slot": [
+    8,
+    122,
+    153,
+    184
+   ],
+   "atlas": 7034,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 2361
+  },
+  "S2:1568": {
+   "before": [
+    542,
+    483,
+    710,
+    642
+   ],
+   "after": [
+    539,
+    448,
+    699,
+    616
+   ],
+   "slot": [
+    8,
+    191,
+    176,
+    367
+   ],
+   "atlas": 7034,
+   "oldVertices": 45,
+   "activeVertices": 4,
+   "outsideOldMesh": 1502
+  },
+  "S2:1616": {
+   "before": [
+    563,
+    516,
+    688,
+    542
+   ],
+   "after": [
+    561,
+    492,
+    682,
+    520
+   ],
+   "slot": [
+    8,
+    374,
+    137,
+    410
+   ],
+   "atlas": 7034,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 234
+  },
+  "S2:1273": {
+   "before": [
+    521,
+    480,
+    712,
+    499
+   ],
+   "after": [
+    519,
+    464,
+    700,
+    492
+   ],
+   "slot": [
+    8,
+    8,
+    197,
+    44
+   ],
+   "atlas": 7036,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 349
+  },
+  "S2:2217": {
+   "before": [
+    550,
+    510,
+    707,
+    531
+   ],
+   "after": [
+    543,
+    492,
+    694,
+    517
+   ],
+   "slot": [
+    8,
+    51,
+    167,
+    84
+   ],
+   "atlas": 7036,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 1156
+  },
+  "S2:1834": {
+   "before": [
+    566,
+    512,
+    697,
+    531
+   ],
+   "after": [
+    563,
+    493,
+    682,
+    517
+   ],
+   "slot": [
+    8,
+    91,
+    135,
+    123
+   ],
+   "atlas": 7036,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 607
+  },
+  "S2:1238": {
+   "before": [
+    517,
+    480,
+    716,
+    632
+   ],
+   "after": [
+    519,
+    464,
+    701,
+    612
+   ],
+   "slot": [
+    8,
+    130,
+    198,
+    286
+   ],
+   "atlas": 7036,
+   "oldVertices": 50,
+   "activeVertices": 4,
+   "outsideOldMesh": 835
+  },
+  "S2:1872": {
+   "before": [
+    563,
+    513,
+    691,
+    525
+   ],
+   "after": [
+    569,
+    495,
+    671,
+    509
+   ],
+   "slot": [
+    8,
+    293,
+    118,
+    315
+   ],
+   "atlas": 7036,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 47
+  },
+  "S2:1865": {
+   "before": [
+    511,
+    465,
+    713,
+    498
+   ],
+   "after": [
+    520,
+    448,
+    700,
+    491
+   ],
+   "slot": [
+    8,
+    8,
+    196,
+    59
+   ],
+   "atlas": 7037,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 401
+  },
+  "S2:1964": {
+   "before": [
+    543,
+    507,
+    708,
+    637
+   ],
+   "after": [
+    540,
+    491,
+    694,
+    522
+   ],
+   "slot": [
+    8,
+    66,
+    170,
+    105
+   ],
+   "atlas": 7037,
+   "oldVertices": 26,
+   "activeVertices": 4,
+   "outsideOldMesh": 1412
+  },
+  "S2:2031": {
+   "before": [
+    561,
+    508,
+    701,
+    537
+   ],
+   "after": [
+    556,
+    491,
+    684,
+    522
+   ],
+   "slot": [
+    8,
+    112,
+    144,
+    151
+   ],
+   "atlas": 7037,
+   "oldVertices": 12,
+   "activeVertices": 4,
+   "outsideOldMesh": 812
+  },
+  "S2:1592": {
+   "before": [
+    506,
+    459,
+    714,
+    633
+   ],
+   "after": [
+    520,
+    447,
+    701,
+    613
+   ],
+   "slot": [
+    8,
+    158,
+    197,
+    332
+   ],
+   "atlas": 7037,
+   "oldVertices": 72,
+   "activeVertices": 4,
+   "outsideOldMesh": 805
+  },
+  "S2:1333": {
+   "before": [
+    557,
+    511,
+    690,
+    529
+   ],
+   "after": [
+    563,
+    494,
+    668,
+    508
+   ],
+   "slot": [
+    8,
+    339,
+    121,
+    361
+   ],
+   "atlas": 7037,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 59
+  },
+  "S2:1759": {
+   "before": [
+    400,
+    374,
+    560,
+    398
+   ],
+   "after": [
+    400,
+    363,
+    541,
+    397
+   ],
+   "slot": [
+    242,
+    8,
+    391,
+    50
+   ],
+   "atlas": 7037,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 213
+  },
+  "S2:1265": {
+   "before": [
+    426,
+    410,
+    552,
+    502
+   ],
+   "after": [
+    414,
+    404,
+    540,
+    431
+   ],
+   "slot": [
+    242,
+    57,
+    376,
+    92
+   ],
+   "atlas": 7037,
+   "oldVertices": 23,
+   "activeVertices": 4,
+   "outsideOldMesh": 519
+  },
+  "S2:1207": {
+   "before": [
+    436,
+    409,
+    548,
+    434
+   ],
+   "after": [
+    424,
+    404,
+    534,
+    431
+   ],
+   "slot": [
+    242,
+    99,
+    360,
+    134
+   ],
+   "atlas": 7037,
+   "oldVertices": 20,
+   "activeVertices": 4,
+   "outsideOldMesh": 513
+  },
+  "S2:2289": {
+   "before": [
+    396,
+    367,
+    561,
+    500
+   ],
+   "after": [
+    399,
+    363,
+    545,
+    491
+   ],
+   "slot": [
+    242,
+    141,
+    396,
+    277
+   ],
+   "atlas": 7037,
+   "oldVertices": 49,
+   "activeVertices": 4,
+   "outsideOldMesh": 464
+  },
+  "S2:2264": {
+   "before": [
+    433,
+    411,
+    541,
+    428
+   ],
+   "after": [
+    430,
+    407,
+    520,
+    419
+   ],
+   "slot": [
+    242,
+    284,
+    340,
+    304
+   ],
+   "atlas": 7037,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 30
+  },
+  "S2:1716": {
+   "before": [
+    429,
+    404,
+    550,
+    428
+   ],
+   "after": [
+    422,
+    389,
+    543,
+    415
+   ],
+   "slot": [
+    2,
+    127,
+    127,
+    157
+   ],
+   "atlas": 7038,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 841
+  },
+  "S2:1948": {
+   "before": [
+    440,
+    403,
+    544,
+    428
+   ],
+   "after": [
+    434,
+    389,
+    535,
+    414
+   ],
+   "slot": [
+    2,
+    160,
+    107,
+    189
+   ],
+   "atlas": 7038,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 465
+  },
+  "S2:1431": {
+   "before": [
+    406,
+    380,
+    560,
+    500
+   ],
+   "after": [
+    414,
+    367,
+    548,
+    486
+   ],
+   "slot": [
+    2,
+    1,
+    140,
+    124
+   ],
+   "atlas": 7038,
+   "oldVertices": 70,
+   "activeVertices": 4,
+   "outsideOldMesh": 488
+  },
+  "S2:2043": {
+   "before": [
+    429,
+    397,
+    555,
+    431
+   ],
+   "after": [
+    422,
+    383,
+    543,
+    417
+   ],
+   "slot": [
+    2,
+    136,
+    127,
+    174
+   ],
+   "atlas": 7039,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 959
+  },
+  "S2:1589": {
+   "before": [
+    440,
+    395,
+    544,
+    429
+   ],
+   "after": [
+    435,
+    385,
+    531,
+    416
+   ],
+   "slot": [
+    2,
+    178,
+    102,
+    213
+   ],
+   "atlas": 7039,
+   "oldVertices": 14,
+   "activeVertices": 4,
+   "outsideOldMesh": 327
+  },
+  "S2:2005": {
+   "before": [
+    412,
+    371,
+    562,
+    503
+   ],
+   "after": [
+    417,
+    361,
+    547,
+    487
+   ],
+   "slot": [
+    2,
+    2,
+    136,
+    132
+   ],
+   "atlas": 7039,
+   "oldVertices": 66,
+   "activeVertices": 4,
+   "outsideOldMesh": 438
+  },
+  "S2:1328": {
+   "before": [
+    547,
+    513,
+    697,
+    553
+   ],
+   "after": [
+    527,
+    504,
+    685,
+    552
+   ],
+   "slot": [
+    8,
+    8,
+    174,
+    64
+   ],
+   "atlas": 7021,
+   "oldVertices": 18,
+   "activeVertices": 4,
+   "outsideOldMesh": 1347
+  },
+  "S2:1234": {
+   "before": [
+    558,
+    515,
+    692,
+    552
+   ],
+   "after": [
+    537,
+    504,
+    675,
+    552
+   ],
+   "slot": [
+    8,
+    71,
+    154,
+    127
+   ],
+   "atlas": 7021,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 1397
+  },
+  "S2:1166": {
+   "before": [
+    509,
+    471,
+    705,
+    631
+   ],
+   "after": [
+    511,
+    467,
+    691,
+    624
+   ],
+   "slot": [
+    8,
+    134,
+    196,
+    299
+   ],
+   "atlas": 7021,
+   "oldVertices": 82,
+   "activeVertices": 4,
+   "outsideOldMesh": 876
+  },
+  "S2:1734": {
+   "before": [
+    553,
+    517,
+    685,
+    536
+   ],
+   "after": [
+    545,
+    510,
+    668,
+    541
+   ],
+   "slot": [
+    8,
+    306,
+    139,
+    345
+   ],
+   "atlas": 7021,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 105
+  },
+  "S2:1375": {
+   "before": [
+    540,
+    473,
+    712,
+    499
+   ],
+   "after": [
+    513,
+    471,
+    689,
+    508
+   ],
+   "slot": [
+    8,
+    8,
+    192,
+    53
+   ],
+   "atlas": 7023,
+   "oldVertices": 13,
+   "activeVertices": 4,
+   "outsideOldMesh": 253
+  },
+  "S2:1975": {
+   "before": [
+    549,
+    524,
+    704,
+    551
+   ],
+   "after": [
+    527,
+    512,
+    685,
+    545
+   ],
+   "slot": [
+    8,
+    60,
+    174,
+    101
+   ],
+   "atlas": 7023,
+   "oldVertices": 18,
+   "activeVertices": 4,
+   "outsideOldMesh": 966
+  },
+  "S2:1728": {
+   "before": [
+    562,
+    523,
+    694,
+    546
+   ],
+   "after": [
+    541,
+    512,
+    674,
+    545
+   ],
+   "slot": [
+    8,
+    108,
+    149,
+    149
+   ],
+   "atlas": 7023,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 884
+  },
+  "S2:2273": {
+   "before": [
+    519,
+    472,
+    715,
+    632
+   ],
+   "after": [
+    513,
+    470,
+    691,
+    623
+   ],
+   "slot": [
+    8,
+    156,
+    194,
+    317
+   ],
+   "atlas": 7023,
+   "oldVertices": 59,
+   "activeVertices": 4,
+   "outsideOldMesh": 909
+  },
+  "S2:2106": {
+   "before": [
+    526,
+    471,
+    710,
+    505
+   ],
+   "after": [
+    511,
+    475,
+    688,
+    506
+   ],
+   "slot": [
+    8,
+    8,
+    193,
+    47
+   ],
+   "atlas": 7035,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 134
+  },
+  "S2:2016": {
+   "before": [
+    543,
+    520,
+    699,
+    550
+   ],
+   "after": [
+    526,
+    515,
+    684,
+    545
+   ],
+   "slot": [
+    8,
+    54,
+    174,
+    92
+   ],
+   "atlas": 7035,
+   "oldVertices": 16,
+   "activeVertices": 4,
+   "outsideOldMesh": 645
+  },
+  "S2:1400": {
+   "before": [
+    558,
+    522,
+    690,
+    549
+   ],
+   "after": [
+    542,
+    515,
+    675,
+    545
+   ],
+   "slot": [
+    8,
+    99,
+    149,
+    137
+   ],
+   "atlas": 7035,
+   "oldVertices": 17,
+   "activeVertices": 4,
+   "outsideOldMesh": 697
+  },
+  "S2:1495": {
+   "before": [
+    522,
+    469,
+    710,
+    636
+   ],
+   "after": [
+    511,
+    474,
+    690,
+    624
+   ],
+   "slot": [
+    8,
+    144,
+    195,
+    302
+   ],
+   "atlas": 7035,
+   "oldVertices": 77,
+   "activeVertices": 4,
+   "outsideOldMesh": 650
+  },
+  "S2:1215": {
+   "before": [
+    554,
+    522,
+    685,
+    541
+   ],
+   "after": [
+    550,
+    518,
+    660,
+    535
+   ],
+   "slot": [
+    8,
+    309,
+    126,
+    334
+   ],
+   "atlas": 7035,
+   "oldVertices": 15,
+   "activeVertices": 4,
+   "outsideOldMesh": 40
+  }
+ },
+ "atlas": {
+  "7030": {
+   "texture": 86,
+   "neighbours": 0,
+   "blocks": [
+    4096,
+    1024,
+    256,
+    64,
+    16,
+    4,
+    1,
+    1,
+    1
+   ]
+  },
+  "7034": {
+   "texture": 132,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7036": {
+   "texture": 87,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7037": {
+   "texture": 82,
+   "neighbours": 0,
+   "blocks": [
+    16384,
+    4096,
+    1024,
+    256,
+    64,
+    16,
+    4,
+    1,
+    1,
+    1
+   ]
+  },
+  "7038": {
+   "texture": 103,
+   "neighbours": 9,
+   "blocks": [
+    1623,
+    392,
+    90,
+    18,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "7039": {
+   "texture": 74,
+   "neighbours": 8,
+   "blocks": [
+    1780,
+    451,
+    111,
+    23,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "7021": {
+   "texture": 83,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7023": {
+   "texture": 130,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "7035": {
+   "texture": 71,
+   "neighbours": 0,
+   "blocks": [
+    8192,
+    2048,
+    512,
+    128,
+    32,
+    8,
+    2,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "stats": {
+  "S2:101": {
+   "targets": [
+    "S2:1855"
+   ],
+   "others": 27,
+   "mips": [
+    {
+     "mip": 0,
+     "blocks": 258,
+     "rgbMAE": [
+      3.745112414467253,
+      3.7060117302052786,
+      3.554985337243402
+     ]
+    },
+    {
+     "mip": 1,
+     "blocks": 55,
+     "rgbMAE": [
+      6.018993352326686,
+      6.1329534662868,
+      6.495726495726496
+     ]
+    },
+    {
+     "mip": 2,
+     "blocks": 19,
+     "rgbMAE": [
+      7.327702702702703,
+      7.793918918918919,
+      8.827702702702704
+     ]
+    },
+    {
+     "mip": 3,
+     "blocks": 6,
+     "rgbMAE": [
+      21.2183908045977,
+      20.862068965517242,
+      24.54022988505747
+     ]
+    },
+    {
+     "mip": 4,
+     "blocks": 2,
+     "rgbMAE": [
+      30.423076923076923,
+      30.0,
+      31.76923076923077
+     ]
+    }
+   ]
+  }
+ },
+ "targets": [
+  "S2:1166",
+  "S2:1191",
+  "S2:1207",
+  "S2:1215",
+  "S2:1234",
+  "S2:1238",
+  "S2:1265",
+  "S2:1273",
+  "S2:1328",
+  "S2:1333",
+  "S2:1375",
+  "S2:1400",
+  "S2:1431",
+  "S2:1495",
+  "S2:1568",
+  "S2:1589",
+  "S2:1592",
+  "S2:1616",
+  "S2:1716",
+  "S2:1728",
+  "S2:1734",
+  "S2:1759",
+  "S2:1763",
+  "S2:1805",
+  "S2:1834",
+  "S2:1855",
+  "S2:1865",
+  "S2:1872",
+  "S2:1901",
+  "S2:1948",
+  "S2:1956",
+  "S2:1964",
+  "S2:1975",
+  "S2:2005",
+  "S2:2016",
+  "S2:2031",
+  "S2:2043",
+  "S2:2106",
+  "S2:2217",
+  "S2:2264",
+  "S2:2273",
+  "S2:2289"
+ ],
+ "allow": "a4056887ded1b242d6ab8a0c2cb9be48aa136f00263b881dadd57bc0e35b91a4"
+}

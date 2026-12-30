@@ -1,0 +1,76 @@
+{
+ "revision": "r2",
+ "parent": {
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+  "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+  "sharedassets1.assets.resS": "2bc884edb7cf88161bdb8d4f3ac725b0909ece5209de29e47ceba7f4a525c60d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "source": "716ea007f2076909ca421a387bc0aac98c6a931b490270ff4052dceef5c5b215",
+ "rects": {
+  "S1:2101": [
+   616,
+   554,
+   653,
+   594
+  ],
+  "S1:2303": [
+   617,
+   555,
+   652,
+   593
+  ]
+ },
+ "texture": "S1:59",
+ "mips": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "records": {
+  "S1:2101": {
+   "file": "S1",
+   "name": "Portrait_Female_Face_ShadeColor",
+   "texture": 59,
+   "atlas": 43872,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -75,
+    -600
+   ],
+   "bbox": [
+    441,
+    483,
+    701,
+    678
+   ]
+  },
+  "S1:2303": {
+   "file": "S1",
+   "name": "Portrait_Female_Face_Outline",
+   "texture": 59,
+   "atlas": 43872,
+   "size": [
+    1300,
+    1300
+   ],
+   "translation": [
+    -417,
+    -215
+   ],
+   "bbox": [
+    439,
+    363,
+    706,
+    679
+   ]
+  }
+ },
+ "first": "41d43c03c9873b74b3d1acde2ef8c386f9a7d17a6a1e20e93573870810fc5af5"
+}

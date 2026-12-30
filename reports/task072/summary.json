@@ -1,0 +1,73 @@
+{
+ "objects": 85927,
+ "scriptMapped": 14548,
+ "classes": 27,
+ "roots": 54,
+ "sex": {
+  "M": {
+   "static": 63,
+   "patterns": {
+    "s0": 10,
+    "s0123": 3,
+    "s023": 13,
+    "s01": 1
+   },
+   "body": 1085
+  },
+  "F": {
+   "static": 71,
+   "patterns": {
+    "s0": 6,
+    "s023": 17,
+    "s0123": 3,
+    "s02": 1
+   },
+   "body": 1198
+  }
+ },
+ "buckets": {
+  "head": 3,
+  "body": 2283,
+  "weapon": 13,
+  "support": 9
+ },
+ "renderers": 3871,
+ "skinned": 1330,
+ "tint": 642,
+ "equipment": {
+  "BaseWeapon": 89,
+  "BaseArmor": 67,
+  "BaseAccessoir": 112,
+  "BaseEquipmentTemplate": 2
+ },
+ "icons": 237,
+ "weaponNetworks": 74,
+ "weaponKits": 75,
+ "weaponParts": 162,
+ "sharedWeaponParts": 22,
+ "changedParts": [
+  "S2:1390",
+  "S2:1484",
+  "S2:1774"
+ ],
+ "sharedTextures": 25,
+ "textures": 25,
+ "bodyRepeats": 10,
+ "changed": 159,
+ "pixelChecks": 2672,
+ "streamChecks": 241,
+ "remaining": {
+  "units": 50,
+  "front": 7,
+  "body": 2076,
+  "tint": 594,
+  "points": 57.5
+ },
+ "validations": [
+  "CP017 and original SHA256",
+  "DB array and historical class rows, roots, managers, groups, requirements, trainers",
+  "disjoint buckets, unique static and body assignments",
+  "mesh masked mip0 or unchanged stream",
+  "article body change sets vs 030 032 043 044, companion vs 064"
+ ]
+}

@@ -4,8 +4,8 @@
 
 ## 审阅顺序
 
-1. [交付清单](../reports/task086/r01-publish.jsonl) 的 `reviewed` 提供源码、输入文件标识、报告摘要和预期九件摘要。`created → staged → renamed → PACKAGE_READY` 记录了从 `__WORK_VOLUME__\OAG-Private.task086-r01\` 到最终目录的交付。核对目录 ID、逐件 ID 与 SHA-256、`reopened=9`、`independent=true`。最终目录只有 Install.exe、Uninstall.exe、README-ZH.txt 和 T 子目录的六件。说明文件使用带 BOM 的 UTF-8 与 CRLF。
-2. [正式版静态验证](../reports/task086/r01-release.jsonl) 可逐条检查命令、构建输入、二进制哈希、PE 导入和内嵌资源。[全尺寸验收](../reports/task086/r01-full.jsonl)、[故障验收](../reports/task086/r01-small.jsonl) 和 [控制台验收](../reports/task086/r01-ui02.jsonl) 只运行隔离版。
+1. 交付清单（仅本地） 的 `reviewed` 提供源码、输入文件标识、报告摘要和预期九件摘要。`created → staged → renamed → PACKAGE_READY` 记录了从 `__WORK_VOLUME__\OAG-Private.task086-r01\` 到最终目录的交付。核对目录 ID、逐件 ID 与 SHA-256、`reopened=9`、`independent=true`。最终目录只有 Install.exe、Uninstall.exe、README-ZH.txt 和 T 子目录的六件。说明文件使用带 BOM 的 UTF-8 与 CRLF。
+2. 正式版静态验证（仅本地） 可逐条检查命令、构建输入、二进制哈希、PE 导入和内嵌资源。全尺寸验收（仅本地）、故障验收（仅本地） 和 控制台验收（仅本地） 只运行隔离版。
 3. [用户说明源](../scripts/task086/README-ZH.txt) 对应交付根目录的 README-ZH.txt。审阅通过后由 Human 另行实装验收。未取得成功提示时不要启动游戏，保留现场及日志。未创建 CP020。
 
 | 项目 | SHA-256 |
@@ -65,7 +65,7 @@ git --no-optional-locks rev-parse HEAD
 
 [用例](../scripts/task086/cases.py) 对每个端点独立计算 SHA-256 和总摘要，备份与首份标识一致，哨兵不变，无遗留暂存，日志结清。全量首次反馈用时 0.047–0.125 秒。小样实测并发、外来混合、缺失与损坏备份、第 3 件交换后进程退出及归属恢复。模拟游戏运行、游戏盘与备份盘分别不足、子进程失败。读回失败时父进程返回 17，不提前写 END。重试不重换文件。直接子模式成功和失败均零输出、无日志变化、无等待。
 
-常规测试用管道保留输出并在提示后才送入回车。额外的 [ConPTY 检查](../scripts/task086/consolecase.py) 在首次尝试中继承了驱动的重定向句柄，捕获超时，见 [最初记录](../reports/task086/r01-ui.jsonl)。仅修正驱动，创建伪控制台子进程时临时清空驱动自身的标准句柄槽并立即恢复。复测看到中文拒绝、日志说明与关闭提示，保持等待后回车退出 12，整棵小样树不变。未在真实资源管理器中双击，未测真实 Steam 状态、路径权限、跨卷写入或物理断电。
+常规测试用管道保留输出并在提示后才送入回车。额外的 [ConPTY 检查](../scripts/task086/consolecase.py) 在首次尝试中继承了驱动的重定向句柄，捕获超时，见 最初记录（仅本地）。仅修正驱动，创建伪控制台子进程时临时清空驱动自身的标准句柄槽并立即恢复。复测看到中文拒绝、日志说明与关闭提示，保持等待后回车退出 12，整棵小样树不变。未在真实资源管理器中双击，未测真实 Steam 状态、路径权限、跨卷写入或物理断电。
 
 ## 交接与中断处置
 

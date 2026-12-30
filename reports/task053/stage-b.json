@@ -1,0 +1,120 @@
+{
+  "task": "053",
+  "stage": "B",
+  "status": "RESTORED_VERIFIED",
+  "checkpoint": "CP015",
+  "head": "c72c136809cefcd3947ee0e6ba6d3e817eba803f",
+  "humanInterventionsDuringRestore": 0,
+  "humanValidationAndAuthorization": 1,
+  "paidUSD": 0,
+  "gameClosedChecksPassed": true,
+  "revision": "Task052 r2 T53",
+  "before": {
+    "installed": {
+      "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+      "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+      "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+      "sharedassets1.assets.resS": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+      "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+    },
+    "state": "T",
+    "backup": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "companion": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+    "saves": "[local]"
+  },
+  "after": {
+    "installed": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "state": "A",
+    "backup": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "companion": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+    "saves": "[local]"
+  },
+  "writerPID": 12928,
+  "readerPID": 21184,
+  "operationUTC": "2026-12-24T02:32:42.263904+00:00",
+  "readbackUTC": "2026-12-24T02:33:16.993853+00:00",
+  "elapsedSeconds": 34.729949,
+  "savesChangedSinceDeployment": true,
+  "postGameplaySavesPreserved": true,
+  "verifiedReplacements": 5,
+  "events": {
+    "0-done.json": "abc7ca6562258b48afca75cff1365031f6c3a90713d969d1eb7d1793982bb6a0",
+    "0-intent.json": "f30e6fb72307ac450eb1098d1d35c35f627f13c261cb235ef2e665fc48107b51",
+    "1-done.json": "05a0ae19f7a5ac3d003a70776e7c54db1c20312e94d12d14acc89e6729da94fd",
+    "1-intent.json": "18ae117e4250b080af7ed51c9e4d5988a15820d6cb7756e000ca03af451a14fb",
+    "2-done.json": "6e7c8904ce76fae3470848818c573037df1ce97ae1e2cf28f644494fd2a9f81d",
+    "2-intent.json": "f2dcd53f49bc0944a4a70484e3eae9473791f73d64ec90ba2e62e786a6c49308",
+    "3-done.json": "df93d6527a96f85ee143475be561363c53a4799faafb42d1984dc4c3408feb42",
+    "3-intent.json": "37fa9bd7f65c8f17a1f24c734f8dabf304a8a6af5657b2cd5375192554ba4306",
+    "4-done.json": "f531602f2a0ce060c01ae7fe9d3be32f22734b342070896412a6f3ceceb2507a",
+    "4-intent.json": "70a1cf40d2369ed1b40a763d2df841341de84b6eb3ac8a7c25bfa5f6dd8620ac",
+    "operation.json": "262ece48d89fc16b35f709dc6a6320f72a9c0195781fb613cfe1e5e0c81b9c91",
+    "restore29-169e6dd0a0a34c8b82539d923a3c1558.json": "52b12f7a63445abb30b9f55df1f1c846886ccdec902293ecc14e58fd56e87fb4",
+    "restore29-6806ec81108949b9ab0c75e31c920a47.json": "e7eea04f9e1acad678acddb213bcc8248fcc6eb3bb563da8f08fb1b3cbe9509d",
+    "restore29-757361080d0f424ca83639b2a14150c4.json": "5be9891e10c2b26bffa76957d6297fa67e46398c302eb01b7e2e514de08073c3",
+    "restore29-774ef3c9a17a4a0a988b966ef46881e4.json": "45289f31adada58f06d3cccd21a8bc0fa9cbd889159ce9a2ef49335d8c8f692a",
+    "restore29-b6420e35f1cf489f90fc466331e54390.json": "9e79808cf9f0d94779ef553548212400e4e47c056bb9171db758c11e0d4bcfc7"
+  },
+  "run": "artifacts/task053/restore-f61b565d3cb64a6ca4f9c5fdd600adc2",
+  "bound": {
+    "reports/task053/summary.json": "ac7879e63770cc6f29f851a3be57681d7e260bb9fcde3301d50e68df81cbb9f6",
+    "artifacts/task053/recovery.json": "978ef988a741e481dad2e6bb34627088816b5f3b804a76ec577756d4b679b8aa",
+    "artifacts/task053/restore-f61b565d3cb64a6ca4f9c5fdd600adc2/operation.json": "262ece48d89fc16b35f709dc6a6320f72a9c0195781fb613cfe1e5e0c81b9c91",
+    "artifacts/task053/restore-f61b565d3cb64a6ca4f9c5fdd600adc2/readback.json": "0d523b16955ff070aca29ab98ddfe50dea2a501e0af86874ab86ce22b86d390b",
+    "reports/task050/mapping.json": "0a948085abe4f7d7fa4a49a0b51ee9221cb0ef692276b2c7ae45251ee4f2a691"
+  },
+  "human": {
+    "overall": "CONDITIONAL PASS",
+    "closed": {
+      "女性共享鼻": "浅、中、深肤色通过，鼻部协调，鼻尖白色高光问题已解决，已观察的女性表情脸满意",
+      "MB09": "胡须贴合通过，远颊缝隙已解决"
+    },
+    "accepted": [
+      "FF13",
+      "FF14",
+      "战斗表现",
+      "其他已观察外观"
+    ],
+    "rejected": [],
+    "deferred": [
+      "MF13",
+      "MF14"
+    ],
+    "finding": "男性眼部与脸型轻微但明显不协调，需调查及修正。眼位、眼形仅为假说，原因未定。",
+    "notObserved": "未观察组合不判定，未提供逐项覆盖清单"
+  },
+  "constraints": {
+    "sharedStaticSpritesS2": {
+      "F13": [
+        1716,
+        1948,
+        1431
+      ],
+      "F14": [
+        2043,
+        1589,
+        2005
+      ]
+    },
+    "preserve": "保留特殊表情、睫毛、痣、竖瞳等原有辨识特征，保护已通过的女性表现"
+  },
+  "checkpointDecision": "可供后续决策，建议暂缓无条件冻结，未创建 CP016"
+}

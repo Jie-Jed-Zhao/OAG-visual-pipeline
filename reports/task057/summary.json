@@ -1,0 +1,61 @@
+{
+ "状态": "待人工选择结构",
+ "正式基线": "CP016",
+ "对照": {
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "1c1fad687addf0cb1d46cdf8982dcd0b1adeddff7a0ba39bb7c11c23e3a6e629",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "fa25c81bde191089573b402f988b621b110b175cb955a7ec9495b39fec9c6c76",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "人工材质决定": "Task056 C，保留新增 RGB 差值的 40%",
+ "条件": {
+  "A": "055 序列化",
+  "B": "056 C 原轮廓",
+  "C": "保守重画后发",
+  "D": "连续发顶与收肩",
+  "E": "独立分缝及侧束重绘"
+ },
+ "内部建议": {
+  "MH03": "D",
+  "MH04": "E"
+ },
+ "验证": "30 核心，18 混搭，40 图层。两组对照逐像素匹配 056 A/C。原包、安装和历史摘要前后通过。",
+ "限制": "D/E 的前发、投影及反光需适配静态网格。无重编码与实机结论。",
+ "Gemini美元": 0,
+ "待付": 0,
+ "人工阻塞": 0,
+ "SHA256": {
+  "scripts/task057_base.py": "243560e4448a1514fa6dc2112d56a16981836cb0b4606108af328277b6d295f6",
+  "scripts/task057_design.py": "0a0c01c18ed41f8eb68a8d5449ec5c77f5a55d0c4521d006deea712ec2d32558",
+  "scripts/task057_plates.py": "9b3baa823a1acc0caae71a18724e67ed68c8d4fe7cb43cf4409429b59ee6d390",
+  "scripts/task057_render.py": "23fc35d512ffdd1a4063911dc22aebf0d0053b9f8204f87d8bd76916683e3a13",
+  "scripts/task057_summary.py": "cea66d67b2e371317f3757d628a2b648939197d8f802b956265183138985dda5",
+  "scripts/task057_verify.py": "4487e2bfd92c7ed0988ae6820d5a66ceeb0ecbe3cf8a3ac49fa078440ffaf4a0",
+  "reports/task057/experiment.json": "80927968f4e1e8dc48f45c735f4175d2c7ee60131bd251038f78fc30b8f368b3",
+  "reports/task057/baseline.json": "b730cffd3d9bbedfa4d264aedb5a43c844a5ea3a6f5c0ecdf662f8f595891121",
+  "artifacts/task057/review/01.png": "e13521b5f726acd6f908907e3f3b282d53b7876c2e917e15512582ceedb0b05a",
+  "artifacts/task057/review/02.png": "6461ad15f3bcb22afa792785f0ece1971869c5e1ade84a0f13cc2da074c57530",
+  "artifacts/task057/review/03.png": "1373ed7c1ad8e1e2162bacd11a722d33b35d4c4210ba2238c59f22027970fe03",
+  "artifacts/task057/review/04.png": "bc1bddc52c59638791abd3b90942a613ef620c4fe04854bc88e9aa567f6e06fe",
+  "artifacts/task057/review/05.png": "bb97f98a2afe8480f915de357b17db81828b69833015686fba9c92ef569adf28",
+  "artifacts/task057/review/06.png": "b8eda05b2624b0ca739cc7d7bebdda0e1bcf3f8a3cdccff169ae56246af8ca0e",
+  "artifacts/task057/masks/MH03-A.png": "f907988023cb073402998ff843733579134e58c83d255464cc971acc100363a8",
+  "artifacts/task057/masks/MH03-B.png": "f907988023cb073402998ff843733579134e58c83d255464cc971acc100363a8",
+  "artifacts/task057/masks/MH03-C.png": "f8ffdc1dd6712e36af4e6d025b753c017c807a6c84237cacd189893ea59fb477",
+  "artifacts/task057/masks/MH03-D.png": "88db6f9703495c0b8239e8cd9a142f28baee28b589b9fb23bcb628cf24fc5b86",
+  "artifacts/task057/masks/MH03-E.png": "802df5d2e7cc9f454a02a361d0959e6319e36473b7238534eff2f85b4c032e58",
+  "artifacts/task057/masks/MH04-A.png": "d459fec105f9715a199db3f0c29474803b03c056c8af56fd87cf26b5ca806eb9",
+  "artifacts/task057/masks/MH04-B.png": "d459fec105f9715a199db3f0c29474803b03c056c8af56fd87cf26b5ca806eb9",
+  "artifacts/task057/masks/MH04-C.png": "ff9ba98bb0b44ab810dd1ae5911754dcc7b20666270d691c2f78215c11be35c4",
+  "artifacts/task057/masks/MH04-D.png": "f91af3c4c0cc71543709803dedf33ef95d2b79f72327c04d1f6d2aec64702925",
+  "artifacts/task057/masks/MH04-E.png": "734db4ada852eb84497264c031a69e82d6c24fd2e47c38af62bf384c39babcbd",
+  "artifacts/task057/draft1.png": "7b7de41dbc9fea422a21f14db95242cbbf3ef1203176d10d397114c36f79db27",
+  "artifacts/task057/draft1.py": "74c004a6d849a306e20197a76b63bd28b8f75a042038733f9a9129ca814b8d80",
+  "artifacts/task057/draft2.png": "96a63f7c760d2b2583b3a376b821eba86f753068d563a99f9533fb3c8d849da5",
+  "artifacts/task057/draft2.py": "a3950a3a24e7cb8ed3d4fe85df429fb57e8c5e38c2a8ca46c68e9be02aa88a50",
+  "artifacts/task057/draft3.png": "4d2041c8950450b68be7733484bcd7b61d21e2e0ceffc970f4fe1473f6496dbe",
+  "artifacts/task057/diagnosis.png": "136705fc4a251e1e701f58cd5a0f5c85ba34199630caf406d7cd2847d66371c9",
+  "artifacts/task057/grid.png": "fd78d7833a61149a3c5c436146bbca556a478108cf7722b5a2f712876ce5e820"
+ }
+}

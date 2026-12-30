@@ -1,0 +1,131 @@
+{
+ "alphaWeightedMeanRGBShift": [
+  0.0391,
+  -0.0445,
+  0.2965
+ ],
+ "background": "#495f77",
+ "checkedPanels": 19,
+ "circleCrop": [
+  234,
+  194,
+  646,
+  606
+ ],
+ "dailyCrop": [
+  102,
+  190,
+  702,
+  1024
+ ],
+ "difference": "max(abs(RGB_B - RGB_BC3)) after background compositing, x4 clamped to 255",
+ "edgeBackgrounds": [
+  [
+   45,
+   55,
+   69
+  ],
+  [
+   235,
+   229,
+   212
+  ]
+ ],
+ "edgeCrops": [
+  [
+   409,
+   262,
+   653,
+   562
+  ],
+  [
+   118,
+   748,
+   362,
+   1024
+  ]
+ ],
+ "errorCrops": [
+  [
+   294,
+   340,
+   614,
+   540
+  ],
+  [
+   290,
+   620,
+   610,
+   820
+  ],
+  [
+   260,
+   824,
+   580,
+   1024
+  ]
+ ],
+ "faceCrop": [
+  270,
+  213,
+  612,
+  570
+ ],
+ "identity": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+ "index": "81db0d10e3be55659c99c7725a2a03d956766becf80c7d9274f23ae5fb313ba4",
+ "labelPixelsMatch": true,
+ "labels": {
+  "circle": [
+   "CP018",
+   "080 / B",
+   "081 / BC3"
+  ],
+  "compression": [
+   "080 / B",
+   "081 / BC3",
+   "Max |RGB| x4"
+  ],
+  "daily": [
+   "CP018",
+   "080 / B",
+   "081 / BC3"
+  ],
+  "edges": [
+   "B / Dark",
+   "BC3 / Dark",
+   "B / Light",
+   "BC3 / Light"
+  ],
+  "faces": [
+   "CP018",
+   "080 / B",
+   "081 / BC3"
+  ],
+  "history": [
+   "079 / A",
+   "080 / B",
+   "081 / BC3"
+  ]
+ },
+ "linkHashes": {
+  "circle.png": "d3dc3fa1f53a0da13d8b0589f88ba347dbeb45b41813b1aacbe6b73218282026",
+  "compression.png": "f22025ee8d463ba66b093e6ba0d81850a2969e58615f19c566f244e64e351223",
+  "daily.png": "2252bce6ec0c5a29fca831c486fa0578a3d06065248cefe2878c24894ac1fb62",
+  "edges.png": "cd32dc1453815157408246e1ad5ce238eaae2f04cc8659031182b83d2ad8560f",
+  "faces.png": "3c50e68fc192e3fee2f4e0b306c85d2ed7c64a66f19c9cb0c1c75143cf89b221",
+  "history.png": "201a97073684e3203ce28874d27725d6173a346d045ba659c6217044b5da8ada",
+  "mips.png": "fc88bcbc8babbd41e9c45d4cfd5b36c9f6ecfc62e3068637c3b90858bb3c760b",
+  "reloaded.png": "af934cae14ed3a866998b0c934e602c31e5b8010e6a54727c6feec7d2e763552"
+ },
+ "lumaShift": -0.0021,
+ "pageCheck": "HTMLParser, all local PNGs decoded, no browser or game",
+ "resize": "LANCZOS",
+ "sourcePixelsMatch": true,
+ "sources": {
+  "artifacts/task079/selected.png": "7e919d7f2c7a66aed10aafa1437eeec03eceba59f87aa4743fee0ccb94aa97ea",
+  "artifacts/task080/B.png": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+  "artifacts/task081/review/mips.png": "fc88bcbc8babbd41e9c45d4cfd5b36c9f6ecfc62e3068637c3b90858bb3c760b",
+  "artifacts/task081/review/reloaded.png": "af934cae14ed3a866998b0c934e602c31e5b8010e6a54727c6feec7d2e763552",
+  "artifacts/task081/source.png": "75815ab54484dabb851e49374be25654b57f882d87cb9d6463bc2537f0720fda"
+ }
+}

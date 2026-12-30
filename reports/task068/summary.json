@@ -1,0 +1,141 @@
+{
+ "parent": {
+  "sharedassets2.assets.resS": "6374e79114b70e09eef4f696f6bdafd80112af2910ace92837cc3ff49afe4a41",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "parentIdentity": "be7e4f3ef4bac67b8a2b0b6a7384e9bae32273db4843eac39750a7cb76b6cdf9",
+ "identitySHA256": "c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6",
+ "candidate": {
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+ },
+ "fullPackage": {
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+ },
+ "package": "artifacts/task068/package",
+ "revision": "068",
+ "official": "CP016",
+ "targets": {
+  "MH18": {
+   "status": "corrected",
+   "reason": "Lower spiked root with shallow ear arch",
+   "sprites": [
+    "S2:2055"
+   ]
+  },
+  "MH24": {
+   "status": "corrected",
+   "reason": "Fit swept temple around upper ear",
+   "sprites": [
+    "S2:1655"
+   ]
+  },
+  "FH01": {
+   "status": "corrected",
+   "reason": "Bridge triangular gap above ear",
+   "sprites": [
+    "S2:1488"
+   ]
+  },
+  "MH07": {
+   "status": "corrected",
+   "reason": "Continue shaded hair root around ear rim",
+   "sprites": [
+    "S2:2117"
+   ]
+  }
+ },
+ "totals": {
+  "MH": "27/27",
+  "FH": "29/29",
+  "MF": "14/14",
+  "FF": "14/14",
+  "MB": "14/14",
+  "general": "98/98",
+  "hair": "56/56"
+ },
+ "fingerprints": 2693,
+ "actual": [
+  "S2:1488",
+  "S2:1655",
+  "S2:2055",
+  "S2:2117"
+ ],
+ "mesh": [],
+ "battle": 340,
+ "changedBattle": [],
+ "reverse": [
+  "067r3",
+  "065",
+  "064",
+  "063",
+  "062",
+  "059",
+  "058r3",
+  "055",
+  "CP016"
+ ],
+ "companionRestored": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+ "regression": 18,
+ "protected": true,
+ "humanAccepted": false,
+ "gameVerified": false,
+ "deployed": false,
+ "review": {
+  "artifacts/task068/review/01.png": "280710bed5c3026123469521a2093a8429b3a7cbd189608893d305e3cf742189",
+  "artifacts/task068/review/02.png": "108e487581b612ac3b5864eea5644fa3ec86026a9232b73a70eb1249784e65c2",
+  "artifacts/task068/review/03.png": "5dab408493c3e56d8d98134ddf56225e78b54d25b3c39dcfee121c235206c058",
+  "artifacts/task068/review/04.png": "4599446e2dcec671b267457f959fc76ce2c9c5f00da87452ae35c0eff6188004",
+  "artifacts/task068/review/05.png": "eec9fba89241957fb944b15d8fac9222baf5a1360064078528a22817329926fc"
+ },
+ "time": "2026-12-26T09:53:04.681234+00:00",
+ "SHA256": {
+  "scripts/task068_art.py": "4aa6f717ee64a9f0c705cae5ff457cebcbfe855e92fe5ca7b7744464e0a11902",
+  "scripts/task068_audit.py": "aafb0d675c86ebfea32d377d02add84094c1fdb189962cad1a5ce8d1150a0b60",
+  "scripts/task068_base.py": "5d51e627159546009ce38b33afe3e3c59221e0b91a3299c3a521abd4d801a17a",
+  "scripts/task068_build.py": "fe93a6c055480e8583575fc2cb929a70c2c40d9e03a9cd32a1dc5805ca2c7def",
+  "scripts/task068_finish.py": "4bba452a80fcc28a7ee8c4f196005a6c8819c7d3dd8938abbc75a91419bcb305",
+  "scripts/task068_mips.py": "6d6f02613e5c2d0508a66152ad22ea9a6a07adcf3bf3fdfd98eb2eb8f89f7ed9",
+  "scripts/task068_plan.py": "54061305d46bfe075de0560d6a0dc5d360b3ae63dbef28b238b5715eac2769b6",
+  "scripts/task068_probe.py": "1c5f9fa4ad2db273cffe5f6169dbbedb9e32ec58290bd95f7b932b33650ff28b",
+  "scripts/task068_recovery.py": "7b6c88a47ca33d26940c6db9a493e279cd779caf0cda53b97b66e1ac7ef092aa",
+  "scripts/task068_review.py": "6710f29d3cbf0af8c2431e7400522bdf6495d94c706843c20028fd071b5c501d",
+  "scripts/task068_test.py": "339e0919cd760053865602ab376698e57586f4e77f7382f473deb7c8bfec5920",
+  "artifacts/task068/allow.json": "4789e38ba2ad86e7055625900fa6b6d33e42534a3e147c9ddb336ca69dfa5687",
+  "artifacts/task068/audit.json": "212eefb075f5d1aafc09f0ecf5bf51ea36e62d112731e2941579c5fb66cbfa6f",
+  "artifacts/task068/build.json": "f79857f29c6ba18fb1e7a11aafc08bb8feb94d8c183dd822f6d5808c6ba67ee8",
+  "artifacts/task068/recovery.json": "af5d29bb0a263c2d6c821466a8e4dfdf5cc1c2274801828c936993c21f286184",
+  "artifacts/task068/sharedassets2.assets.resS.undo": "21e85aa8a6fba6882288310b63e9bce33f266ab5d2f7458711d0fc0573cbad26",
+  "artifacts/task068/sharedassets2.assets.undo": "aca503def43dc086a5aaa5c3d6f86bcbbc2aa6a80007ddea4a81bce2b376fceb",
+  "artifacts/task068/native/S2_1488.png": "d11188341d882e62bc54e09ebbeb5650db588d661df89d0c9b7b4604a53012e1",
+  "artifacts/task068/native/S2_1655.png": "3ee9401f7dfcc2560fdc6a29a40d4557912ead9448fff3a43a461f932e50902a",
+  "artifacts/task068/native/S2_2055.png": "a4262aeb5214ef1760e742534d3ce341fe4b7764427739774a2c281d39afe950",
+  "artifacts/task068/native/S2_2117.png": "edfe400ee0f0505ed7f83d603a2ced66c3d92041708d11ae874a37b9159baa8b",
+  "artifacts/task068/review/01.png": "280710bed5c3026123469521a2093a8429b3a7cbd189608893d305e3cf742189",
+  "artifacts/task068/review/02.png": "108e487581b612ac3b5864eea5644fa3ec86026a9232b73a70eb1249784e65c2",
+  "artifacts/task068/review/03.png": "5dab408493c3e56d8d98134ddf56225e78b54d25b3c39dcfee121c235206c058",
+  "artifacts/task068/review/04.png": "4599446e2dcec671b267457f959fc76ce2c9c5f00da87452ae35c0eff6188004",
+  "artifacts/task068/review/05.png": "eec9fba89241957fb944b15d8fac9222baf5a1360064078528a22817329926fc",
+  "reports/task068/after.json": "01d583dff608783134980cc32efeb6aa6eae5823427d13526e06c525edd62fae",
+  "reports/task068/before.json": "0b6f705876113a3b52f74cd2cda3545a91388ae544390c5737711692f8f83521",
+  "reports/task068/coverage.json": "dfe64fde14e2c08bd15aff8165f43046a6b164a2dba8ec4c767bfcc418202513",
+  "reports/task068/fit.json": "89fd547bb19f4c8ba96223e6488fd34a08fbce147c925bc055128af923844d87",
+  "reports/task068/mips.json": "5f873488cc6a2f8bc23fc4caf9c8e98cb4d1bb85d6795a468e48e5ec487217c2",
+  "reports/task068/review.json": "28a5f50a70d8cbf46e9d33aedf0d520cb2444f649c4418daa34cf47156ecf618",
+  "reports/task068/regression.txt": "4c1a28ec84293c2878096b75c2a75afc71ef1a477c21e0d90b195e8ef7725c99",
+  "reports/task067/summary.json": "9a9079d39f5b86ffb4c488b1ebab98adb3bce657062d4707c16b5809eeef6005"
+ }
+}

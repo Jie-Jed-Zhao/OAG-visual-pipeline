@@ -1,0 +1,123 @@
+{
+  "task": "Task081",
+  "head": "3b1787b7365a70cb5a320069c6beac8d20441baa",
+  "baseline": "CP018",
+  "parentPath": "artifacts/task076/package",
+  "parent": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+  "selected": "artifacts/task080/B.png",
+  "selectedSHA256": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+  "candidatePath": "artifacts/task081/package",
+  "candidate": "dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff",
+  "inputs": {
+    "AGENTS.md": "92786f2b717906fc103bb86820471dd3e1166e7178d8eda26e67dfe6dcc2d63f",
+    "docs/current-state.md": "cbcc6289d17307bbca4d69bc38d8bac01802ac694d830720946f3cdfa083a78a",
+    "docs/checkpoint-018.md": "9efb85d2490ac773a9f7defdf817cc38e5ad40cb071f81c49bcae04f540a49bd",
+    "docs/task079.md": "bd88e8457f1de795a58ffa1aa7d9d35a6466822904f6de9e1e8ae75c1173af5d",
+    "docs/task080.md": "d4a2f714da6ef0f16901eb475f899bbe823d7d044198fec1fb5db80ba6a594b3",
+    "reports/checkpoint018/evidence.json": "409827e0da7ffb2768fa9539a4664167f1681d77607f58d6bddca4ba0ae11701",
+    "reports/task078/assembly.json": "921f6af27dd1a0785e08128a712e76a0b1780d9ef0b7bb8b1512f6260ba3d147",
+    "reports/task078/coverage.json": "5a289be882b494e4ef46a98110fadf7ed88392fc47ab402667ba16465c3db870",
+    "reports/task078/inventory.json": "b5e10cd6a5f09c7f8f45119ba6ae169d3884bacf33ac5b825442f7f080df3b54",
+    "artifacts/task078/review/img/pose_9040.png": "86823d0d3fac96fcf46c52c7979244b5cc785d7dc674ffa0988b5e31e369b34b",
+    "reports/task079/preflight.json": "23f651caaefdc890cd3fff45995a0def28b08ba4629fd78502ac6799d000a6b5",
+    "reports/task079/verification.json": "eb293f367a75e81c728c8c69fb423c255606a5047c385af08673278e7687f0a0",
+    "reports/task079/resume.json": "84836103d25d688dcb50ad1373762e0ca257937f9e14c34bce0dc0a8fc034350",
+    "reports/task079/review.json": "7d633c54ff4fcf2e478612b6bc68cdc85b21dc6d1cdde6b3192fa2e8ecce299b",
+    "scripts/task079_package.py": "77a9fdb37dc238b0bd590fe414bded6d9cd159951e52ba4bb8df3d0880f8df0c",
+    "scripts/task079_verify.py": "0697864515d65c19cbed7e0cedb4a72fe93aa9422fca5a262ce843943458c585",
+    "scripts/task079_review.py": "dc149c2bf05a8e94bccd3a3f7759aefc1a1daac8150e7e0534d70728ae9418f1",
+    "scripts/task080_review.py": "602d3c55f702c9e1b6c4f52a352ae90c5ba6a84144879f034ea15d88240c48ae",
+    "reports/task080/resume.json": "df0d68548aa344e82de9ca2fdc076f4f5849fbe0a998e17f66570f5377e241a8",
+    "artifacts/task080/B.png": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+    "artifacts/task076/package/resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts/task076/package/resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+    "artifacts/task076/package/sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts/task076/package/sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+    "artifacts/task076/package/sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts/task076/package/sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+    "artifacts/task079/selected.png": "7e919d7f2c7a66aed10aafa1437eeec03eceba59f87aa4743fee0ccb94aa97ea"
+  },
+  "outputs": {
+    "artifacts/task081/source.png": "75815ab54484dabb851e49374be25654b57f882d87cb9d6463bc2537f0720fda",
+    "reports/task081/preflight.json": "23f651caaefdc890cd3fff45995a0def28b08ba4629fd78502ac6799d000a6b5",
+    "reports/task081/input.json": "89dd92dc674538416bf24cd62f425d943c47cfaa7673877ef24fd17278e386ae",
+    "scripts/task081_package.py": "c66cdaf9313693ace171012e17d590ea540222c7247237b14c8e33a85651dc6a",
+    "scripts/task081_status.py": "3055aafd15bace5c265d76d641c853ea77c09f2a9d092eb2339b0be8c8775f8a",
+    "reports/task081/build.json": "8d14e28cc048e38ab2b2b13aa71f563057af27e6c4801df4a93e35e5e39abe31",
+    "reports/task081/allowlist.json": "f0c97768fb6675e40c409489212388d42b91312cd6101d2df1ec7f2d54722109",
+    "artifacts/task081/undo.zlib": "fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec",
+    "artifacts/task081/package/resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+    "artifacts/task081/package/resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+    "artifacts/task081/package/sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+    "artifacts/task081/package/sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+    "artifacts/task081/package/sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+    "artifacts/task081/package/sharedassets2.assets.resS": "b37d919db0cc0c4631760f8674a51ad4722fe93105aa15a543756d999e23320b",
+    "reports/task081/verification.json": "ab7ced4c01d054e05efc5f9af11033eb0ec02efada4403918eeb14c9d6d6cfbd",
+    "artifacts/task081/review/mips.png": "fc88bcbc8babbd41e9c45d4cfd5b36c9f6ecfc62e3068637c3b90858bb3c760b",
+    "artifacts/task081/review/reloaded.png": "af934cae14ed3a866998b0c934e602c31e5b8010e6a54727c6feec7d2e763552",
+    "scripts/task081_verify.py": "580ebc5b0313797860ee4e75f379eb458dffc7b69e5342f98e627d2bcc37dc5e",
+    "reports/task081/review.json": "56babb8ceaa95d05a53556131ea1750c9b525110137c10ed30d188d972662fb3",
+    "artifacts/task081/review/daily.png": "2252bce6ec0c5a29fca831c486fa0578a3d06065248cefe2878c24894ac1fb62",
+    "artifacts/task081/review/faces.png": "3c50e68fc192e3fee2f4e0b306c85d2ed7c64a66f19c9cb0c1c75143cf89b221",
+    "artifacts/task081/review/circle.png": "d3dc3fa1f53a0da13d8b0589f88ba347dbeb45b41813b1aacbe6b73218282026",
+    "artifacts/task081/review/history.png": "201a97073684e3203ce28874d27725d6173a346d045ba659c6217044b5da8ada",
+    "artifacts/task081/review/compression.png": "f22025ee8d463ba66b093e6ba0d81850a2969e58615f19c566f244e64e351223",
+    "artifacts/task081/review/edges.png": "cd32dc1453815157408246e1ad5ce238eaae2f04cc8659031182b83d2ad8560f",
+    "artifacts/task081/review/index.html": "81db0d10e3be55659c99c7725a2a03d956766becf80c7d9274f23ae5fb313ba4",
+    "scripts/task081_review.py": "caf1d4d6a0a78a6ef38d6d2fa58aea7d574f78f6a5ccb6a32e5ffaaeba72501f",
+    "scripts/task081_handoff.py": "10640b1d5c7e987bd2d88b4db5df0a0eb80b0bd443fb2a8e665384cab069f821",
+    "docs/task081.md": "00f9ae301f95df290c3b0f612d75eabddb743d1d405782934fd3d56491ccb7e3"
+  },
+  "completed": [
+    "preflight",
+    "build",
+    "verified",
+    "review",
+    "finish"
+  ],
+  "remaining": [],
+  "validation": "OFFLINE_VERIFIED",
+  "statuses": [
+    "HUMAN_B_SELECTED",
+    "PACKAGED_ART_REVIEW_PENDING",
+    "NOT_DEPLOYED",
+    "RUNTIME_NOT_TESTED"
+  ],
+  "principle": {
+    "path": "docs/task081.md",
+    "title": "后续固定角色绘制原则",
+    "recorded": true
+  },
+  "startUTC": "2026-12-27T10:57:41+00:00",
+  "timesUTC": {
+    "preflight": "2026-12-27T11:00:27.267845+00:00",
+    "build": "2026-12-27T11:00:53.571455+00:00",
+    "verified": "2026-12-27T11:01:48.812463+00:00",
+    "review": "2026-12-27T11:02:01.095399+00:00",
+    "finish": "2026-12-27T11:03:35.540694+00:00"
+  },
+  "elapsedSeconds": 355,
+  "check": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_status.py check",
+  "commands": {
+    "preflight": [
+      ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_status.py preflight"
+    ],
+    "build": [
+      ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_status.py build"
+    ],
+    "verified": [
+      ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_verify.py",
+      ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_status.py verified"
+    ],
+    "review": [
+      ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_status.py review"
+    ],
+    "finish": [
+      ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task081_status.py finish"
+    ]
+  },
+  "next": [],
+  "resume": "在工程根先只读核验再从首个未完成步骤续跑。如果独立验证已完成且 verification.json 存在，核对身份后只登记 verified。遇未知输出或哈希不符停止受影响写入。审图后核对文档再登记 finish。交接后停止。",
+  "reuse": "保持 CP018 为唯一父包。复用 Task079 的几何和颜色块算法，禁止复用其块地址或恢复记录。独立进程重读候选。",
+  "externalCost": 0
+}

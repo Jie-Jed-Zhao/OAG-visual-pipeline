@@ -1,6 +1,6 @@
 # REPORT ← Codex @Task082
 
-[集中审图入口](../artifacts/task082/review/index.html) · [包内回读总览](../artifacts/task082/review/overview.png) · [唯一六文件候选包](../artifacts/task082/package/)
+[集中审图入口](../artifacts/task082/review/index.md) · [包内回读总览](../artifacts/task082/review/overview.png) · 唯一六文件候选包（仅本地）
 
 整体 SHA-256　`2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e`
 
@@ -46,7 +46,7 @@
 
 ### 写入和独立回读
 
-[写前白名单](../reports/task082/allowlist.json)逐图列出选稿摘要、流区间、逐级投影、块绝对地址和预计差异。五组互斥且避开 06。[合包记录](../reports/task082/build.json)与[新进程磁盘验证](../reports/task082/verification.json)一致。只有 `sharedassets2.assets.resS` 改变，合计 **140,700 块，1,059,073 个实际不同字节**。每块仅允许 `[起点+8, 起点+16)` 内的颜色数据变化，独立确认均命中可见投影且 Alpha 加权平方误差下降。全部 Alpha、纯透明块、白名单外字节、文件长度、序列化对象和偏移不变。无越界例外。
+写前白名单（仅本地）逐图列出选稿摘要、流区间、逐级投影、块绝对地址和预计差异。五组互斥且避开 06。[合包记录](../reports/task082/build.json)与[新进程磁盘验证](../reports/task082/verification.json)一致。只有 `sharedassets2.assets.resS` 改变，合计 **140,700 块，1,059,073 个实际不同字节**。每块仅允许 `[起点+8, 起点+16)` 内的颜色数据变化，独立确认均命中可见投影且 Alpha 加权平方误差下降。全部 Alpha、纯透明块、白名单外字节、文件长度、序列化对象和偏移不变。无越界例外。
 
 每格为实际变化块数 / 字节数，相对 Task081。
 
@@ -78,10 +78,10 @@
 | `sharedassets2.assets` | `432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d` |
 | `sharedassets2.assets.resS` | `61659825b78c45cc3940a963aaf3d7021aa269a0b727a8b76c12342f1dbc5518` |
 
-[本轮逆差分](../artifacts/task082/undo.zlib)共 1,487,447 字节，SHA-256 为 `586a8429396a6bf3244a75fed0e7c75226360544d7f688e48b86a6b148249e41`。zlib 解压后每条按小端 `<I8s8s>` 存升序块起点、原颜色和新颜色。回退前逐条核对位置和当前值。
+本轮逆差分（仅本地）共 1,487,447 字节，SHA-256 为 `586a8429396a6bf3244a75fed0e7c75226360544d7f688e48b86a6b148249e41`。zlib 解压后每条按小端 `<I8s8s>` 存升序块起点、原颜色和新颜色。回退前逐条核对位置和当前值。
 
 1. 内存回退 140,700 条到 Task081，六件逐字节和逐件哈希一致，整体 `dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff`。
-2. 接用已核验的 [Task081 逆差分](../artifacts/task081/undo.zlib)回退 24,057 条到 Task076 / CP018，六件逐字节和逐件哈希一致，整体 `1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444`。
+2. 接用已核验的 Task081 逆差分（仅本地）回退 24,057 条到 Task076 / CP018，六件逐字节和逐件哈希一致，整体 `1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444`。
 
 两次恢复均未写回磁盘。三包复核一致。详细逐件摘要见验证记录的 `recovery`。
 

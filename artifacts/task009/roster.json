@@ -1,0 +1,20 @@
+{
+  "source": "Human supplied three screenshots in Task 009 chat: progress header and two dormitory list views; original image bytes not archived locally",
+  "progress": {"visible_label": "111", "game_day": 23, "playtime": "02:44:31", "visible_location": "苟簧 / 公会据点", "location_transcription_status": "decorative location name not relied on for identity"},
+  "population_count": 8,
+  "capacity": 25,
+  "coverage": "UI shows 8/25; list views cover eight distinct named rows, with row 6 overlapping",
+  "eligibility": "All eight current guild members included; no known exclusion. Per-character custom portrait availability is not proven by dormitory screenshots and will be checked for selected samples; unknown availability is not grounds for exclusion.",
+  "exclusions": [],
+  "order": "top to bottom in supplied dormitory list; overlap deduplicated",
+  "members": [
+    {"id": "C01", "name": "布拉诺克", "level_visible": 4},
+    {"id": "C02", "name": "内莉娜", "level_visible": 5},
+    {"id": "C03", "name": "扎莉娅", "level_visible": 4},
+    {"id": "C04", "name": "乌尔里克", "level_visible": 3},
+    {"id": "C05", "name": "艾莉安娜", "level_visible": 2},
+    {"id": "C06", "name": "佩雷格林", "level_visible": 4},
+    {"id": "C07", "name": "伊拉拉", "level_visible": 1},
+    {"id": "C08", "name": "奥拉", "level_visible": 4}
+  ]
+}

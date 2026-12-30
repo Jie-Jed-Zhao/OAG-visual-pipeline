@@ -1,6 +1,6 @@
 # Task058 · 首批发型修订与结构整合
 
-2026-12-24 · M3-3 · **仅选用 [r3 五文件](../artifacts/task058/r3/package/)**。2026-12-25 人工通过 r3 离线成品、MH03 C、MH04 E 与校准冷白。保留两款差异和全部既有成果。见[验收记录](../reports/task058/acceptance.json)及[新会话交接](task058-handoff.md)。原摘要状态为交付时记录。首包和 r2 原样保留，不用于后续生产。正式基线 CP016，HEAD 为 fddfb318183a0ac4dcbad9d7975c30fa378f8c66。直接父包是 artifacts/task055/package。完整 SHA-256 见[交付摘要](../reports/task058/summary.json)。r3 的 sharedassets1.assets.resS 为 `a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f`。
+2026-12-24 · M3-3 · **仅选用 r3 五文件（仅本地）**。2026-12-25 人工通过 r3 离线成品、MH03 C、MH04 E 与校准冷白。保留两款差异和全部既有成果。见[验收记录](../reports/task058/acceptance.json)及[新会话交接](task058-handoff.md)。原摘要状态为交付时记录。首包和 r2 原样保留，不用于后续生产。正式基线 CP016，HEAD 为 fddfb318183a0ac4dcbad9d7975c30fa378f8c66。直接父包是 artifacts/task055/package。完整 SHA-256 见交付摘要（仅本地）。r3 的 sharedassets1.assets.resS 为 `a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f`。
 
 ## 人工审阅
 
@@ -38,7 +38,7 @@
 2. r2 放大检查发现发顶少量红蓝色偏。r3 对高误差 BC3 块试用亮暗端点和四级调色板，仅加权平方误差降低时替换颜色半块。880 次调色优化。三张结构填色层按 alpha 大于 64 且红超过蓝 20 或蓝超过红 65 筛查，异常像素由 362 降至 32。此为诊断阈值。r2 与 r3 的 BC3 alpha 字节完全相同。
 3. [构建](../artifacts/task058/r3/build.json)改变两条纹理流和 sharedassets2.assets。5 张纹理 mip 0–4 共 75799 个变化块，元数据 4 个对象。材质层只写颜色半块。[mip 回读](../artifacts/task058/r3/mips.json)逐级核对 16 个非目标条目及外扩一像素区域，未见污染。mip 5 起字节与父包一致。
 4. [独立审核](../artifacts/task058/r3/audit.json)将最终 2612 个解码指纹与已核定的 055 和 CP016 历史指纹比较。相对 055 仅 11 个静态项变化，2601 个一致。相对 CP016 累计 28 项，其中 23 静态、5 个沿用的战斗项。340 个战斗控制相对 055 均未变。五官、女性共享鼻、胡须、身体、装备及其余发型均在保护范围。MH06、MH09、FH01、FH06、FH09、FH29 拼装完全一致。
-5. [恢复链](../artifacts/task058/r3/recovery.json)按各版 build 清单核对 undo 摘要、范围、顺序和长度，在内存逆差分 r3 → 055 → CP016，两级各 5/5。安装 A、原版备份和历史绑定前后复核一致。隔离测试 test_task042 与 test_task046 共 18 项通过，11.964 秒。
+5. 恢复链（仅本地）按各版 build 清单核对 undo 摘要、范围、顺序和长度，在内存逆差分 r3 → 055 → CP016，两级各 5/5。安装 A、原版备份和历史绑定前后复核一致。隔离测试 test_task042 与 test_task046 共 18 项通过，11.964 秒。
 
 **CAVEAT**　超远距 mip 保持旧布局，移动条目在该尺度可能淡出或采到旧内容。未验证运行时采样、动画及实机显示。未修改安装、访问存档、部署、提交或建检查点。
 

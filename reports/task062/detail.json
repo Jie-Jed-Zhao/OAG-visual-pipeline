@@ -1,0 +1,226 @@
+{
+ "candidate": {
+  "sharedassets2.assets.resS": "5dcad6b5c808bbc3e9970d726c103ade5a6a1de66b1cb17f68609e05958543f9",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "indirect": {
+  "S2:7518": [
+   [
+    "S2:7780",
+    "Character",
+    "TestTwoHander",
+    928
+   ]
+  ],
+  "S2:7491": [
+   [
+    "S2:7825",
+    "Character",
+    "RecruitMage",
+    620
+   ]
+  ],
+  "S2:7499": [
+   [
+    "S2:7826",
+    "Character",
+    "RecruitPriest",
+    748
+   ]
+  ],
+  "S2:7488": [
+   [
+    "S2:7827",
+    "Character",
+    "RecruitShieldbearer",
+    640
+   ]
+  ],
+  "S2:7525": [
+   [
+    "S2:7836",
+    "Character",
+    "TestShield",
+    732
+   ]
+  ],
+  "S2:7493": [
+   [
+    "S2:7837",
+    "Character",
+    "TestRogue",
+    748
+   ]
+  ]
+ },
+ "alignment": {
+  "FH01": {
+   "pixels": 2915,
+   "outside": 0,
+   "peak": 176
+  },
+  "FH02": {
+   "pixels": 2552,
+   "outside": 0,
+   "peak": 154
+  },
+  "MH02": {
+   "pixels": 2527,
+   "outside": 0,
+   "peak": 150
+  },
+  "FH16": {
+   "pixels": 2016,
+   "outside": 0,
+   "peak": 168
+  },
+  "FH21": {
+   "pixels": 1422,
+   "outside": 0,
+   "peak": 165
+  },
+  "FH27": {
+   "pixels": 835,
+   "outside": 0,
+   "peak": 134
+  },
+  "MH10": {
+   "pixels": 1399,
+   "outside": 0,
+   "peak": 173
+  },
+  "FH09": {
+   "pixels": 1214,
+   "outside": 0,
+   "peak": 136
+  },
+  "MH09": {
+   "pixels": 1194,
+   "outside": 0,
+   "peak": 136
+  },
+  "FH08": {
+   "pixels": 1568,
+   "outside": 0,
+   "peak": 137
+  },
+  "MH06": {
+   "pixels": 1869,
+   "outside": 0,
+   "peak": 159
+  },
+  "FH06": {
+   "pixels": 1811,
+   "outside": 0,
+   "peak": 160
+  },
+  "FH13": {
+   "pixels": 472,
+   "outside": 0,
+   "peak": 122
+  },
+  "FH17": {
+   "pixels": 1261,
+   "outside": 0,
+   "peak": 166
+  },
+  "FH36": {
+   "pixels": 1067,
+   "outside": 0,
+   "peak": 152
+  },
+  "MH19": {
+   "pixels": 649,
+   "outside": 0,
+   "peak": 127
+  },
+  "MH14": {
+   "pixels": 505,
+   "outside": 0,
+   "peak": 115
+  },
+  "FH11": {
+   "pixels": 1465,
+   "outside": 0,
+   "peak": 139
+  },
+  "FH22": {
+   "pixels": 969,
+   "outside": 0,
+   "peak": 101
+  },
+  "FH05": {
+   "pixels": 2957,
+   "outside": 0,
+   "peak": 137
+  },
+  "MH05": {
+   "pixels": 2978,
+   "outside": 0,
+   "peak": 137
+  },
+  "FH07": {
+   "pixels": 1544,
+   "outside": 0,
+   "peak": 136
+  },
+  "MH07": {
+   "pixels": 1535,
+   "outside": 0,
+   "peak": 134
+  },
+  "FH35": {
+   "pixels": 844,
+   "outside": 0,
+   "peak": 124
+  },
+  "MH28": {
+   "pixels": 477,
+   "outside": 0,
+   "peak": 128
+  },
+  "FH30": {
+   "pixels": 431,
+   "outside": 0,
+   "peak": 77
+  }
+ },
+ "localChecks": {
+  "FH17": {
+   "reference": "060 E",
+   "mae": 0.2730078421452062
+  },
+  "MH14": {
+   "reference": "060 C",
+   "mae": 0.5129720853858785
+  },
+  "MH06": {
+   "baseline": 726,
+   "reference": 1061,
+   "actual": 1061
+  },
+  "MH39": {
+   "baseline": 521,
+   "reference": 683,
+   "actual": 683
+  },
+  "FH08": {
+   "baseline": 1130,
+   "reference": 1812,
+   "actual": 1812
+  },
+  "FH13": {
+   "baseline": 371,
+   "reference": 1539,
+   "actual": 1534
+  },
+  "FH41": {
+   "baseline": 1573,
+   "reference": 3039,
+   "actual": 3022
+  }
+ }
+}

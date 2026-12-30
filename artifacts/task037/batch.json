@@ -1,0 +1,67 @@
+{
+  "batch": {
+    "MH": [
+      1,
+      12,
+      24,
+      29
+    ],
+    "FH": [
+      4,
+      15,
+      26,
+      32
+    ],
+    "MF": [
+      3,
+      5,
+      6
+    ],
+    "FF": [
+      2,
+      8,
+      10
+    ],
+    "MB": [
+      2,
+      4,
+      9
+    ]
+  },
+  "cp012": {
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+    "sharedassets2.assets": "8f01cdb42f177a3a890caf54dd8770c1851058eb9e57d100136359d29706f37f",
+    "sharedassets2.assets.resS": "6f272bb9d3c689f50c69fb26a370f57e9a40834bfb9fe4df808988168cf12fc3",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "retained": [
+    "MH1",
+    "MH12",
+    "MH24",
+    "MH29",
+    "FH15",
+    "FH26",
+    "FF8",
+    "MB2",
+    "MB9"
+  ],
+  "revised": [
+    "FH4",
+    "FH32",
+    "MF3",
+    "MF5",
+    "MF6",
+    "FF2",
+    "FF10",
+    "MB4"
+  ],
+  "candidate": {
+    "sharedassets2.assets": "f764cdeb5739b239a64a1b215d7f887be3cdc15658e30fcee55b52ca8000e6b7",
+    "sharedassets2.assets.resS": "d6c3b6e399080ee15c3ec6bc2c84336065b21cefac3ca19250f0666cac7d4474",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "review": "15 recommended, B04 conditional, FH04 known issue"
+}

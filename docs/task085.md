@@ -6,7 +6,7 @@
 
 ## 复核入口
 
-- [源码与构建器](../scripts/task085/run.py) · [全尺寸记录](../reports/task085/r04-full.jsonl) · [故障记录](../reports/task085/r04-small.jsonl)。JSONL 依事件顺序落盘。`start` 记源码摘要，`command` 记完整命令行、退出码及输出尾部，`binary` 记相对路径、SHA-256、架构与直接导入。
+- [源码与构建器](../scripts/task085/run.py) · 全尺寸记录（仅本地） · 故障记录（仅本地）。JSONL 依事件顺序落盘。`start` 记源码摘要，`command` 记完整命令行、退出码及输出尾部，`binary` 记相对路径、SHA-256、架构与直接导入。
 - 工作双入口位于 `artifacts/task085/r04/全量 测试/工具 包/{Install.exe,Uninstall.exe}`。同级 `T/` 是唯一全量测试载荷。测试根还包含 `steamapps/`、`recovery/{A/,journal.bin}`、`logs/`、`binding.txt` 与无关工作目录。生成的头文件和中间产物在 `artifacts/task085/r04/build-full/`。
 - `artifacts/task085/r04/小样 测试/` 是专门制造故障的证据树。最后人为截去日志的最后一个字节，保留 3T+3A、未消耗暂存和拒绝现场。此树禁止续跑。r03 小样也以同类故障结束。
 - 原有 `AGENTS.md` 修改及其他工单的未跟踪内容均保留。项目查询只用 `git --no-optional-locks`。本票未提交。私有构建目录有自己的忽略文件。
@@ -22,7 +22,7 @@ HEAD 为 CP019 `6e4481f0d74635638265f34dcdb8cf472c88c1f9`。依据 [冻结说明
 
 每套 2,125,724,436 字节。六个文件名排序后，取小写 SHA-256 映射的紧凑 JSON，再取 SHA-256。两套逐件均异。构建前检查 12 个文件 ID 互异、无重解析点和硬链接、路径严格解析、读前读后标识稳定。绑定清单由实读并验证过的映射生成。更换立绘时重审新生产包和输入常量，重新生成清单和入口。算法无需了解 Unity 资源结构。跨版本迁移未实现。
 
-本机默认 MSVC 14.40 目录缺少完整桌面头文件和配套库。使用 Visual Studio 已安装的 `__TOOLS_VOLUME__\Program Files\Microsoft Visual Studio\2022\Community\SDK\ScopeCppSDK\vc15`，其中 cl 19.12.25835、link 14.12.25835。验证了 VC 标准库头、SDK 的 Windows.h、bcrypt.h、UCRT 头、x64 CRT 和 Win32 库。[探针](../scripts/task085/probe.cpp) 实际编译、链接、运行、打开并关闭 SHA-256 服务。r01 人工探针通过。r02 构建器在读取大写环境键前失败，详见 [失败记录](../reports/task085/r02-probe.jsonl)。修正为进程局部 `SYSTEMROOT` 后 [r03 探针](../reports/task085/r03-probe.jsonl) 通过。r04 两种配置均重新跑探针。
+本机默认 MSVC 14.40 目录缺少完整桌面头文件和配套库。使用 Visual Studio 已安装的 `__TOOLS_VOLUME__\Program Files\Microsoft Visual Studio\2022\Community\SDK\ScopeCppSDK\vc15`，其中 cl 19.12.25835、link 14.12.25835。验证了 VC 标准库头、SDK 的 Windows.h、bcrypt.h、UCRT 头、x64 CRT 和 Win32 库。[探针](../scripts/task085/probe.cpp) 实际编译、链接、运行、打开并关闭 SHA-256 服务。r01 人工探针通过。r02 构建器在读取大写环境键前失败，详见 失败记录（仅本地）。修正为进程局部 `SYSTEMROOT` 后 r03 探针（仅本地） 通过。r04 两种配置均重新跑探针。
 
 ## 隔离构建方法
 

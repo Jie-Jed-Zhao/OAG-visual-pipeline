@@ -1,7 +1,7 @@
 # REPORT ← Codex @Task081
 
-- [审图入口 · CP018 原版、Task080 B 稿、Task081 包内回读](../artifacts/task081/review/index.html)
-- [唯一候选包](../artifacts/task081/package/)　`artifacts/task081/package/`
+- [审图入口 · CP018 原版、Task080 B 稿、Task081 包内回读](../artifacts/task081/review/index.md)
+- 唯一候选包（仅本地）　`artifacts/task081/package/`
 - 六文件整体 SHA-256　`dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff`
 
 | 项目 | 状态 |
@@ -20,7 +20,7 @@ Human 选定的唯一画稿 [Task080 B.png](../artifacts/task080/B.png) 的 SHA-
 
 ## 写入与保护
 
-[预检](../reports/task081/preflight.json) · [写入前白名单](../reports/task081/allowlist.json) · [候选六件摘要](../reports/task081/build.json) · [独立验证](../reports/task081/verification.json)
+[预检](../reports/task081/preflight.json) · 写入前白名单（仅本地） · [候选六件摘要](../reports/task081/build.json) · [独立验证](../reports/task081/verification.json)
 
 从父包重读 `S2:9040 → S2:10724 → S2:1562 → S2:400`，另有 `S2:8024` 引用包装对象。S2 为 sharedassets2.assets。无图集，唯一 Sprite 使用者为 `S2:1562`。799 条目标流引用中仅 `S2:400` 占用 `[245274848,246672976)`。`S2:2288 +164` 的 400 是顶点数。实际网格 115 顶点、113 三角形，UV 变换 `[100,512,100,512]`，枢轴 `(0.5,0.5)`。PNG 翻转至 Unity 底部起算的纹理坐标后编码。
 
@@ -40,7 +40,7 @@ Human 选定的唯一画稿 [Task080 B.png](../artifacts/task080/B.png) 的 SHA-
 
 独立进程直接从磁盘回读。其余五件逐字节一致，六件长度、序列化对象、引用、网格、UV、枢轴、格式、尺寸和偏移未变。全部 11 级 Alpha、纯透明块和白名单外字节不变。沿用 Task079 的 135 项保护指纹，范围未缩减，全部匹配。覆盖其他专像、NPC `R:19888 → R:3124`、剧情图、战斗部件、P0/P1 代表项和 Task064 女性法师 B 的 `R:3001`。其他冻结内容由白名单外全包字节比对保护。
 
-[逆差分](../artifacts/task081/undo.zlib) 共 248,755 字节，SHA-256 为 `fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec`。解压后按小端 `<I8s8s>` 记录绝对块地址、父包旧色和候选新色。逐条核实新值，在内存回填旧值后，六件逐字节及各自摘要、整体摘要均直接恢复为 CP018。再次核对磁盘父包、候选和 B.png，身份不变。未另存恢复包。
+逆差分（仅本地） 共 248,755 字节，SHA-256 为 `fd5cf2687c9d871b93c9498beb03d973ac668f7553f01fcae2a84333b737b9ec`。解压后按小端 `<I8s8s>` 记录绝对块地址、父包旧色和候选新色。逐条核实新值，在内存回填旧值后，六件逐字节及各自摘要、整体摘要均直接恢复为 CP018。再次核对磁盘父包、候选和 B.png，身份不变。未另存恢复包。
 
 ## 包内观感与限制
 

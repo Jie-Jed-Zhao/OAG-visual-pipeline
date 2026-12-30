@@ -1,0 +1,78 @@
+{
+ "files": {
+  "sharedassets1.assets.resS": {
+   "before": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "candidate": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+   "restored": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "undo": "8c8d28ead5b0effb0409f2ac4b04118d67dcac7032f46f1448d650299e243e53",
+   "ranges": 17469
+  },
+  "sharedassets1.assets": {
+   "before": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "candidate": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+   "restored": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "undo": "112887b0b475f1b8616be7b1f601158ada4857734a6666deb9ad12bab43cd583",
+   "ranges": 3
+  },
+  "sharedassets2.assets": {
+   "before": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+   "candidate": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+   "restored": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d"
+  },
+  "resources.assets.resS": {
+   "before": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+   "candidate": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+   "restored": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+  },
+  "sharedassets2.assets.resS": {
+   "before": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+   "candidate": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+   "restored": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4"
+  },
+  "resources.assets": {
+   "before": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+   "candidate": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+   "restored": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+  }
+ },
+ "textures": {
+  "S1:59": [
+   {
+    "refined": 10,
+    "offset": 105120384,
+    "rgb": 0,
+    "bc3": 12978,
+    "alphaMAE": 0.025695323944091797
+   },
+   {
+    "refined": 10,
+    "offset": 107217536,
+    "rgb": 0,
+    "bc3": 3330,
+    "alphaMAE": 0.17601585388183594
+   },
+   {
+    "refined": 6,
+    "offset": 107741824,
+    "rgb": 0,
+    "bc3": 859,
+    "alphaMAE": 0.25794219970703125
+   },
+   {
+    "refined": 3,
+    "offset": 107872896,
+    "rgb": 0,
+    "bc3": 232,
+    "alphaMAE": 0.36578369140625
+   },
+   {
+    "refined": 0,
+    "offset": 107905664,
+    "rgb": 0,
+    "bc3": 70,
+    "alphaMAE": 0.6942138671875
+   }
+  ]
+ },
+ "allow": "ffd376a63a9fb72afce30688ce16186f1776b51b76103ca47da595de29501e22"
+}

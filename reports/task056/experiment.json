@@ -1,0 +1,1748 @@
+{
+ "对照": {
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "1c1fad687addf0cb1d46cdf8982dcd0b1adeddff7a0ba39bb7c11c23e3a6e629",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "fa25c81bde191089573b402f988b621b110b175cb955a7ec9495b39fec9c6c76",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "设置": {
+  "tints": {
+   "W": [
+    255,
+    255,
+    255
+   ],
+   "K": [
+    61,
+    48,
+    77
+   ],
+   "G": [
+    251,
+    221,
+    154
+   ]
+  },
+  "palette": {
+   "base": [
+    253,
+    228,
+    221,
+    255
+   ],
+   "shade": [
+    241,
+    178,
+    158,
+    255
+   ],
+   "hair": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "eye": [
+    0,
+    255,
+    255,
+    255
+   ]
+  },
+  "face": 7,
+  "primary": {
+   "MH03": [
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   "MH04": [
+    [
+     1,
+     3,
+     4,
+     6
+    ],
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   "MH08": [
+    [
+     1,
+     3,
+     5,
+     7,
+     9,
+     10
+    ],
+    [
+     0
+    ]
+   ],
+   "FH05": [
+    [
+     0,
+     2,
+     4,
+     6
+    ],
+    []
+   ],
+   "FH08": [
+    [
+     1,
+     3,
+     5,
+     7
+    ],
+    []
+   ],
+   "FH29": [
+    [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9
+    ],
+    [
+     0,
+     2,
+     4
+    ]
+   ]
+  },
+  "paths": {
+   "MH03": [
+    [
+     "S1:1732",
+     "S1:2287",
+     "S1:2420",
+     null,
+     "S1:1779"
+    ],
+    [
+     [
+      [
+       116,
+       76,
+       68,
+       84,
+       78,
+       170
+      ],
+      [
+       121,
+       78,
+       80,
+       110,
+       88,
+       184
+      ],
+      [
+       154,
+       81,
+       100,
+       84,
+       87,
+       165
+      ],
+      [
+       163,
+       83,
+       141,
+       108,
+       99,
+       139
+      ],
+      [
+       164,
+       85,
+       176,
+       126,
+       185,
+       182
+      ],
+      [
+       176,
+       84,
+       201,
+       123,
+       188,
+       163
+      ],
+      [
+       188,
+       81,
+       204,
+       109,
+       210,
+       132
+      ]
+     ],
+     [
+      [
+       146,
+       54,
+       70,
+       15,
+       18,
+       206
+      ],
+      [
+       143,
+       49,
+       71,
+       37,
+       31,
+       234
+      ],
+      [
+       109,
+       55,
+       64,
+       81,
+       27,
+       305
+      ],
+      [
+       88,
+       74,
+       38,
+       148,
+       54,
+       268
+      ],
+      [
+       142,
+       53,
+       176,
+       42,
+       201,
+       139
+      ],
+      [
+       156,
+       60,
+       202,
+       76,
+       221,
+       282
+      ],
+      [
+       181,
+       90,
+       198,
+       148,
+       189,
+       266
+      ]
+     ]
+    ]
+   ],
+   "MH04": [
+    [
+     "S2:1364",
+     "S2:1306",
+     "S2:1486",
+     null,
+     "S2:2029"
+    ],
+    [
+     [
+      [
+       116,
+       71,
+       77,
+       83,
+       81,
+       151
+      ],
+      [
+       125,
+       69,
+       83,
+       107,
+       91,
+       155
+      ],
+      [
+       150,
+       78,
+       114,
+       72,
+       83,
+       142
+      ],
+      [
+       159,
+       78,
+       146,
+       99,
+       96,
+       130
+      ],
+      [
+       154,
+       80,
+       189,
+       105,
+       164,
+       217
+      ],
+      [
+       169,
+       77,
+       195,
+       123,
+       176,
+       219
+      ],
+      [
+       86,
+       109,
+       80,
+       146,
+       85,
+       220
+      ]
+     ],
+     [
+      [
+       133,
+       40,
+       28,
+       33,
+       38,
+       237
+      ],
+      [
+       123,
+       48,
+       39,
+       47,
+       48,
+       256
+      ],
+      [
+       107,
+       60,
+       52,
+       87,
+       65,
+       270
+      ],
+      [
+       97,
+       65,
+       65,
+       119,
+       75,
+       256
+      ],
+      [
+       101,
+       48,
+       215,
+       7,
+       195,
+       230
+      ],
+      [
+       127,
+       52,
+       212,
+       42,
+       182,
+       269
+      ]
+     ]
+    ]
+   ],
+   "MH08": [
+    [
+     "S2:1414",
+     "S2:1780",
+     "S2:2034",
+     null,
+     "S2:1690"
+    ],
+    [
+     [
+      [
+       105,
+       77,
+       68,
+       91,
+       49,
+       155
+      ],
+      [
+       100,
+       60,
+       38,
+       116,
+       43,
+       156
+      ],
+      [
+       99,
+       52,
+       64,
+       91,
+       30,
+       104
+      ],
+      [
+       104,
+       85,
+       85,
+       85,
+       65,
+       116
+      ],
+      [
+       109,
+       66,
+       105,
+       22,
+       198,
+       55
+      ],
+      [
+       104,
+       58,
+       142,
+       32,
+       205,
+       91
+      ],
+      [
+       113,
+       58,
+       170,
+       43,
+       212,
+       101
+      ],
+      [
+       112,
+       63,
+       173,
+       59,
+       204,
+       148
+      ],
+      [
+       133,
+       72,
+       200,
+       102,
+       182,
+       182
+      ],
+      [
+       128,
+       75,
+       168,
+       104,
+       164,
+       164
+      ],
+      [
+       120,
+       80,
+       134,
+       125,
+       156,
+       150
+      ]
+     ],
+     [
+      [
+       51,
+       116,
+       31,
+       146,
+       77,
+       188
+      ],
+      [
+       57,
+       122,
+       46,
+       160,
+       83,
+       193
+      ]
+     ]
+    ]
+   ],
+   "FH05": [
+    [
+     "S2:1298",
+     "S2:1597",
+     "S2:2004",
+     null
+    ],
+    [
+     [
+      [
+       69,
+       133,
+       39,
+       74,
+       99,
+       62
+      ],
+      [
+       86,
+       112,
+       60,
+       77,
+       137,
+       39
+      ],
+      [
+       110,
+       100,
+       79,
+       69,
+       142,
+       46
+      ],
+      [
+       135,
+       108,
+       111,
+       53,
+       183,
+       39
+      ],
+      [
+       151,
+       111,
+       133,
+       62,
+       211,
+       36
+      ],
+      [
+       160,
+       111,
+       171,
+       66,
+       209,
+       36
+      ],
+      [
+       163,
+       107,
+       196,
+       89,
+       208,
+       44
+      ],
+      [
+       159,
+       104,
+       153,
+       91,
+       162,
+       70
+      ]
+     ],
+     []
+    ]
+   ],
+   "FH08": [
+    [
+     "S2:1161",
+     "S2:1423",
+     "S2:2027",
+     null
+    ],
+    [
+     [
+      [
+       69,
+       145,
+       60,
+       107,
+       116,
+       92
+      ],
+      [
+       68,
+       130,
+       80,
+       99,
+       123,
+       97
+      ],
+      [
+       85,
+       95,
+       81,
+       59,
+       143,
+       48
+      ],
+      [
+       100,
+       89,
+       87,
+       51,
+       171,
+       48
+      ],
+      [
+       114,
+       91,
+       112,
+       54,
+       191,
+       48
+      ],
+      [
+       130,
+       95,
+       132,
+       55,
+       201,
+       48
+      ],
+      [
+       148,
+       103,
+       152,
+       63,
+       197,
+       51
+      ],
+      [
+       160,
+       113,
+       184,
+       94,
+       196,
+       62
+      ]
+     ],
+     []
+    ]
+   ],
+   "FH29": [
+    [
+     "S2:1272",
+     "S2:2222",
+     "S2:1321",
+     null,
+     "S2:1671"
+    ],
+    [
+     [
+      [
+       130,
+       70,
+       76,
+       67,
+       29,
+       113
+      ],
+      [
+       118,
+       77,
+       72,
+       84,
+       28,
+       141
+      ],
+      [
+       118,
+       73,
+       60,
+       97,
+       40,
+       164
+      ],
+      [
+       106,
+       84,
+       71,
+       124,
+       70,
+       163
+      ],
+      [
+       123,
+       73,
+       85,
+       105,
+       81,
+       154
+      ],
+      [
+       127,
+       71,
+       114,
+       124,
+       155,
+       150
+      ],
+      [
+       132,
+       72,
+       135,
+       105,
+       152,
+       135
+      ],
+      [
+       143,
+       71,
+       162,
+       94,
+       161,
+       134
+      ],
+      [
+       146,
+       68,
+       189,
+       97,
+       175,
+       145
+      ],
+      [
+       151,
+       69,
+       196,
+       76,
+       195,
+       133
+      ]
+     ],
+     [
+      [
+       142,
+       67,
+       124,
+       33,
+       71,
+       61
+      ],
+      [
+       148,
+       68,
+       98,
+       26,
+       44,
+       100
+      ],
+      [
+       111,
+       68,
+       36,
+       128,
+       25,
+       171
+      ],
+      [
+       87,
+       87,
+       53,
+       147,
+       67,
+       198
+      ],
+      [
+       139,
+       69,
+       192,
+       103,
+       165,
+       214
+      ],
+      [
+       112,
+       54,
+       147,
+       44,
+       182,
+       66
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "样本": {
+  "MH03-A-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-A-W.png",
+   "sha256": "0cfa48c38273a45a1a6e4586346b0b9182f1427c359958b4d7d9b3a74bc3567b",
+   "局部明度跨度": {
+    "前": 61.19,
+    "后": 30.05
+   }
+  },
+  "MH03-A-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-A-K.png",
+   "sha256": "5de5fbf567c44d04dad1db99a96da32140a8b619ed1c4762ab487780f97df9b0",
+   "局部明度跨度": {
+    "前": 25.18,
+    "后": 6.46
+   }
+  },
+  "MH03-A-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-A-G.png",
+   "sha256": "898df94206e02ce276c86e4ba7afa8d4e3ad14fea124cdf33778ae38efd024b6",
+   "局部明度跨度": {
+    "前": 55.59,
+    "后": 26.37
+   }
+  },
+  "MH03-B-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-B-W.png",
+   "sha256": "62c2c73c79effda8eeeb9035856cfc96b9f0bfcf556aae09e3a368e37044b3ba",
+   "局部明度跨度": {
+    "前": 54.46,
+    "后": 24.39
+   }
+  },
+  "MH03-B-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-B-K.png",
+   "sha256": "0aef151508fb9f690a8f5e79d2165d32af51149ddba6776f502e21f2ab43512b",
+   "局部明度跨度": {
+    "前": 23.77,
+    "后": 5.25
+   }
+  },
+  "MH03-B-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-B-G.png",
+   "sha256": "3530ba38cf3e66e56702a6366fd0fda61161d00ebff78ed273c0e8b90c9393c1",
+   "局部明度跨度": {
+    "前": 49.68,
+    "后": 21.39
+   }
+  },
+  "MH03-C-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-C-W.png",
+   "sha256": "3e9ec0bde6a2fcc981111805889dfc4c4d825f18d81497dff7f0872c9b47fd89",
+   "局部明度跨度": {
+    "前": 51.59,
+    "后": 19.04
+   }
+  },
+  "MH03-C-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-C-K.png",
+   "sha256": "4b5ddcc0f8f41386d98275cff9ddc53bd5c9c28409a41e17d79b6d4ea19fb7a5",
+   "局部明度跨度": {
+    "前": 23.15,
+    "后": 4.09
+   }
+  },
+  "MH03-C-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-C-G.png",
+   "sha256": "8608cf896379c8620793d2b0f241be8e25c326746d965a37b13fcf68ee23a491",
+   "局部明度跨度": {
+    "前": 47.15,
+    "后": 16.68
+   }
+  },
+  "MH03-D-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-D-W.png",
+   "sha256": "ffc388c5eb536544abf3dd797a1c56a611c60471bf696e13a9f74f912bae5195",
+   "局部明度跨度": {
+    "前": 59.43,
+    "后": 28.01
+   }
+  },
+  "MH03-D-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-D-K.png",
+   "sha256": "c17ef811382f0d821ff68af9c8f47345ed973a672c89b2b1c8369e3c8634c0a7",
+   "局部明度跨度": {
+    "前": 24.83,
+    "后": 6.04
+   }
+  },
+  "MH03-D-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-D-G.png",
+   "sha256": "245f2bb393f63562770c32315b0bf12346e6b5a95ecc622f963483c2fa31859a",
+   "局部明度跨度": {
+    "前": 54.03,
+    "后": 24.55
+   }
+  },
+  "MH03-E-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-E-W.png",
+   "sha256": "2a7f3d03a67785114b839a4bec6cf231920e01f9cf24f0728e9e84f24aa5256c",
+   "局部明度跨度": {
+    "前": 51.2,
+    "后": 16.06
+   }
+  },
+  "MH03-E-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-E-K.png",
+   "sha256": "c2d62b325402fcf06e6f2e8a42bb448ec9b144725ba33788f08252a9af4fc43e",
+   "局部明度跨度": {
+    "前": 23.07,
+    "后": 3.46
+   }
+  },
+  "MH03-E-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH03-E-G.png",
+   "sha256": "a5f7f602b8af157e75fc2b903d02bc41f27985c2103418773d2b285298892302",
+   "局部明度跨度": {
+    "前": 46.84,
+    "后": 14.09
+   }
+  },
+  "MH04-A-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-A-W.png",
+   "sha256": "561ac0a93cd643daac7ee053eaea99bc60d9fcfe66445438b63a2936d33e5f67",
+   "局部明度跨度": {
+    "前": 69.55,
+    "后": 42.71
+   }
+  },
+  "MH04-A-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-A-K.png",
+   "sha256": "c75ece9cb55fa7d6fdb8919c123f6b34e4ddf75edc6294bd73a7a4deaea1fbe4",
+   "局部明度跨度": {
+    "前": 28.83,
+    "后": 9.18
+   }
+  },
+  "MH04-A-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-A-G.png",
+   "sha256": "c723db022029fa4d7f48b16065b7cd48487bd9820b1fc8141950b9894d906a26",
+   "局部明度跨度": {
+    "前": 63.06,
+    "后": 37.47
+   }
+  },
+  "MH04-B-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-B-W.png",
+   "sha256": "42fa8ce56c138679145fe6f8817d48baebf8d9ad9d4eb9454df38aeb681a815e",
+   "局部明度跨度": {
+    "前": 64.02,
+    "后": 32.74
+   }
+  },
+  "MH04-B-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-B-K.png",
+   "sha256": "4f525a0e7b0e6e93a1c79542cadf802bc2410de37101ecb27de67233a3cc3970",
+   "局部明度跨度": {
+    "前": 27.63,
+    "后": 7.07
+   }
+  },
+  "MH04-B-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-B-G.png",
+   "sha256": "b064b688d9167c77223aaa21aa434a4960f11a21a08ad08cdead30848e72d8f5",
+   "局部明度跨度": {
+    "前": 58.21,
+    "后": 28.71
+   }
+  },
+  "MH04-C-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-C-W.png",
+   "sha256": "63ebe5126d0a907229546892e390483fe6b386641056cbea4526c9823c02fbbc",
+   "局部明度跨度": {
+    "前": 61.69,
+    "后": 27.64
+   }
+  },
+  "MH04-C-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-C-K.png",
+   "sha256": "3ca3138c6193842bdf30ea1fa3cdfec11e21478450c478c3ae8690c34130b787",
+   "局部明度跨度": {
+    "前": 27.14,
+    "后": 5.95
+   }
+  },
+  "MH04-C-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-C-G.png",
+   "sha256": "a457027f78e7d139a27b5644e89bf60889a5053ad3752528e932ec66396a0c43",
+   "局部明度跨度": {
+    "前": 56.18,
+    "后": 24.21
+   }
+  },
+  "MH04-D-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-D-W.png",
+   "sha256": "046cbbe511f3b107205bbb99edf2811abe6d4d2b5d7af5ce5a6603e85c58a5e7",
+   "局部明度跨度": {
+    "前": 69.18,
+    "后": 38.45
+   }
+  },
+  "MH04-D-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-D-K.png",
+   "sha256": "78d61003590ba24ac8255af9a22578e98dc5b66e60df90d5ecba428ad63b3e55",
+   "局部明度跨度": {
+    "前": 28.77,
+    "后": 8.29
+   }
+  },
+  "MH04-D-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-D-G.png",
+   "sha256": "da0ce56875873d891512f81d17ed9b10ca699dd30c1705fd1241ffe537d3565f",
+   "局部明度跨度": {
+    "前": 62.74,
+    "后": 33.7
+   }
+  },
+  "MH04-E-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-E-W.png",
+   "sha256": "c314e06879cdfd6fc0f63218e35f9c87520f6bbfb2f275ea2f448b40528f7df4",
+   "局部明度跨度": {
+    "前": 62.53,
+    "后": 23.7
+   }
+  },
+  "MH04-E-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-E-K.png",
+   "sha256": "55676ec906cdb1bbc8cf29afe265b4526da83f45e7ffc40429f9acd51c1e4b23",
+   "局部明度跨度": {
+    "前": 27.32,
+    "后": 5.14
+   }
+  },
+  "MH04-E-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH04-E-G.png",
+   "sha256": "c1e9c2e024e1af3398420516a6fa34441d15c68d6e5cbddf1b0cc0d326df5329",
+   "局部明度跨度": {
+    "前": 56.95,
+    "后": 20.8
+   }
+  },
+  "MH08-A-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-A-W.png",
+   "sha256": "cbf95580c0a0b7de59c9231f47fbcf5a8e3f6413a2c71d13b66fab2d86af0211",
+   "局部明度跨度": {
+    "前": 61.52,
+    "后": 65.42
+   }
+  },
+  "MH08-A-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-A-K.png",
+   "sha256": "f904d45be726d56f146fe8adec5623bfb22bfb50004e72f7620bb45104100d15",
+   "局部明度跨度": {
+    "前": 18.23,
+    "后": 14.1
+   }
+  },
+  "MH08-A-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-A-G.png",
+   "sha256": "187fe404b25af7e479f76233f8a66dc131f6895114dcc7403fcf0c82dc14c986",
+   "局部明度跨度": {
+    "前": 54.8,
+    "后": 57.34
+   }
+  },
+  "MH08-B-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-B-W.png",
+   "sha256": "13e680a1a3fa73476cc1abe75e18bf096070a17135aef8462ae3e4e0426e0a2b",
+   "局部明度跨度": {
+    "前": 56.27,
+    "后": 65.2
+   }
+  },
+  "MH08-B-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-B-K.png",
+   "sha256": "76c50440b2f586f46b650d693c66ad5e82a6bedbc71c041145477709cc79be89",
+   "局部明度跨度": {
+    "前": 17.13,
+    "后": 14.02
+   }
+  },
+  "MH08-B-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-B-G.png",
+   "sha256": "a250cd43cb4687e1ab8004aaf407036629331670b8ff8c5cc30eba07c927fb13",
+   "局部明度跨度": {
+    "前": 50.18,
+    "后": 57.17
+   }
+  },
+  "MH08-C-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-C-W.png",
+   "sha256": "3616fe909f460732191c193ee74986b7f8b9dbcc7918d0f918d259bdfa570b61",
+   "局部明度跨度": {
+    "前": 48.01,
+    "后": 53.62
+   }
+  },
+  "MH08-C-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-C-K.png",
+   "sha256": "e24940e8079fc0fc75ea15077489d6a7a6246cda80d9a438e777c83f37c38786",
+   "局部明度跨度": {
+    "前": 15.34,
+    "后": 11.6
+   }
+  },
+  "MH08-C-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-C-G.png",
+   "sha256": "de9938722e605f6e376d8e0f4da9260bbca84394691d4ae135c28f2309e16ccc",
+   "局部明度跨度": {
+    "前": 42.95,
+    "后": 46.85
+   }
+  },
+  "MH08-D-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-D-W.png",
+   "sha256": "1c81f6faabce37d05f759cb2cd646964a5b84407761f857ae4060a9808c9232b",
+   "局部明度跨度": {
+    "前": 56.45,
+    "后": 57.4
+   }
+  },
+  "MH08-D-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-D-K.png",
+   "sha256": "a1be2f6a3f2618ba6f96bdc31ae45131df0a072b77947d0bc97bfb25e941b66b",
+   "局部明度跨度": {
+    "前": 17.17,
+    "后": 12.39
+   }
+  },
+  "MH08-D-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-D-G.png",
+   "sha256": "2cdfdff687b25a7432ad4e6c63ab7d7c9206107968e22ddb141b2e2258a82487",
+   "局部明度跨度": {
+    "前": 50.32,
+    "后": 50.25
+   }
+  },
+  "MH08-E-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-E-W.png",
+   "sha256": "28e88fa931ea245b6bae233d3e6fdadd0e51f7d6be1b87aacaa6cf2dd4b4aa3f",
+   "局部明度跨度": {
+    "前": 48.39,
+    "后": 54.04
+   }
+  },
+  "MH08-E-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-E-K.png",
+   "sha256": "38e4f6f9fdcc84085ed8eb6bf07ec6e5c01cfe9048999178771d8427dc8c0775",
+   "局部明度跨度": {
+    "前": 15.46,
+    "后": 11.68
+   }
+  },
+  "MH08-E-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/MH08-E-G.png",
+   "sha256": "d2c5ce3614afb682e20e5490b6c25c66f2fdadc9cf252f019527c9628c1eeda4",
+   "局部明度跨度": {
+    "前": 43.3,
+    "后": 47.31
+   }
+  },
+  "FH05-A-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-A-W.png",
+   "sha256": "ded76db002c95f4bb9b4ee9084e6257bd35a6aa66beb13d3057927c51087ec21",
+   "局部明度跨度": {
+    "前": 51.45
+   }
+  },
+  "FH05-A-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-A-K.png",
+   "sha256": "54e0aef64e2af8a8a443a64d4f82f6e6e79ef10ef7a5d511cca1f813367a3660",
+   "局部明度跨度": {
+    "前": 21.96
+   }
+  },
+  "FH05-A-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-A-G.png",
+   "sha256": "f16eff88845195367fda31523103790fd89dd96d71341b8f7b53c78091b8a0b9",
+   "局部明度跨度": {
+    "前": 46.83
+   }
+  },
+  "FH05-B-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-B-W.png",
+   "sha256": "46b24ef919cdefd8d77f401efbd4d982b29a42069bdfd4e9e663591a9dd64820",
+   "局部明度跨度": {
+    "前": 42.83
+   }
+  },
+  "FH05-B-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-B-K.png",
+   "sha256": "6dbeb39d15eaa5ef5aa079ca34fe95e62f48541ce272c6bf721f0abd3aa4e9c7",
+   "局部明度跨度": {
+    "前": 20.15
+   }
+  },
+  "FH05-B-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-B-G.png",
+   "sha256": "9e202d18d828a8b15d2d5a6ad0e98e867ae774acea3aacf3977d4069673deccb",
+   "局部明度跨度": {
+    "前": 39.29
+   }
+  },
+  "FH05-C-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-C-W.png",
+   "sha256": "7c40877acee8fd74f15d15d46a295c9e3f4e19789f607babba4ff96344f408b4",
+   "局部明度跨度": {
+    "前": 38.87
+   }
+  },
+  "FH05-C-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-C-K.png",
+   "sha256": "9c633fd5afb726300cadbd4d84acf9fdbdd852e7a4f07840a959d17ec422e843",
+   "局部明度跨度": {
+    "前": 19.29
+   }
+  },
+  "FH05-C-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-C-G.png",
+   "sha256": "d725604a427a3c7632ad1890b65eee3811a960f6cfedb6ffce9ea66243cc2f3d",
+   "局部明度跨度": {
+    "前": 35.81
+   }
+  },
+  "FH05-D-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-D-W.png",
+   "sha256": "4f81f6bfdb03178b28f772061c2f40532009319aa5ff176afc58b427d8339739",
+   "局部明度跨度": {
+    "前": 47.89
+   }
+  },
+  "FH05-D-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-D-K.png",
+   "sha256": "da117079d7edc2b6131674d36fa3b261651198af506c18d8d1823ffe2b2d5677",
+   "局部明度跨度": {
+    "前": 21.22
+   }
+  },
+  "FH05-D-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-D-G.png",
+   "sha256": "790d672b8d8c548323ff6fa23e3c5dd71fcbe121fe93d3a69e1c964a44ad8e23",
+   "局部明度跨度": {
+    "前": 43.68
+   }
+  },
+  "FH05-E-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-E-W.png",
+   "sha256": "ec0ed8161453fb37fd64b7c40d2cfddaaee5991837221270a980e53f20915531",
+   "局部明度跨度": {
+    "前": 38.7
+   }
+  },
+  "FH05-E-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-E-K.png",
+   "sha256": "23471f12527298f6f1f13884cbcec85dc7e342c974c7e6a3b185495d9e9f4687",
+   "局部明度跨度": {
+    "前": 19.29
+   }
+  },
+  "FH05-E-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH05-E-G.png",
+   "sha256": "bef26fe11d02c9a88a06c5a8719893dcad946f182dc4123ee8338490fd22d1c3",
+   "局部明度跨度": {
+    "前": 35.69
+   }
+  },
+  "FH08-A-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-A-W.png",
+   "sha256": "b835d40dcd9d550588ddd38a70baece028087ab30fd1a966ba2176fba5c1e391",
+   "局部明度跨度": {
+    "前": 67.14
+   }
+  },
+  "FH08-A-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-A-K.png",
+   "sha256": "3add6f03b7fc5ab784052334a2509b0f63ca7de9a4f2fda229c50808d10093ba",
+   "局部明度跨度": {
+    "前": 26.31
+   }
+  },
+  "FH08-A-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-A-G.png",
+   "sha256": "87b0ed911f888090a5b5d3e1f89091ffb48c3b7c703df9d79bdc4e9e4b3de426",
+   "局部明度跨度": {
+    "前": 60.67
+   }
+  },
+  "FH08-B-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-B-W.png",
+   "sha256": "2986249629e2f33c37f6c851d06f369662796b4fd93e9686765760fe21669189",
+   "局部明度跨度": {
+    "前": 61.02
+   }
+  },
+  "FH08-B-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-B-K.png",
+   "sha256": "a1b052d254f71b63b712b8d298c6bf1787f3175868245e83ad7a65de458b4a31",
+   "局部明度跨度": {
+    "前": 25.04
+   }
+  },
+  "FH08-B-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-B-G.png",
+   "sha256": "4e2084160dccdd11f8c2306e83c17bc94ebc7965d7453b909db90c4ee75641d1",
+   "局部明度跨度": {
+    "前": 55.3
+   }
+  },
+  "FH08-C-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-C-W.png",
+   "sha256": "4e423ac86a25070db32484baed3dac978784769cf67cf2ffd799f37f3c34b3f0",
+   "局部明度跨度": {
+    "前": 55.3
+   }
+  },
+  "FH08-C-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-C-K.png",
+   "sha256": "057481d20134f5e56bcec277bf8ff7ff5d98f06c3d490910d34f7118b731fc12",
+   "局部明度跨度": {
+    "前": 23.83
+   }
+  },
+  "FH08-C-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-C-G.png",
+   "sha256": "2ff4d6e6f552aa349515187ef04223e2c72c075386e3055189409f02ad13fb9b",
+   "局部明度跨度": {
+    "前": 50.29
+   }
+  },
+  "FH08-D-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-D-W.png",
+   "sha256": "af6d3798613143475abb0d6d981d87e409643ff5bc4254dd313c5cff3c4c3457",
+   "局部明度跨度": {
+    "前": 62.12
+   }
+  },
+  "FH08-D-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-D-K.png",
+   "sha256": "f1f01e2ad07bdc6926cf2783c0416563ecf925b658b81b14a2ccb218e8d5f699",
+   "局部明度跨度": {
+    "前": 25.26
+   }
+  },
+  "FH08-D-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-D-G.png",
+   "sha256": "994009547a45b60ab81eb4c9392acbc5559f6878a51dd3a91275c93e2c16a4a7",
+   "局部明度跨度": {
+    "前": 56.23
+   }
+  },
+  "FH08-E-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-E-W.png",
+   "sha256": "11e0119378f38262d73d54e1dc11d91b195901a0d54968bd59d10f4c2bcf4bb7",
+   "局部明度跨度": {
+    "前": 55.44
+   }
+  },
+  "FH08-E-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-E-K.png",
+   "sha256": "6bb7dac0dfb46f0af144273f14c0f236ff7e8fa9ebed194b78056d9606300f2c",
+   "局部明度跨度": {
+    "前": 23.87
+   }
+  },
+  "FH08-E-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH08-E-G.png",
+   "sha256": "033c203f4518765548f1a760228524e8dbbabfdf462797ceaa480fd9125de22f",
+   "局部明度跨度": {
+    "前": 50.41
+   }
+  },
+  "FH29-A-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-A-W.png",
+   "sha256": "667eb1cffd648aa502473d93f70fda6cf1d0d68390e050e51c50e4493a1b1f10",
+   "局部明度跨度": {
+    "前": 64.46,
+    "后": 47.21
+   }
+  },
+  "FH29-A-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-A-K.png",
+   "sha256": "6e2365dd6d7cd40d2ed0bdfdf8706454ce88b026bf15190496f5bdbd56b49afe",
+   "局部明度跨度": {
+    "前": 17.71,
+    "后": 10.2
+   }
+  },
+  "FH29-A-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-A-G.png",
+   "sha256": "906d2f1f94e34938420facf31c0a05b6991fc7fd5d71736f89f1345dd15de5e3",
+   "局部明度跨度": {
+    "前": 57.11,
+    "后": 41.32
+   }
+  },
+  "FH29-B-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-B-W.png",
+   "sha256": "16d05d601ca10c5cef648e5aecfbcc22843eccf0fe0a3a4ac2980ec87b9457b0",
+   "局部明度跨度": {
+    "前": 60.77,
+    "后": 45.37
+   }
+  },
+  "FH29-B-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-B-K.png",
+   "sha256": "636cd086b654de19eecfb5c6f775717e254b193bcf2eff54a6db8764f9fae3b7",
+   "局部明度跨度": {
+    "前": 16.93,
+    "后": 9.81
+   }
+  },
+  "FH29-B-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-B-G.png",
+   "sha256": "2f67fb90de1727c5d5a718fc26d6469587af0c00efdc5bd8af6b609830927f97",
+   "局部明度跨度": {
+    "前": 53.9,
+    "后": 39.69
+   }
+  },
+  "FH29-C-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-C-W.png",
+   "sha256": "716a83e75e0b6c31b4f6ae0828f8627fe03b2c1d0315ab03931acf3063d8b940",
+   "局部明度跨度": {
+    "前": 53.72,
+    "后": 42.18
+   }
+  },
+  "FH29-C-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-C-K.png",
+   "sha256": "b8e5ebbccc369307bcb1b3affd4257f57995752d802577d09e2bbc50f342819e",
+   "局部明度跨度": {
+    "前": 15.43,
+    "后": 9.12
+   }
+  },
+  "FH29-C-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-C-G.png",
+   "sha256": "4f9e040d6338b984db919a38b86ad00c1e07732b63fc2243c44db59625779850",
+   "局部明度跨度": {
+    "前": 47.68,
+    "后": 36.84
+   }
+  },
+  "FH29-D-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-D-W.png",
+   "sha256": "8942a9cb1e3a97382090ab02c83d74050c9d80c0c9c47a735c64f8f0ad718ce5",
+   "局部明度跨度": {
+    "前": 60.75,
+    "后": 43.66
+   }
+  },
+  "FH29-D-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-D-K.png",
+   "sha256": "e0bad47fd62ab5d1b9544a9adca45561f54b0715d20b54622192d2901acbee24",
+   "局部明度跨度": {
+    "前": 16.94,
+    "后": 9.45
+   }
+  },
+  "FH29-D-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-D-G.png",
+   "sha256": "a17a142da6092ec90f6f1fc4525342e3921d80405364a4296e9564b48a4543ef",
+   "局部明度跨度": {
+    "前": 53.86,
+    "后": 38.17
+   }
+  },
+  "FH29-E-W": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-E-W.png",
+   "sha256": "dfcf310d87441aa6463511867a4edd70673a9604c38020ab309e0d58671c828f",
+   "局部明度跨度": {
+    "前": 52.59,
+    "后": 42.24
+   }
+  },
+  "FH29-E-K": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-E-K.png",
+   "sha256": "802ed1ac5d03b07c356122c8ff42a14278f73e40903670e2744885942eccdfd6",
+   "局部明度跨度": {
+    "前": 15.21,
+    "后": 9.15
+   }
+  },
+  "FH29-E-G": {
+   "state": "VERIFIED",
+   "path": "artifacts/task056/samples/FH29-E-G.png",
+   "sha256": "43613563c08df1c1a26ab5210c3199799af413c8a35592f3df488c7905dc2b1d",
+   "局部明度跨度": {
+    "前": 46.74,
+    "后": 36.92
+   }
+  }
+ },
+ "余量筛查": {
+  "MH10": {
+   "底边": 659,
+   "含后发": true,
+   "面积估计": 92641
+  },
+  "MH14": {
+   "底边": 527,
+   "含后发": false,
+   "面积估计": 30021
+  },
+  "MH18": {
+   "底边": 535,
+   "含后发": false,
+   "面积估计": 33771
+  },
+  "MH19": {
+   "底边": 1015,
+   "含后发": true,
+   "面积估计": 173039
+  },
+  "MH20": {
+   "底边": 663,
+   "含后发": false,
+   "面积估计": 79740
+  },
+  "MH28": {
+   "底边": 810,
+   "含后发": true,
+   "面积估计": 104250
+  },
+  "MH31": {
+   "底边": 672,
+   "含后发": true,
+   "面积估计": 122853
+  },
+  "MH33": {
+   "底边": 949,
+   "含后发": true,
+   "面积估计": 154341
+  },
+  "MH37": {
+   "底边": 663,
+   "含后发": true,
+   "面积估计": 118476
+  },
+  "MH38": {
+   "底边": 625,
+   "含后发": true,
+   "面积估计": 27015
+  },
+  "MH39": {
+   "底边": 734,
+   "含后发": true,
+   "面积估计": 121674
+  },
+  "MH45": {
+   "底边": 682,
+   "含后发": true,
+   "面积估计": 113024
+  },
+  "MH46": {
+   "底边": 649,
+   "含后发": true,
+   "面积估计": 90696
+  },
+  "MH47": {
+   "底边": 513,
+   "含后发": false,
+   "面积估计": 43188
+  },
+  "FH11": {
+   "底边": 664,
+   "含后发": true,
+   "面积估计": 73044
+  },
+  "FH13": {
+   "底边": 678,
+   "含后发": true,
+   "面积估计": 126772
+  },
+  "FH16": {
+   "底边": 787,
+   "含后发": true,
+   "面积估计": 126320
+  },
+  "FH17": {
+   "底边": 727,
+   "含后发": true,
+   "面积估计": 86484
+  },
+  "FH22": {
+   "底边": 667,
+   "含后发": true,
+   "面积估计": 91379
+  },
+  "FH25": {
+   "底边": 636,
+   "含后发": true,
+   "面积估计": 115010
+  },
+  "FH27": {
+   "底边": 772,
+   "含后发": true,
+   "面积估计": 118145
+  },
+  "FH30": {
+   "底边": 702,
+   "含后发": true,
+   "面积估计": 136191
+  },
+  "FH36": {
+   "底边": 1120,
+   "含后发": true,
+   "面积估计": 296121
+  },
+  "FH41": {
+   "底边": 1182,
+   "含后发": true,
+   "面积估计": 170065
+  },
+  "FH42": {
+   "底边": 728,
+   "含后发": true,
+   "面积估计": 110066
+  },
+  "FH43": {
+   "底边": 716,
+   "含后发": true,
+   "面积估计": 75823
+  }
+ },
+ "图层": {
+  "FH05-B-0.png": "28677aaa9039c316db6ecab20842322981236c9576701c8d425ea334247c4aa4",
+  "FH05-C-0.png": "feb57c7cae02182df94d5cfe481ca2f69a691f52cab5cc03b86abfa5af488bf9",
+  "FH05-D-0.png": "aae3b100802e266263baf590a8d59c68e8add901eec1096cd31d9533a9224a53",
+  "FH05-E-0.png": "93450a96a64448c4bc549ae75e5c9df49eacd2e16adcb9841ecb1e6dc747d4fe",
+  "FH08-B-0.png": "f700821b944576ebf41ed8fd90d4237c823bdf57017ed7fe20b734a8968a7708",
+  "FH08-C-0.png": "d4f5f42ce3b158e3e275986926249ed56b90bd7f0d6870076a7199f64e418e6b",
+  "FH08-D-0.png": "0a5ad3c6ffd637c2b3f04371db255ec6a3cec605d01280d394b9c434cb1d5bb8",
+  "FH08-E-0.png": "d60aaa03e256fef6d9b324db84be78f6db9029f96a377e55cc97e3fcd5e71cb5",
+  "FH29-B-0.png": "ea3befd8fc5af0fbfef5558db288b48fc31e49ff0f85b4a2c6c86439315a6f28",
+  "FH29-B-1.png": "2a4022af17660c7da48c8e46b1719d7a3f74e8e0e1e7f386009e2f9b4bdd7c49",
+  "FH29-C-0.png": "323e3c6bda789da8d69e30bec0dd79f949ae8e6b78d303b8ee1e29dea4e46049",
+  "FH29-C-1.png": "fe36df355d21696209e4c0178151441cce749d99b77681f26ac664306b4c5d0d",
+  "FH29-D-0.png": "294e6ab7deef0b7751dfd11df8b2acaaad8f2eb52ba6b298dd86875816284ee0",
+  "FH29-D-1.png": "3a5d94fc6f2bc6b3001f3718740a7aa052b1346f754f68b25f19302605180bf4",
+  "FH29-E-0.png": "4f11eb52cf6bc36681309dd9f09683e73a0a82c9460c26d4e362f504f367b3d1",
+  "FH29-E-1.png": "618e647a74aee3bea4107f95b7aa14c9bd4932f75f0c2f8166d27cb9be9eed6b",
+  "MH03-B-0.png": "4eed13684bc1aa0517eccbbfcabdb7667e1e052ef2057befe44a26f211e212b9",
+  "MH03-B-1.png": "a3d199b8ec764af450bbcfb554820c8e87ee10d7d1dfcd05d8afbdd79d559e46",
+  "MH03-C-0.png": "08c42cbe5c2584ae9e64ddd519d61b7c3dc9f4599874ba3e03bfaed32ea40bf9",
+  "MH03-C-1.png": "8da9940466d24b83607820a13317582039ffb00e2938cb28d50a4b922cc2fc3a",
+  "MH03-D-0.png": "b30d89a5b686f7a49357e2137647779ba48c7febb418c84175c7a3ca6ecb76f2",
+  "MH03-D-1.png": "1e29c94e8b894169672a74fb46d0b4d5586c8e9b84d326129ea2e47073e86b77",
+  "MH03-E-0.png": "dc0773fe080a884996b88624e9247c3d3bbbed15a975e25f7d69874198a3a2dc",
+  "MH03-E-1.png": "45b2f3dc13183a74fda41f9598ff4136d8aa23fba75094c5f6a9f6e35d44bbf7",
+  "MH04-B-0.png": "6b644545e5bebdc93ebe9ba3f644a9dad5dd82e6c298d1141c2ee41b5bebe63f",
+  "MH04-B-1.png": "d1bcc4b9aeae1ac1bb51ad5bbf00d2bf790160630f5509e91c24f30da1f77cce",
+  "MH04-C-0.png": "77e1acef5f16626beb3135737d0d4ed963069cc77fb19c7cb522db57b0e422c0",
+  "MH04-C-1.png": "e70793d106e8f9e21745c0d0c23ccb32046991b25ffc0d47f7d1ffc7a0e2f2fc",
+  "MH04-D-0.png": "63485dfdb015c98c9a851bda8a59d9e4380cd63fb3ab37152dff4cf1f8f6fa75",
+  "MH04-D-1.png": "19d3cf15b89d0dd87e3c8563c7576bc619a8034112ab6083176db9a5d2007f7c",
+  "MH04-E-0.png": "b1ff83b9e170cca42bd053f3ecdf6ec85bd7df17ffabdcc4959f4d63ca053c72",
+  "MH04-E-1.png": "28d0da71bec5c5f352966e7fbb11928bfc72e97f827eb70930092751ffcd6125",
+  "MH08-B-0.png": "1ceda7a47d03aa89b3dfd652a1dad42f16f2b5799f07ff859c73fa1e4944fd8d",
+  "MH08-B-1.png": "c8a4a89be0ca93409eab7d14972711c6071921201c222bc8e379edf6812d93ec",
+  "MH08-C-0.png": "06b4d97e31dc1d0b35e4e0b66446911d4a25c016c0b82996f960fecb710a4390",
+  "MH08-C-1.png": "9838703d006e1005c8d16f94f27df3d4ee31bf09c6a4593cc6f2f94304e3a9c8",
+  "MH08-D-0.png": "460d221e85f8e29e4e3f5f9d056830f8b7ade498bd2fa6635b3e6aadf7d1011f",
+  "MH08-D-1.png": "d084373d2e41afdcef44ae893f3c8048cd237bf9f36457d5c3ec772116b19f87",
+  "MH08-E-0.png": "d817b3f6e3152ad5a0d21611832706049ced3be7428e57726bcd6dacc4829216",
+  "MH08-E-1.png": "5280f92c914a775cbc6ede8df04ad6c707656eb1e732a7ea4836ad10adf3c13b"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "candidate": {
+  "sharedassets1.assets": "5f25fff517c46f49afdf148d87dbe66ca01de7916be68ff1da58810e824bad3a",
+  "sharedassets1.assets.resS": "9d105b1cdd572c216a5c28a8d6da941c49c518efb1bff72fa27cac694aa19cd9",
+  "sharedassets2.assets": "6e3774dbbd5ae0b1a41c521dc51081a2ff48bc12a31c90d1a8c0f34b2114a99e",
+  "sharedassets2.assets.resS": "69d812ebf8c3227d7c96f33b93b9d451aa22c594538ca2afbe93a741141fe0ed",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "inputs": {
+  "assembly.json": "235bd8df5680412424793578cea0b388a77aefb3d7b0439b00bd923c00b70aed",
+  "audit.json": "842aee567bc663bc02b6862156fea1463af3f8219cd28c887865ae8ba03bcb73",
+  "build.json": "bfb78a1f150e2b0c94cea67e0450b0955ca242f6ea6f79cdac78336f6bc6f21a",
+  "allow.json": "cb7d5a04903cf444fd73996f0055cd0bcd5c5ab76649ddaa3ddf72f56fdb146d",
+  "fit.json": "c33172892468c4c13a78f36e5ed4c88dcee4e7b98c32473aa63ece345a85b71f",
+  "refs.json": "b943aafa49485f642e153eaf07f76fedbdf887e1b171986b549230e936508a1b"
+ },
+ "images": {
+  "01.png": "1f8d115f359143ee9ed47d721a5db829c80f7ccf4c3ad89a38a3476d01d223e4",
+  "02.png": "fffcead20795fef440a5b6a7b1c425dd700b32aa8b767a68395b3cc5b41e7a61",
+  "03.png": "f1c392f671a42a7f1bc9c6c30eb5156bac393b84f1256993cb4b65c93c53c93b",
+  "04.png": "c02f2f545d9f5ff23dd02a79addb09ddbd17503afd00452fa0505206b1c6f03b",
+  "05.png": "84cb832791d648b75062a04c4693abca1196bf2c31754f0aad7ea6cd6a52ee2a",
+  "06.png": "db99d4828ad065b82a26bc11d7457a841a91a753262c2d294df41f3501ef0ea3",
+  "07.png": "8f072c0e50e8990715f663184526e404495cad72f0c0fc8913312db22f2399e4"
+ }
+}

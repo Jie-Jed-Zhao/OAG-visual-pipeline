@@ -1,6 +1,6 @@
 ﻿# Task048 · 五官辨识度与胡须附着修正
 
-M3-3，男女混合小批量。**READY FOR HUMAN ART REVIEW**。仅选用 [r2 五文件包](../artifacts/task048/r2/package/)。[完整哈希和证据索引](../reports/task048/summary.json)。本次七项均已制作并完成离线内部核验，待人工审阅。未部署、未实机验证、未纳入检查点。上层 task048/package 是首包，勿混用。两版 sharedassets2.assets 相同，r2 的 sharedassets2.assets.resS 以 6807f25c44f2 开头。
+M3-3，男女混合小批量。**READY FOR HUMAN ART REVIEW**。仅选用 r2 五文件包（仅本地）。完整哈希和证据索引（仅本地）。本次七项均已制作并完成离线内部核验，待人工审阅。未部署、未实机验证、未纳入检查点。上层 task048/package 是首包，勿混用。两版 sharedassets2.assets 相同，r2 的 sharedassets2.assets.resS 以 6807f25c44f2 开头。
 
 ## 建议审阅顺序
 
@@ -36,13 +36,13 @@ Task047 的局部眼形和眉口模板使 F04 与 F09 的紧张程度趋同，F0
 
 ## 工程证据
 
-开始与结束 HEAD 为 d4f1e1cb1da41654f8229f5dd9f4bde62f3751f4。已有 AGENTS.md 修改与未跟踪文件保留。[初始快照](../artifacts/task048/baseline.json)与终检一致。CP014 父包及安装 A 各 5/5，直接输入为 Task047 v2，sharedassets2.assets 全摘要为 6e3774dbbd5ae0b1a41c521dc51081a2ff48bc12a31c90d1a8c0f34b2114a99e。核对两版 047 包、旧报告绑定、审阅图与逆差分。未读写存档、启动游戏、改安装、提交 Git 或创建检查点。
+开始与结束 HEAD 为 d4f1e1cb1da41654f8229f5dd9f4bde62f3751f4。已有 AGENTS.md 修改与未跟踪文件保留。初始快照（仅本地）与终检一致。CP014 父包及安装 A 各 5/5，直接输入为 Task047 v2，sharedassets2.assets 全摘要为 6e3774dbbd5ae0b1a41c521dc51081a2ff48bc12a31c90d1a8c0f34b2114a99e。核对两版 047 包、旧报告绑定、审阅图与逆差分。未读写存档、启动游戏、改安装、提交 Git 或创建检查点。
 
 [映射](../reports/task048/mapping.json) → [允许清单](../artifacts/task048/r2/allow.json) → [构建](../artifacts/task048/r2/build.json) → [独立核验](../artifacts/task048/r2/audit.json) → [审阅绑定](../artifacts/task048/r2/plates.json)。
 
 - A 级。直接比较 2,193 个 Sprite。26 个允许引用中改变 24 个，S2:2267 与 S2:1393 两张眼白不变。序列化实际改变 22 个五官 Sprite 对象和 5 个专属图集对象。两须保留网格，只改 S2:101 共 1,412 个 BC3 块，前五级 mip 使用邻居保护，另 26 个图集条目不变。按对象及流区间复核差分。四文件变化，resources.assets.resS 不变。
 - B 级。重新解码 CP014 与最终包，累计 71 个 Sprite，集合与 047 v2 相同。FF09、九款发型、身体、职业装备及战斗资源均未在本轮改动。覆盖 69 个关联战斗引用，包括跨性别 F04/07/09、S2:1054。10 组待机与攻击回读帧逐像素、挂点记录一致。七项染色和复原通过。
-- 在隔离内存依次逆差分至 047 v2 和 CP014，五项哈希分别全匹配。该链只供候选恢复。安装前后仍为原版 A。[Task042、046 隔离测试](../artifacts/task048/tests.log) 18/18。终检可在根目录执行 `.\.venv\Scripts\python.exe -B scripts/task048_summary.py --r2`。
+- 在隔离内存依次逆差分至 047 v2 和 CP014，五项哈希分别全匹配。该链只供候选恢复。安装前后仍为原版 A。Task042、046 隔离测试（仅本地） 18/18。终检可在根目录执行 `.\.venv\Scripts\python.exe -B scripts/task048_summary.py --r2`。
 - 有效基线记录至首次终检 578 秒，不含前期阅读与最后文档整理。全程本地，Gemini 请求、接受、拒绝、挂起、不确定费用及支出均为零，任务余 USD 1。未核验账户余额，无人工介入。没有可靠额度或 token 读数。[续作记录](../artifacts/task048/resume.md)仅保存执行进度。
 
 建议先人工判断七件是否通过，再决定是否单独授权旧 MB09 修正及 MB03/04 唇线调整。保留 CP014，未开始下一任务。

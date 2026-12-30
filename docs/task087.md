@@ -27,7 +27,7 @@ Get-FileHash -LiteralPath .\reports\task087\delivery.json -Algorithm SHA256
 
 - A 取 `artifacts/task069/original/resources.assets` 和 `artifacts/task029/installation/original/` 中其余五件，聚合为 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。
 - T 仅取 `artifacts/task082/package/` 完整六件，聚合为 `2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e`。逐字节保留含女法师 B 网格的 T。未重做 M3 美术审计。
-- [全尺寸记录](../reports/task087/r01-full.jsonl) 的 `start`、`inputs`、`compiled-map` 含新旧源码摘要、十二件输入哈希、尺寸和编译清单摘要。交付说明由 [README-ZH.txt](../scripts/task087/README-ZH.txt) 转为 UTF-8 BOM 和 CRLF。
+- 全尺寸记录（仅本地） 的 `start`、`inputs`、`compiled-map` 含新旧源码摘要、十二件输入哈希、尺寸和编译清单摘要。交付说明由 [README-ZH.txt](../scripts/task087/README-ZH.txt) 转为 UTF-8 BOM 和 CRLF。
 - 选择不压缩的 `OAGPACK1`，便于流式复查。前 1024 字节是 ASCII，首行为 `OAGPACK1 A <聚合摘要>` 或 `OAGPACK1 T <聚合摘要>`。其后每行以单个空格分隔文件名、十进制长度、SHA-256，七行均以 LF 结束，余下头部补零。正文依次为 `resources.assets`、`sharedassets1.assets`、`sharedassets2.assets`，每件后紧跟同名 `.resS`，无尾部。入口以编译进程序的清单限定名称、偏移、长度和哈希。
 
 ## 隔离验收
@@ -44,7 +44,7 @@ Get-FileHash -LiteralPath .\reports\task087\delivery.json -Algorithm SHA256
 
 五次均退出 0，确认中文结果等待回车、静默独立回读及外部 Python 重新计算六件 SHA-256。每次检查另一库目录树、文件 ID、尺寸、时间戳、小文件内容和两库哨兵，另行核对两库大文件端点和五件包哈希。未见跨库变化。全尺寸测试结束时两个库均无活动日志或暂存文件。
 
-[小样记录](../reports/task087/r01-small.jsonl) 还覆盖了放错位置（12）、错误构建（11）、装卸缺 A（12）、安装前损坏 A 或 T（14）、无主混装（15）和未知内容（14）。拒绝时六件哈希及身份不变。已完成历史复制后仍可安装且旧记录保留，移走历史后可卸载。第三次替换后、写 DONE 前强制退出（90）。把活动记录、同样的混合内容和三件暂存复制到另一库后，卸载拒绝（15）且证据未改。原库按本地记录恢复到 A。小样 Library1 故意保留该外来中断现场，不得继续运行。
+小样记录（仅本地） 还覆盖了放错位置（12）、错误构建（11）、装卸缺 A（12）、安装前损坏 A 或 T（14）、无主混装（15）和未知内容（14）。拒绝时六件哈希及身份不变。已完成历史复制后仍可安装且旧记录保留，移走历史后可卸载。第三次替换后、写 DONE 前强制退出（90）。把活动记录、同样的混合内容和三件暂存复制到另一库后，卸载拒绝（15）且证据未改。原库按本地记录恢复到 A。小样 Library1 故意保留该外来中断现场，不得继续运行。
 
 两入口为 AMD64 PE32+ 原生控制台程序，`asInvoker`、无 CLR，只导入 kernel32、bcrypt、user32 和 advapi32。已比对 dumpbin 与 PE 读取结果，核查内嵌路径片段、版本、14 个摘要及 ASCII/UTF-16 盘符和开发路径，未发现固定主机路径或小样故障开关。共用定位器对 `X:\` 和带中文空格的 `M:\Games\本地 库\`、`R:\Games\本地 库\` 做纯字符串测试，另拒绝四个异常输入。两个真实测试目录均在 工作盘。未在其他物理盘或电脑运行。
 
@@ -66,9 +66,9 @@ Get-FileHash -LiteralPath .\reports\task087\delivery.json -Algorithm SHA256
 
 先核对小样 PASS 再运行 full。两入口共用 `main.cpp`，`OAG_INSTALL=1/0` 选择动作，`/utf-8 /EHsc /W4 /O2 /MT`、`/MACHINE:X64 /SUBSYSTEM:CONSOLE`，仅 small 定义 `OAG_SMALL`。完整编译参数见各报告的 command。隔离运行与独立检查由 [cases.py](../scripts/task087/cases.py) 完成。
 
-r01 的 `deliver.py stage r01` 核对两份 PASS、源码、输入、PE、库归属和无活动事务后，把第一库实测五件同卷移到 `artifacts\task087\r01\ready\OAG-Portable`，未带入 State。[暂存记录](../reports/task087/r01-stage.jsonl) 末项 STAGED_ONLY 是中间状态。`deliver.py publish r01` 先检查目标不存在，再按 [发布记录](../reports/task087/r01-publish.jsonl) 同卷改名到 `__WORK_VOLUME__\OAG-Portable.task087-r01`，复核后无覆盖改名到 `__WORK_VOLUME__\OAG-Portable`。两次均重新打开五件并验证。最终重验 CP019 输入，未从交付位置执行任何程序。
+r01 的 `deliver.py stage r01` 核对两份 PASS、源码、输入、PE、库归属和无活动事务后，把第一库实测五件同卷移到 `artifacts\task087\r01\ready\OAG-Portable`，未带入 State。暂存记录（仅本地） 末项 STAGED_ONLY 是中间状态。`deliver.py publish r01` 先检查目标不存在，再按 发布记录（仅本地） 同卷改名到 `__WORK_VOLUME__\OAG-Portable.task087-r01`，复核后无覆盖改名到 `__WORK_VOLUME__\OAG-Portable`。两次均重新打开五件并验证。最终重验 CP019 输入，未从交付位置执行任何程序。
 
-发布及独立复核后，[清理记录](../reports/task087/r01-retire.jsonl) 逐项记录已验身份和 SHA-256 的 14 个临时副本，仅移除了全尺寸两库的十二件目标和第二库的两件 pack，共 8,502,899,792 字节。保留测试日志、完成事务、编译结果、小样与输入。全尺寸现场已结束，不可作为可运行库。
+发布及独立复核后，清理记录（仅本地） 逐项记录已验身份和 SHA-256 的 14 个临时副本，仅移除了全尺寸两库的十二件目标和第二库的两件 pack，共 8,502,899,792 字节。保留测试日志、完成事务、编译结果、小样与输入。全尺寸现场已结束，不可作为可运行库。
 
 ## 断点复核与人工交接
 

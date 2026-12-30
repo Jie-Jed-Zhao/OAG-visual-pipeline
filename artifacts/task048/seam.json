@@ -1,0 +1,140 @@
+{
+ "A7": [
+  "9430b3bda806e2f538f8d61569cae6f630400c9693fca51171b32a39e7fa8e62",
+  {
+   "file": "S2",
+   "name": "Beard07_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -165,
+    -446
+   ],
+   "bbox": [
+    370,
+    392,
+    578,
+    576
+   ]
+  }
+ ],
+ "A8": [
+  "c9c2fbbd035197e481f0f8ecec322fe8949c0c607c97427226e89468f159fae3",
+  {
+   "file": "S2",
+   "name": "Beard08_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -374,
+    40
+   ],
+   "bbox": [
+    376,
+    425,
+    579,
+    584
+   ]
+  }
+ ],
+ "CP7": [
+  "9430b3bda806e2f538f8d61569cae6f630400c9693fca51171b32a39e7fa8e62",
+  {
+   "file": "S2",
+   "name": "Beard07_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -165,
+    -446
+   ],
+   "bbox": [
+    370,
+    392,
+    578,
+    576
+   ]
+  }
+ ],
+ "CP8": [
+  "c9c2fbbd035197e481f0f8ecec322fe8949c0c607c97427226e89468f159fae3",
+  {
+   "file": "S2",
+   "name": "Beard08_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -374,
+    40
+   ],
+   "bbox": [
+    376,
+    425,
+    579,
+    584
+   ]
+  }
+ ],
+ "0477": [
+  "9430b3bda806e2f538f8d61569cae6f630400c9693fca51171b32a39e7fa8e62",
+  {
+   "file": "S2",
+   "name": "Beard07_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -165,
+    -446
+   ],
+   "bbox": [
+    370,
+    392,
+    578,
+    576
+   ]
+  }
+ ],
+ "0478": [
+  "c9c2fbbd035197e481f0f8ecec322fe8949c0c607c97427226e89468f159fae3",
+  {
+   "file": "S2",
+   "name": "Beard08_Portrait",
+   "texture": 101,
+   "atlas": 7012,
+   "size": [
+    1024,
+    1024
+   ],
+   "translation": [
+    -374,
+    40
+   ],
+   "bbox": [
+    376,
+    425,
+    579,
+    584
+   ]
+  }
+ ]
+}

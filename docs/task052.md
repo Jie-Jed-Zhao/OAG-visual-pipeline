@@ -2,7 +2,7 @@
 
 2026-12-24 NZDT · M3-3 · **READY FOR HUMAN ART REVIEW**
 
-仅选 [r2 五文件包](../artifacts/task052/r2/package/)。上层 package 是内部首包。人工已选定 Task051 C1，认可位置、鼻梁、体积与阴影，要求去掉深肤上的白点。A1 可接受，未采用。r2 待人工美术验收。
+仅选 r2 五文件包（仅本地）。上层 package 是内部首包。人工已选定 Task051 C1，认可位置、鼻梁、体积与阴影，要求去掉深肤上的白点。A1 可接受，未采用。r2 待人工美术验收。
 
 ## 看图
 
@@ -12,7 +12,7 @@
 
 ## 来源与修正
 
-[索引、候选及图版 SHA-256](../reports/task052/summary.json) · [原稿及笔触](../artifacts/task052/r2/source.json) · [续作记录](../artifacts/task052/resume.md)
+索引、候选及图版 SHA-256（仅本地） · [原稿及笔触](../artifacts/task052/r2/source.json) · [续作记录](../artifacts/task052/resume.md)
 
 基线 HEAD c72c136809cefcd3947ee0e6ba6d3e817eba803f。CP015 为 artifacts/task048/r2/package，直接输入为 artifacts/task050/package。对照 051 实验清单和源代码，逐字节复现 C1 两层。1300 画布从左上计，鼻尖转折 (638,575)，相对旧版左 13 上 10。共享头 S2:11439 中 S1:2385 乘肤色、S1:2101 乘阴影色、S1:2303 轮廓不染色。原轮廓的 RGBA (255,246,232,175) 浅亮笔触在深肤上形成独立白点。仅移除该绘制指令后按原 9 倍采样和位移重绘，阴影稿逐字节不变，保留鼻梁与鼻底。未改全局染色。
 
@@ -22,7 +22,7 @@
 
 ## 工程核验
 
-- [允许清单](../artifacts/task052/r2/allow.json) · [构建](../artifacts/task052/r2/build.json) · [独立差分](../artifacts/task052/r2/audit.json) · [两级恢复](../artifacts/task052/r2/recovery.json)。唯一改变的文件 sharedassets1.assets.resS，SHA-256 为 1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300。
+- [允许清单](../artifacts/task052/r2/allow.json) · [构建](../artifacts/task052/r2/build.json) · [独立差分](../artifacts/task052/r2/audit.json) · 两级恢复（仅本地）。唯一改变的文件 sharedassets1.assets.resS，SHA-256 为 1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300。
 - S1:59 纹理、图集 S1:43872。mip 0–4 各改 88、35、16、7、4 个块，合计 150。按新旧笔触非透明像素独立反查块地址，未触及邻项矩形。BC3 共用 4×4 颜色端点，可能连带改变透明边缘 RGB。顶层解码差分包围盒分别为阴影 (615,552)–(655,596)、轮廓 (617,555)–(653,593)，均在授权鼻区内。元数据、中心轴点、100 PPU、图集位置、几何及其余四文件不变。
 - 独立加载 CP015、050 r1、052 r2，各查 2612 个 Sprite。增量只有两层，累计 44 项恰为原 42 加两层。340 个战斗 Sprite、七个纹理邻项、全部独立五官与 MB09 保持原结果。F13/14 男女共享关系不变。隔离内存逆差分至 050 r1、CP015 各 5/5。Task042/046 隔离回归 18/18，13.157 秒。前后安装 A、两套父包均各 5/5，历史证据绑定通过。
 - 脚本 scripts/task052_ 前缀，base 核验与重绘，build 生成首包，refine 生成 r2，audit、review、summary 终版使用 --r2。已完成目录勿重复写包。首次时标 14:13:15，末次完整性核验 14:20:42，含等待与并行。人工执行干预 0，Gemini 0 次、0 美元、未决 0。静态覆盖仍为 54/98，正式检查点 42/98。

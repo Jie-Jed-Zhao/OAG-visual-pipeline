@@ -1,0 +1,127 @@
+{
+  "task": "043",
+  "status": "Offline / awaiting Human and Mira",
+  "baseline": "CP013 3abb11f",
+  "selected": "Archer M r1/v2",
+  "classes": 27,
+  "uniqueVisible": 2415,
+  "empty": 2,
+  "duplicateGroups": 16,
+  "poses": [
+    "Idle",
+    "Attack",
+    "Hit",
+    "Casting1",
+    "Hostile_Casting",
+    "AttackAlt"
+  ],
+  "combinations": [
+    [
+      29,
+      2,
+      9
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      12,
+      5,
+      4
+    ],
+    [
+      24,
+      6,
+      2
+    ]
+  ],
+  "gemini": {
+    "requests": 0,
+    "usd": 0,
+    "limitUSD": 1,
+    "externalInputs": [],
+    "records": []
+  },
+  "images": {
+    "plates/01-overview.png": "5459b512b5a13c22d3acb54b8c2906b23d0066b36f421447a237027439da3626",
+    "plates/02-portrait.png": "203ea0ecb82fdd93ba4860896de51f6edfdf4b9c9636a69ec31ea4a7150e5dc7",
+    "plates/03-detail.png": "34350391352e1bb8e1d4a56a7a967b1107f0f4c3479c13d00b91e8cf8ca021ee",
+    "plates/04-poses.png": "5ea39eb17a301662f95f39be60c11de5e609aa45aee79ab8d2fb589f659679d0",
+    "plates/05-scale.png": "0390b79212021daee66ebb7097c82bececf68be45995719cc83a430783b35a29",
+    "plates/06-fit.png": "995d6b3b9fd91c1c9e82bf63f41a0857338f927c5c24d2862be13e03645a27f6",
+    "review/07-ui.png": "395628616bcd7a76f79d4a1b8152478dc8685a79af2192f9871370d74877a849"
+  },
+  "proof": {
+    "audit.json": "6e571367889f2f883edfc2003ba81683f67d59ce452d8585a414318b2f306ba2",
+    "build.json": "9d6f6bb811bd78d6672a30d8c317c6cdfa5ef27ab6ed9b8d2f9b88b78e153d78",
+    "plates.json": "0240862bd40f663e6819993e3d3162b04ab321c2e75217b25324fa66105be63f",
+    "sample.json": "25d40b8460c1709e7f94f460ddb9fb539c779094e9c3829153445d3cfce8ad78",
+    "reuse.json": "f402ef14756408346752e7d062b6e16200dc89f21420f2e0129068e34eb196c2",
+    "routes.json": "5cf5c3697187426401f129986cb60c5c238b4fcfc7536bdad477c1feaf2c7c3a",
+    "requirements.json": "2cbd4e244ae7b900dea56cdd92fd2b4ab87766385be97cc63c10157978951f2c",
+    "inventory.json": "6ffd6225e74a5bf111d851be14f8fb58930e5c8aac11266018d217c92a7b8241"
+  },
+  "checked": 1963,
+  "protected": 120,
+  "changed": [
+    "R:1505",
+    "R:1559",
+    "R:1607",
+    "R:1696",
+    "R:1726",
+    "R:1826",
+    "R:1884",
+    "R:1902",
+    "R:1913",
+    "R:1918",
+    "R:1930",
+    "R:1944",
+    "R:1946",
+    "R:2013",
+    "R:2040",
+    "R:2154",
+    "R:2169",
+    "R:2216",
+    "R:2229",
+    "R:2247",
+    "R:2316",
+    "R:2376",
+    "R:2379",
+    "R:2389",
+    "R:2477",
+    "R:2516",
+    "R:3120",
+    "R:3735",
+    "R:3835",
+    "R:3888",
+    "R:4041",
+    "R:4045",
+    "R:4142",
+    "R:4167",
+    "R:4428",
+    "R:4505",
+    "R:4529",
+    "R:4557",
+    "R:4714",
+    "R:4739",
+    "R:4765"
+  ],
+  "blocks": 58899,
+  "candidate": {
+    "resources.assets.resS": "3e8b5f67ae26c6f54161f3a01656b3020869df0360ed5846b208666e6224f191",
+    "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+    "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+    "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349"
+  },
+  "restored": {
+    "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+    "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+    "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "saveUnchanged": true
+}

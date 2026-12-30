@@ -1,0 +1,3571 @@
+{
+ "parent": {
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets.resS": "a48df34ea243af7f057f605e1f8cbaf97bc067d57c0772543ab284fa5b1d6ac8",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "inventory": {
+  "MH01": {
+   "row": "S2:7487",
+   "gender": 2,
+   "root": "S2:3559",
+   "consumers": [
+    "S2:7487"
+   ],
+   "static": [
+    "S2:2052",
+    "S2:1308",
+    "S2:1342",
+    null
+   ],
+   "battle": {
+    "S2:6067": {
+     "sprite": "S2:1097",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3559"
+     ]
+    },
+    "S2:6199": {
+     "sprite": "S2:1098",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3559"
+     ]
+    },
+    "S2:6090": {
+     "sprite": "S2:2505",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3559"
+     ]
+    },
+    "S2:5883": {
+     "sprite": "S2:2441",
+     "order": 133,
+     "tint": null,
+     "uses": [
+      "S2:3559"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6199",
+    "S2:6090"
+   ],
+   "count": 1
+  },
+  "FH01": {
+   "row": "S2:7487",
+   "gender": 2,
+   "root": "S2:3559",
+   "consumers": [
+    "S2:7487"
+   ],
+   "static": [
+    "S2:1322",
+    "S2:1488",
+    "S2:1989",
+    null
+   ],
+   "battle": {
+    "S2:6067": {
+     "sprite": "S2:1097",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3559"
+     ]
+    },
+    "S2:6199": {
+     "sprite": "S2:1098",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3559"
+     ]
+    },
+    "S2:6090": {
+     "sprite": "S2:2505",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3559"
+     ]
+    },
+    "S2:5883": {
+     "sprite": "S2:2441",
+     "order": 133,
+     "tint": null,
+     "uses": [
+      "S2:3559"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6199",
+    "S2:6090"
+   ],
+   "count": 1
+  },
+  "MH02": {
+   "row": "S2:7488",
+   "gender": 0,
+   "root": "S2:3473",
+   "consumers": [
+    "S2:7488"
+   ],
+   "static": [
+    "S2:1686",
+    "S2:1709",
+    "S2:2147",
+    null
+   ],
+   "battle": {
+    "S2:5931": {
+     "sprite": "S2:1108",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3473"
+     ]
+    },
+    "S2:6139": {
+     "sprite": "S2:2357",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3473"
+     ]
+    },
+    "S2:5996": {
+     "sprite": "S2:2503",
+     "order": 133,
+     "tint": null,
+     "uses": [
+      "S2:3473"
+     ]
+    },
+    "S2:6255": {
+     "sprite": "S2:1021",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3473"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6255",
+    "S2:6139"
+   ],
+   "count": 1
+  },
+  "FH02": {
+   "row": "S2:7488",
+   "gender": 0,
+   "root": "S2:3473",
+   "consumers": [
+    "S2:7488"
+   ],
+   "static": [
+    "S2:1318",
+    "S2:1153",
+    "S2:1815",
+    null
+   ],
+   "battle": {
+    "S2:5931": {
+     "sprite": "S2:1108",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3473"
+     ]
+    },
+    "S2:6139": {
+     "sprite": "S2:2357",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3473"
+     ]
+    },
+    "S2:5996": {
+     "sprite": "S2:2503",
+     "order": 133,
+     "tint": null,
+     "uses": [
+      "S2:3473"
+     ]
+    },
+    "S2:6255": {
+     "sprite": "S2:1021",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3473"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6255",
+    "S2:6139"
+   ],
+   "count": 1
+  },
+  "MH03": {
+   "row": "S2:7489",
+   "gender": 1,
+   "root": "S2:2593",
+   "consumers": [
+    "S2:7489"
+   ],
+   "static": [
+    "S1:1732",
+    "S1:2287",
+    "S1:2420",
+    null,
+    "S1:1779"
+   ],
+   "battle": {
+    "S2:5976": {
+     "sprite": "S2:1053",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:2593"
+     ]
+    },
+    "S2:6126": {
+     "sprite": "S2:1007",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2593"
+     ]
+    },
+    "S2:6252": {
+     "sprite": "S2:2344",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2593"
+     ]
+    },
+    "S2:6179": {
+     "sprite": "S2:2406",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2593"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6252",
+    "S2:6179",
+    "S2:6126"
+   ],
+   "count": 2
+  },
+  "FH03": {
+   "row": "S2:7489",
+   "gender": 1,
+   "root": "S2:2593",
+   "consumers": [
+    "S2:7489"
+   ],
+   "static": [
+    "S1:1719",
+    "S1:2500",
+    "S1:2185",
+    null,
+    "S1:2307"
+   ],
+   "battle": {
+    "S2:5976": {
+     "sprite": "S2:1053",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:2593"
+     ]
+    },
+    "S2:6126": {
+     "sprite": "S2:1007",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2593"
+     ]
+    },
+    "S2:6252": {
+     "sprite": "S2:2344",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2593"
+     ]
+    },
+    "S2:6179": {
+     "sprite": "S2:2406",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2593"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6252",
+    "S2:6179",
+    "S2:6126"
+   ],
+   "count": 2
+  },
+  "MH04": {
+   "row": "S2:7490",
+   "gender": 1,
+   "root": "S2:2756",
+   "consumers": [
+    "S2:7490"
+   ],
+   "static": [
+    "S2:1364",
+    "S2:1306",
+    "S2:1486",
+    null,
+    "S2:2029"
+   ],
+   "battle": {
+    "S2:6009": {
+     "sprite": "S2:2498",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2756"
+     ]
+    },
+    "S2:5900": {
+     "sprite": "S2:954",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:2756"
+     ]
+    },
+    "S2:6065": {
+     "sprite": "S2:1024",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2756"
+     ]
+    },
+    "S2:6079": {
+     "sprite": "S2:2458",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2756"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6065",
+    "S2:6079",
+    "S2:6009"
+   ],
+   "count": 2
+  },
+  "FH04": {
+   "row": "S2:7490",
+   "gender": 1,
+   "root": "S2:2756",
+   "consumers": [
+    "S2:7490"
+   ],
+   "static": [
+    "S2:1623",
+    "S2:1781",
+    "S2:1297",
+    null,
+    "S2:1783"
+   ],
+   "battle": {
+    "S2:6009": {
+     "sprite": "S2:2498",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2756"
+     ]
+    },
+    "S2:5900": {
+     "sprite": "S2:954",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:2756"
+     ]
+    },
+    "S2:6065": {
+     "sprite": "S2:1024",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2756"
+     ]
+    },
+    "S2:6079": {
+     "sprite": "S2:2458",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2756"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6065",
+    "S2:6079",
+    "S2:6009"
+   ],
+   "count": 2
+  },
+  "MH05": {
+   "row": "S2:7491",
+   "gender": 2,
+   "root": "S2:3320",
+   "consumers": [
+    "S2:7491"
+   ],
+   "static": [
+    "S2:1943",
+    "S2:1551",
+    "S2:1386",
+    null
+   ],
+   "battle": {
+    "S2:5934": {
+     "sprite": "S2:1062",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3320"
+     ]
+    },
+    "S2:5914": {
+     "sprite": "S2:2365",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3320"
+     ]
+    },
+    "S2:6076": {
+     "sprite": "S2:1054",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3320"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6076",
+    "S2:5914"
+   ],
+   "count": 1
+  },
+  "FH05": {
+   "row": "S2:7491",
+   "gender": 2,
+   "root": "S2:3320",
+   "consumers": [
+    "S2:7491"
+   ],
+   "static": [
+    "S2:1298",
+    "S2:1597",
+    "S2:2004",
+    null
+   ],
+   "battle": {
+    "S2:5934": {
+     "sprite": "S2:1062",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3320"
+     ]
+    },
+    "S2:5914": {
+     "sprite": "S2:2365",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3320"
+     ]
+    },
+    "S2:6076": {
+     "sprite": "S2:1054",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3320"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6076",
+    "S2:5914"
+   ],
+   "count": 1
+  },
+  "MH06": {
+   "row": "S2:7492",
+   "gender": 0,
+   "root": "S2:3444",
+   "consumers": [
+    "S2:7492"
+   ],
+   "static": [
+    "S2:1689",
+    "S2:1733",
+    "S2:1176",
+    null,
+    "S2:1310"
+   ],
+   "battle": {
+    "S2:6062": {
+     "sprite": "S2:2471",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3444"
+     ]
+    },
+    "S2:5871": {
+     "sprite": "S2:2370",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3444"
+     ]
+    },
+    "S2:6130": {
+     "sprite": "S2:2473",
+     "order": 111,
+     "tint": "shade",
+     "uses": [
+      "S2:3444"
+     ]
+    },
+    "S2:6243": {
+     "sprite": "S2:1025",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3444"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6243",
+    "S2:6130",
+    "S2:6062"
+   ],
+   "count": 2
+  },
+  "FH06": {
+   "row": "S2:7492",
+   "gender": 0,
+   "root": "S2:3444",
+   "consumers": [
+    "S2:7492"
+   ],
+   "static": [
+    "S2:1816",
+    "S2:1158",
+    "S2:2141",
+    null,
+    "S2:1602"
+   ],
+   "battle": {
+    "S2:6062": {
+     "sprite": "S2:2471",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3444"
+     ]
+    },
+    "S2:5871": {
+     "sprite": "S2:2370",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3444"
+     ]
+    },
+    "S2:6130": {
+     "sprite": "S2:2473",
+     "order": 111,
+     "tint": "shade",
+     "uses": [
+      "S2:3444"
+     ]
+    },
+    "S2:6243": {
+     "sprite": "S2:1025",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3444"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6243",
+    "S2:6130",
+    "S2:6062"
+   ],
+   "count": 2
+  },
+  "MH07": {
+   "row": "S2:7493",
+   "gender": 0,
+   "root": "S2:3960",
+   "consumers": [
+    "S2:7493"
+   ],
+   "static": [
+    "S2:2121",
+    "S2:2117",
+    "S2:1906",
+    null
+   ],
+   "battle": {
+    "S2:5832": {
+     "sprite": "S2:1056",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3960"
+     ]
+    },
+    "S2:5923": {
+     "sprite": "S2:2459",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3960"
+     ]
+    },
+    "S2:6253": {
+     "sprite": "S2:2523",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3960"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5832",
+    "S2:6253"
+   ],
+   "count": 1
+  },
+  "FH07": {
+   "row": "S2:7493",
+   "gender": 0,
+   "root": "S2:3960",
+   "consumers": [
+    "S2:7493"
+   ],
+   "static": [
+    "S2:1441",
+    "S2:1220",
+    "S2:1863",
+    null
+   ],
+   "battle": {
+    "S2:5832": {
+     "sprite": "S2:1056",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3960"
+     ]
+    },
+    "S2:5923": {
+     "sprite": "S2:2459",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3960"
+     ]
+    },
+    "S2:6253": {
+     "sprite": "S2:2523",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3960"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5832",
+    "S2:6253"
+   ],
+   "count": 1
+  },
+  "MH08": {
+   "row": "S2:7494",
+   "gender": 2,
+   "root": "S2:2665",
+   "consumers": [
+    "S2:7494"
+   ],
+   "static": [
+    "S2:1414",
+    "S2:1780",
+    "S2:2034",
+    null,
+    "S2:1690"
+   ],
+   "battle": {
+    "S2:6219": {
+     "sprite": "S2:2455",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2665"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6219"
+   ],
+   "count": 1
+  },
+  "FH08": {
+   "row": "S2:7494",
+   "gender": 2,
+   "root": "S2:2665",
+   "consumers": [
+    "S2:7494"
+   ],
+   "static": [
+    "S2:1161",
+    "S2:1423",
+    "S2:2027",
+    null
+   ],
+   "battle": {
+    "S2:6219": {
+     "sprite": "S2:2455",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2665"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6219"
+   ],
+   "count": 1
+  },
+  "MH09": {
+   "row": "S2:7495",
+   "gender": 2,
+   "root": "S2:2630",
+   "consumers": [
+    "S2:7495"
+   ],
+   "static": [
+    "S2:1946",
+    "S2:1677",
+    "S2:2072",
+    null,
+    "S2:1933"
+   ],
+   "battle": {
+    "S2:6081": {
+     "sprite": "S2:1034",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2630"
+     ]
+    },
+    "S2:6040": {
+     "sprite": "S2:1143",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2630"
+     ]
+    },
+    "S2:6188": {
+     "sprite": "S2:2395",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2630"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6081",
+    "S2:6188",
+    "S2:6040"
+   ],
+   "count": 2
+  },
+  "FH09": {
+   "row": "S2:7495",
+   "gender": 2,
+   "root": "S2:2630",
+   "consumers": [
+    "S2:7495"
+   ],
+   "static": [
+    "S2:1958",
+    "S2:1451",
+    "S2:1961",
+    null,
+    "S2:2280"
+   ],
+   "battle": {
+    "S2:6081": {
+     "sprite": "S2:1034",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2630"
+     ]
+    },
+    "S2:6040": {
+     "sprite": "S2:1143",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2630"
+     ]
+    },
+    "S2:6188": {
+     "sprite": "S2:2395",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2630"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6081",
+    "S2:6188",
+    "S2:6040"
+   ],
+   "count": 2
+  },
+  "MH10": {
+   "row": "S2:7496",
+   "gender": 2,
+   "root": "S2:3338",
+   "consumers": [
+    "S2:7496"
+   ],
+   "static": [
+    "S2:1660",
+    "S2:1434",
+    "S2:1741",
+    null,
+    "S2:1512"
+   ],
+   "battle": {
+    "S2:5860": {
+     "sprite": "S2:967",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3338"
+     ]
+    },
+    "S2:6000": {
+     "sprite": "S2:2457",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3338"
+     ]
+    },
+    "S2:6007": {
+     "sprite": "S2:2378",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3338"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6000",
+    "S2:6007"
+   ],
+   "count": 1
+  },
+  "FH11": {
+   "row": "S2:7497",
+   "gender": 1,
+   "root": "S2:2930",
+   "consumers": [
+    "S2:7497"
+   ],
+   "static": [
+    "S2:2256",
+    "S2:1658",
+    "S2:1970",
+    null,
+    "S2:1924"
+   ],
+   "battle": {
+    "S2:5967": {
+     "sprite": "S2:2321",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:2930"
+     ]
+    },
+    "S2:6078": {
+     "sprite": "S2:2481",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:2930"
+     ]
+    },
+    "S2:5995": {
+     "sprite": "S2:1078",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2930"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6078",
+    "S2:5995"
+   ],
+   "count": 1
+  },
+  "MH12": {
+   "row": "S2:7498",
+   "gender": 2,
+   "root": "S2:3826",
+   "consumers": [
+    "S2:7498"
+   ],
+   "static": [
+    "S2:1403",
+    "S2:1856",
+    "S2:2276",
+    null,
+    "S2:1757"
+   ],
+   "battle": {
+    "S2:5898": {
+     "sprite": "S2:2379",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3826"
+     ]
+    },
+    "S2:6020": {
+     "sprite": "S2:2363",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3826"
+     ]
+    },
+    "S2:5925": {
+     "sprite": "S2:2506",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3826"
+     ]
+    },
+    "S2:6138": {
+     "sprite": "S2:1037",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3826"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6020",
+    "S2:6138",
+    "S2:5925"
+   ],
+   "count": 2
+  },
+  "FH13": {
+   "row": "S2:7499",
+   "gender": 1,
+   "root": "S2:3732",
+   "consumers": [
+    "S2:7499"
+   ],
+   "static": [
+    "S2:2120",
+    "S2:1467",
+    "S2:1926",
+    null,
+    "S2:1656"
+   ],
+   "battle": {
+    "S2:5948": {
+     "sprite": "S2:1012",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3732"
+     ]
+    },
+    "S2:6174": {
+     "sprite": "S2:1125",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3732"
+     ]
+    },
+    "S2:6155": {
+     "sprite": "S2:1089",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3732"
+     ]
+    },
+    "S2:5952": {
+     "sprite": "S2:1048",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3732"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6174",
+    "S2:5952",
+    "S2:6155"
+   ],
+   "count": 2
+  },
+  "MH14": {
+   "row": "S2:7500",
+   "gender": 2,
+   "root": "S2:3578",
+   "consumers": [
+    "S2:7500"
+   ],
+   "static": [
+    "S2:1254",
+    "S2:2019",
+    "S2:2038",
+    null
+   ],
+   "battle": {
+    "S2:6123": {
+     "sprite": "S2:2426",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3578"
+     ]
+    },
+    "S2:5880": {
+     "sprite": "S2:2452",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3578"
+     ]
+    },
+    "S2:5978": {
+     "sprite": "S2:2438",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3578"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5880",
+    "S2:5978"
+   ],
+   "count": 1
+  },
+  "FH15": {
+   "row": "S2:7501",
+   "gender": 1,
+   "root": "S2:3481",
+   "consumers": [
+    "S2:7501"
+   ],
+   "static": [
+    "S2:1415",
+    "S2:1615",
+    "S2:1950",
+    null,
+    "S2:1449"
+   ],
+   "battle": {
+    "S2:5893": {
+     "sprite": "S2:2326",
+     "order": 132,
+     "tint": null,
+     "uses": [
+      "S2:3481"
+     ]
+    },
+    "S2:5989": {
+     "sprite": "S2:2442",
+     "order": 131,
+     "tint": "hair",
+     "uses": [
+      "S2:3481"
+     ]
+    },
+    "S2:6238": {
+     "sprite": "S2:1090",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:3481"
+     ]
+    },
+    "S2:6055": {
+     "sprite": "S2:1061",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3481"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5989",
+    "S2:6055",
+    "S2:6238"
+   ],
+   "count": 2
+  },
+  "FH16": {
+   "row": "S2:7502",
+   "gender": 1,
+   "root": "S2:2884",
+   "consumers": [
+    "S2:7502"
+   ],
+   "static": [
+    "S2:1578",
+    "S2:2017",
+    "S2:2048",
+    null,
+    "S2:1858"
+   ],
+   "battle": {
+    "S2:6227": {
+     "sprite": "S2:2366",
+     "order": 134,
+     "tint": null,
+     "uses": [
+      "S2:2884"
+     ]
+    },
+    "S2:6061": {
+     "sprite": "S2:1000",
+     "order": 133,
+     "tint": "hair",
+     "uses": [
+      "S2:2884"
+     ]
+    },
+    "S2:6223": {
+     "sprite": "S2:1064",
+     "order": 112,
+     "tint": "shade",
+     "uses": [
+      "S2:2884"
+     ]
+    },
+    "S2:6164": {
+     "sprite": "S2:2330",
+     "order": 1,
+     "tint": "hair",
+     "uses": [
+      "S2:2884"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6061",
+    "S2:6164",
+    "S2:6223"
+   ],
+   "count": 2
+  },
+  "FH17": {
+   "row": "S2:7503",
+   "gender": 1,
+   "root": "S2:3077",
+   "consumers": [
+    "S2:7503"
+   ],
+   "static": [
+    "S2:2268",
+    "S2:1314",
+    "S2:1180",
+    null,
+    "S2:1198"
+   ],
+   "battle": {
+    "S2:6176": {
+     "sprite": "S2:2460",
+     "order": 133,
+     "tint": null,
+     "uses": [
+      "S2:3077"
+     ]
+    },
+    "S2:5977": {
+     "sprite": "S2:2472",
+     "order": 132,
+     "tint": "hair",
+     "uses": [
+      "S2:3077"
+     ]
+    },
+    "S2:5835": {
+     "sprite": "S2:995",
+     "order": 1,
+     "tint": "hair",
+     "uses": [
+      "S2:3077"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5977",
+    "S2:5835"
+   ],
+   "count": 2
+  },
+  "MH18": {
+   "row": "S2:7504",
+   "gender": 2,
+   "root": "S2:2853",
+   "consumers": [
+    "S2:7504"
+   ],
+   "static": [
+    "S2:2269",
+    "S2:2055",
+    null
+   ],
+   "battle": {
+    "S2:5882": {
+     "sprite": "S2:1038",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2853"
+     ]
+    },
+    "S2:6018": {
+     "sprite": "S2:1085",
+     "order": 110,
+     "tint": "shade",
+     "uses": [
+      "S2:2853"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5882",
+    "S2:6018"
+   ],
+   "count": 1
+  },
+  "MH19": {
+   "row": "S2:7505",
+   "gender": 2,
+   "root": "S2:2994",
+   "consumers": [
+    "S2:7505"
+   ],
+   "static": [
+    "S2:1861",
+    "S2:1591",
+    "S2:1221",
+    null,
+    "S2:2125"
+   ],
+   "battle": {
+    "S2:6115": {
+     "sprite": "S2:1113",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2994"
+     ]
+    },
+    "S2:6235": {
+     "sprite": "S2:2383",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:2994"
+     ]
+    },
+    "S2:5828": {
+     "sprite": "S2:2392",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2994"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6115",
+    "S2:5828",
+    "S2:6235"
+   ],
+   "count": 2
+  },
+  "MH20": {
+   "row": "S2:7506",
+   "gender": 2,
+   "root": "S2:3394",
+   "consumers": [
+    "S2:7506"
+   ],
+   "static": [
+    "S2:1659",
+    "S2:1405",
+    "S2:1873",
+    null
+   ],
+   "battle": {
+    "S2:6245": {
+     "sprite": "S2:2353",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3394"
+     ]
+    },
+    "S2:5813": {
+     "sprite": "S2:2522",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3394"
+     ]
+    },
+    "S2:6127": {
+     "sprite": "S2:2323",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3394"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5813",
+    "S2:6127"
+   ],
+   "count": 1
+  },
+  "FH21": {
+   "row": "S2:7507",
+   "gender": 1,
+   "root": "S2:2575",
+   "consumers": [
+    "S2:7507"
+   ],
+   "static": [
+    "S2:1853",
+    "S2:1769",
+    "S2:2153",
+    null,
+    "S2:1237"
+   ],
+   "battle": {
+    "S2:6082": {
+     "sprite": "S2:2414",
+     "order": 131,
+     "tint": null,
+     "uses": [
+      "S2:2575"
+     ]
+    },
+    "S2:5927": {
+     "sprite": "S2:2394",
+     "order": 130,
+     "tint": "hair",
+     "uses": [
+      "S2:2575"
+     ]
+    },
+    "S2:5816": {
+     "sprite": "S2:2403",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:2575"
+     ]
+    },
+    "S2:6198": {
+     "sprite": "S2:1088",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2575"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6198",
+    "S2:5927",
+    "S2:5816"
+   ],
+   "count": 2
+  },
+  "FH22": {
+   "row": "S2:7508",
+   "gender": 1,
+   "root": "S2:3781",
+   "consumers": [
+    "S2:7508"
+   ],
+   "static": [
+    "S2:1511",
+    "S2:1226",
+    "S2:1437",
+    null,
+    "S2:1181"
+   ],
+   "battle": {
+    "S2:5859": {
+     "sprite": "S2:992",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3781"
+     ]
+    },
+    "S2:6141": {
+     "sprite": "S2:962",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3781"
+     ]
+    },
+    "S2:6162": {
+     "sprite": "S2:2443",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3781"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5859",
+    "S2:6162",
+    "S2:6141"
+   ],
+   "count": 2
+  },
+  "MH23": {
+   "row": "S2:7509",
+   "gender": 2,
+   "root": "S2:3177",
+   "consumers": [
+    "S2:7509"
+   ],
+   "static": [
+    "S2:1823",
+    "S2:2184",
+    "S2:2249",
+    null,
+    "S2:1929"
+   ],
+   "battle": {
+    "S2:6169": {
+     "sprite": "S2:2334",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3177"
+     ]
+    },
+    "S2:6190": {
+     "sprite": "S2:2469",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3177"
+     ]
+    },
+    "S2:6161": {
+     "sprite": "S2:2331",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3177"
+     ]
+    },
+    "S2:5908": {
+     "sprite": "S2:1077",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3177"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6190",
+    "S2:5908",
+    "S2:6161"
+   ],
+   "count": 2
+  },
+  "MH24": {
+   "row": "S2:7510",
+   "gender": 2,
+   "root": "S2:2849",
+   "consumers": [
+    "S2:7510"
+   ],
+   "static": [
+    "S2:1430",
+    "S2:1655",
+    "S2:1775",
+    null
+   ],
+   "battle": {
+    "S2:6033": {
+     "sprite": "S2:2347",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:2849"
+     ]
+    },
+    "S2:5853": {
+     "sprite": "S2:2527",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2849"
+     ]
+    },
+    "S2:5842": {
+     "sprite": "S2:2354",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:2849"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5853",
+    "S2:5842"
+   ],
+   "count": 1
+  },
+  "FH25": {
+   "row": "S2:7511",
+   "gender": 1,
+   "root": "S2:3060",
+   "consumers": [
+    "S2:7511"
+   ],
+   "static": [
+    "S2:2233",
+    "S2:1224",
+    "S2:2284",
+    null,
+    "S2:1351"
+   ],
+   "battle": {
+    "S2:6004": {
+     "sprite": "S2:969",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3060"
+     ]
+    },
+    "S2:5811": {
+     "sprite": "S2:2418",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3060"
+     ]
+    },
+    "S2:5961": {
+     "sprite": "S2:1045",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3060"
+     ]
+    },
+    "S2:5946": {
+     "sprite": "S2:988",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3060"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5811",
+    "S2:5946",
+    "S2:5961"
+   ],
+   "count": 2
+  },
+  "FH26": {
+   "row": "S2:7512",
+   "gender": 1,
+   "root": "S2:3411",
+   "consumers": [
+    "S2:7512"
+   ],
+   "static": [
+    "S2:1519",
+    "S2:2241",
+    "S2:1455",
+    null,
+    "S2:2061"
+   ],
+   "battle": {
+    "S2:5889": {
+     "sprite": "S2:1144",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3411"
+     ]
+    },
+    "S2:6111": {
+     "sprite": "S2:1103",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3411"
+     ]
+    },
+    "S2:5921": {
+     "sprite": "S2:960",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3411"
+     ]
+    },
+    "S2:5947": {
+     "sprite": "S2:1106",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3411"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6111",
+    "S2:5947",
+    "S2:5921"
+   ],
+   "count": 2
+  },
+  "FH27": {
+   "row": "S2:7513",
+   "gender": 1,
+   "root": "S2:3447",
+   "consumers": [
+    "S2:7513"
+   ],
+   "static": [
+    "S2:2129",
+    "S2:2021",
+    "S2:1705",
+    null,
+    "S2:1947"
+   ],
+   "battle": {
+    "S2:6200": {
+     "sprite": "S2:2423",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3447"
+     ]
+    },
+    "S2:6002": {
+     "sprite": "S2:2419",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3447"
+     ]
+    },
+    "S2:6116": {
+     "sprite": "S2:2504",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3447"
+     ]
+    },
+    "S2:6129": {
+     "sprite": "S2:2508",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3447"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6129",
+    "S2:6002",
+    "S2:6116"
+   ],
+   "count": 2
+  },
+  "MH28": {
+   "row": "S2:7514",
+   "gender": 2,
+   "root": "S2:3392",
+   "consumers": [
+    "S2:7514"
+   ],
+   "static": [
+    "S2:2002",
+    "S2:1549",
+    "S2:2025",
+    null,
+    "S2:2030"
+   ],
+   "battle": {
+    "S2:6046": {
+     "sprite": "S2:2420",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3392"
+     ]
+    },
+    "S2:6204": {
+     "sprite": "S2:2337",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3392"
+     ]
+    },
+    "S2:6171": {
+     "sprite": "S2:2421",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3392"
+     ]
+    },
+    "S2:5831": {
+     "sprite": "S2:2520",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3392"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5831",
+    "S2:6204",
+    "S2:6171"
+   ],
+   "count": 2
+  },
+  "MH29": {
+   "row": "S2:7515",
+   "gender": 0,
+   "root": "S2:2709",
+   "consumers": [
+    "S2:7515"
+   ],
+   "static": [
+    "S2:1311",
+    "S2:1969",
+    "S2:2195",
+    null,
+    "S2:2279"
+   ],
+   "battle": {
+    "S2:5982": {
+     "sprite": "S2:1121",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:2709"
+     ]
+    },
+    "S2:6211": {
+     "sprite": "S2:2335",
+     "order": 121,
+     "tint": "hair",
+     "uses": [
+      "S2:2709"
+     ]
+    },
+    "S2:5951": {
+     "sprite": "S2:1030",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:2709"
+     ]
+    },
+    "S2:5941": {
+     "sprite": "S2:2528",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2709"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6211",
+    "S2:5941",
+    "S2:5951"
+   ],
+   "count": 2
+  },
+  "FH29": {
+   "row": "S2:7515",
+   "gender": 0,
+   "root": "S2:2709",
+   "consumers": [
+    "S2:7515"
+   ],
+   "static": [
+    "S2:1272",
+    "S2:2222",
+    "S2:1321",
+    null,
+    "S2:1671"
+   ],
+   "battle": {
+    "S2:5982": {
+     "sprite": "S2:1121",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:2709"
+     ]
+    },
+    "S2:6211": {
+     "sprite": "S2:2335",
+     "order": 121,
+     "tint": "hair",
+     "uses": [
+      "S2:2709"
+     ]
+    },
+    "S2:5951": {
+     "sprite": "S2:1030",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:2709"
+     ]
+    },
+    "S2:5941": {
+     "sprite": "S2:2528",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2709"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6211",
+    "S2:5941",
+    "S2:5951"
+   ],
+   "count": 2
+  },
+  "FH30": {
+   "row": "S2:7516",
+   "gender": 1,
+   "root": "S2:3956",
+   "consumers": [
+    "S2:7516"
+   ],
+   "static": [
+    "S2:2066",
+    "S2:1628",
+    "S2:1607",
+    null,
+    "S2:1801"
+   ],
+   "battle": {
+    "S2:5878": {
+     "sprite": "S2:963",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3956"
+     ]
+    },
+    "S2:6039": {
+     "sprite": "S2:2362",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3956"
+     ]
+    },
+    "S2:5910": {
+     "sprite": "S2:1148",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3956"
+     ]
+    },
+    "S2:5983": {
+     "sprite": "S2:1130",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3956"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6039",
+    "S2:5983",
+    "S2:5910"
+   ],
+   "count": 2
+  },
+  "MH31": {
+   "row": "S2:7517",
+   "gender": 2,
+   "root": "S2:3214",
+   "consumers": [
+    "S2:7517"
+   ],
+   "static": [
+    "S2:2183",
+    "S2:2012",
+    "S2:1682",
+    "S2:1548",
+    "S2:1747"
+   ],
+   "battle": {
+    "S2:5997": {
+     "sprite": "S2:2451",
+     "order": 141,
+     "tint": null,
+     "uses": [
+      "S2:3214"
+     ]
+    },
+    "S2:6023": {
+     "sprite": "S2:1094",
+     "order": 140,
+     "tint": "hair",
+     "uses": [
+      "S2:3214"
+     ]
+    },
+    "S2:5808": {
+     "sprite": "S2:972",
+     "order": 102,
+     "tint": "hair",
+     "uses": [
+      "S2:3214"
+     ]
+    },
+    "S2:5868": {
+     "sprite": "S2:1134",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3214"
+     ]
+    },
+    "S2:6242": {
+     "sprite": "S2:2475",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3214"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6023",
+    "S2:5808",
+    "S2:6242",
+    "S2:5868"
+   ],
+   "count": 3
+  },
+  "FH32": {
+   "row": "S2:7518",
+   "gender": 1,
+   "root": "S2:3424",
+   "consumers": [
+    "S2:7518"
+   ],
+   "static": [
+    "S2:1649",
+    "S2:2301",
+    "S2:2053",
+    null,
+    "S2:1600"
+   ],
+   "battle": {
+    "S2:6109": {
+     "sprite": "S2:991",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3424"
+     ]
+    },
+    "S2:6226": {
+     "sprite": "S2:2447",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3424"
+     ]
+    },
+    "S2:6231": {
+     "sprite": "S2:1140",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3424"
+     ]
+    },
+    "S2:6156": {
+     "sprite": "S2:1115",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3424"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6226",
+    "S2:6156",
+    "S2:6231"
+   ],
+   "count": 2
+  },
+  "MH33": {
+   "row": "S2:7519",
+   "gender": 2,
+   "root": "S2:3640",
+   "consumers": [
+    "S2:7519"
+   ],
+   "static": [
+    "S2:1712",
+    "S2:1236",
+    "S2:1479",
+    "S2:2086",
+    "S2:1902"
+   ],
+   "battle": {
+    "S2:5962": {
+     "sprite": "S2:1068",
+     "order": 141,
+     "tint": null,
+     "uses": [
+      "S2:3640"
+     ]
+    },
+    "S2:6239": {
+     "sprite": "S2:2360",
+     "order": 140,
+     "tint": "hair",
+     "uses": [
+      "S2:3640"
+     ]
+    },
+    "S2:6026": {
+     "sprite": "S2:1010",
+     "order": 102,
+     "tint": "hair",
+     "uses": [
+      "S2:3640"
+     ]
+    },
+    "S2:6177": {
+     "sprite": "S2:973",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3640"
+     ]
+    },
+    "S2:6034": {
+     "sprite": "S2:964",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3640"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6239",
+    "S2:6026",
+    "S2:6034",
+    "S2:6177"
+   ],
+   "count": 3
+  },
+  "FH34": {
+   "row": "S2:7520",
+   "gender": 1,
+   "root": "S2:3205",
+   "consumers": [
+    "S2:7520"
+   ],
+   "static": [
+    "S2:2260",
+    "S2:1692",
+    "S2:1582",
+    null,
+    "S2:1581"
+   ],
+   "battle": {
+    "S2:6194": {
+     "sprite": "S2:1136",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3205"
+     ]
+    },
+    "S2:6186": {
+     "sprite": "S2:2417",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3205"
+     ]
+    },
+    "S2:5891": {
+     "sprite": "S2:2492",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3205"
+     ]
+    },
+    "S2:5965": {
+     "sprite": "S2:2349",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3205"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6186",
+    "S2:5965",
+    "S2:5891"
+   ],
+   "count": 2
+  },
+  "FH35": {
+   "row": "S2:7521",
+   "gender": 1,
+   "root": "S2:2988",
+   "consumers": [
+    "S2:7521"
+   ],
+   "static": [
+    "S2:2075",
+    "S2:1566",
+    "S2:1179",
+    null,
+    "S2:1156"
+   ],
+   "battle": {
+    "S2:6059": {
+     "sprite": "S2:982",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:2988"
+     ]
+    },
+    "S2:6244": {
+     "sprite": "S2:1035",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2988"
+     ]
+    },
+    "S2:5966": {
+     "sprite": "S2:975",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:2988"
+     ]
+    },
+    "S2:6104": {
+     "sprite": "S2:1075",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2988"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6244",
+    "S2:6104",
+    "S2:5966"
+   ],
+   "count": 2
+  },
+  "FH36": {
+   "row": "S2:7522",
+   "gender": 1,
+   "root": "S2:3272",
+   "consumers": [
+    "S2:7522"
+   ],
+   "static": [
+    "S2:1667",
+    "S2:1384",
+    "S2:2190",
+    null,
+    "S2:1481"
+   ],
+   "battle": {
+    "S2:5957": {
+     "sprite": "S2:996",
+     "order": 121,
+     "tint": null,
+     "uses": [
+      "S2:3272"
+     ]
+    },
+    "S2:6064": {
+     "sprite": "S2:2450",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3272"
+     ]
+    },
+    "S2:5974": {
+     "sprite": "S2:1011",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3272"
+     ]
+    },
+    "S2:5834": {
+     "sprite": "S2:2425",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3272"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6064",
+    "S2:5834",
+    "S2:5974"
+   ],
+   "count": 2
+  },
+  "MH37": {
+   "row": "S2:7523",
+   "gender": 2,
+   "root": "S2:3440",
+   "consumers": [
+    "S2:7523"
+   ],
+   "static": [
+    "S2:1980",
+    "S2:1887",
+    null,
+    null,
+    "S2:1396"
+   ],
+   "battle": {
+    "S2:5987": {
+     "sprite": "S2:2480",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3440"
+     ]
+    },
+    "S2:6028": {
+     "sprite": "S2:1023",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3440"
+     ]
+    },
+    "S2:5972": {
+     "sprite": "S2:2467",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3440"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5987",
+    "S2:5972",
+    "S2:6028"
+   ],
+   "count": 2
+  },
+  "MH38": {
+   "row": "S2:7524",
+   "gender": 2,
+   "root": "S2:3590",
+   "consumers": [
+    "S2:7524"
+   ],
+   "static": [
+    "S2:1555",
+    "S2:2116",
+    null,
+    "S2:1605",
+    "S2:2037"
+   ],
+   "battle": {
+    "S2:5932": {
+     "sprite": "S2:999",
+     "order": 140,
+     "tint": "hair",
+     "uses": [
+      "S2:3590"
+     ]
+    },
+    "S2:5857": {
+     "sprite": "S2:1124",
+     "order": 102,
+     "tint": "hair",
+     "uses": [
+      "S2:3590"
+     ]
+    },
+    "S2:6105": {
+     "sprite": "S2:1080",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3590"
+     ]
+    },
+    "S2:6014": {
+     "sprite": "S2:1146",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3590"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5932",
+    "S2:5857",
+    "S2:6014",
+    "S2:6105"
+   ],
+   "count": 3
+  },
+  "MH39": {
+   "row": "S2:7525",
+   "gender": 2,
+   "root": "S2:3206",
+   "consumers": [
+    "S2:7525"
+   ],
+   "static": [
+    "S2:1764",
+    "S2:1496",
+    null,
+    "S2:1463",
+    "S2:1420"
+   ],
+   "battle": {
+    "S2:5821": {
+     "sprite": "S2:2340",
+     "order": 141,
+     "tint": null,
+     "uses": [
+      "S2:3206"
+     ]
+    },
+    "S2:6075": {
+     "sprite": "S2:1029",
+     "order": 140,
+     "tint": "hair",
+     "uses": [
+      "S2:3206"
+     ]
+    },
+    "S2:6093": {
+     "sprite": "S2:1112",
+     "order": 102,
+     "tint": "hair",
+     "uses": [
+      "S2:3206"
+     ]
+    },
+    "S2:5826": {
+     "sprite": "S2:2377",
+     "order": 100,
+     "tint": "shade",
+     "uses": [
+      "S2:3206"
+     ]
+    },
+    "S2:5924": {
+     "sprite": "S2:971",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3206"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6075",
+    "S2:6093",
+    "S2:5924",
+    "S2:5826"
+   ],
+   "count": 3
+  },
+  "FH41": {
+   "row": "S2:7527",
+   "gender": 1,
+   "root": "S2:2807",
+   "consumers": [
+    "S2:7527"
+   ],
+   "static": [
+    "S2:2198",
+    "S2:1571",
+    null,
+    "S2:2179",
+    "S2:2309"
+   ],
+   "battle": {
+    "S2:5926": {
+     "sprite": "S2:2382",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2807"
+     ]
+    },
+    "S2:6015": {
+     "sprite": "S2:1141",
+     "order": 1,
+     "tint": "hair",
+     "uses": [
+      "S2:2807"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5926",
+    "S2:6015"
+   ],
+   "count": 2
+  },
+  "FH42": {
+   "row": "S2:7528",
+   "gender": 1,
+   "root": "S2:3600",
+   "consumers": [
+    "S2:7528"
+   ],
+   "static": [
+    null,
+    "S2:1685",
+    null,
+    "S2:2071",
+    "S2:2300"
+   ],
+   "battle": {
+    "S2:6160": {
+     "sprite": "S2:955",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3600"
+     ]
+    },
+    "S2:6232": {
+     "sprite": "S2:961",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3600"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6160",
+    "S2:6232"
+   ],
+   "count": 2
+  },
+  "FH43": {
+   "row": "S2:7529",
+   "gender": 1,
+   "root": "S2:3548",
+   "consumers": [
+    "S2:7529"
+   ],
+   "static": [
+    null,
+    "S2:1341",
+    null,
+    "S2:1277",
+    "S2:1799"
+   ],
+   "battle": {
+    "S2:6170": {
+     "sprite": "S2:1107",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3548"
+     ]
+    },
+    "S2:5849": {
+     "sprite": "S2:2361",
+     "order": 102,
+     "tint": "hair",
+     "uses": [
+      "S2:3548"
+     ]
+    },
+    "S2:6250": {
+     "sprite": "S2:2489",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3548"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6170",
+    "S2:5849",
+    "S2:6250"
+   ],
+   "count": 3
+  },
+  "FH44": {
+   "row": "S2:7530",
+   "gender": 1,
+   "root": "S2:2701",
+   "consumers": [
+    "S2:7530"
+   ],
+   "static": [
+    "S2:1936",
+    "S2:1937",
+    "S2:1710",
+    null,
+    "S2:1513"
+   ],
+   "battle": {
+    "S2:5970": {
+     "sprite": "S2:2477",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2701"
+     ]
+    },
+    "S2:5998": {
+     "sprite": "S2:1055",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:2701"
+     ]
+    },
+    "S2:5887": {
+     "sprite": "S2:2373",
+     "order": -1,
+     "tint": null,
+     "uses": [
+      "S2:2701"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5970",
+    "S2:5998"
+   ],
+   "count": 2
+  },
+  "MH45": {
+   "row": "S2:7531",
+   "gender": 2,
+   "root": "S2:3695",
+   "consumers": [
+    "S2:7531"
+   ],
+   "static": [
+    null,
+    "S2:1862",
+    null,
+    "S2:2058",
+    "S2:2003"
+   ],
+   "battle": {
+    "S2:6125": {
+     "sprite": "S2:1003",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3695"
+     ]
+    },
+    "S2:6032": {
+     "sprite": "S2:1083",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3695"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6125",
+    "S2:6032"
+   ],
+   "count": 2
+  },
+  "MH46": {
+   "row": "S2:7532",
+   "gender": 2,
+   "root": "S2:3696",
+   "consumers": [
+    "S2:7532"
+   ],
+   "static": [
+    "S2:1480",
+    "S2:1688",
+    null,
+    "S2:1812",
+    "S2:1988"
+   ],
+   "battle": {
+    "S2:6121": {
+     "sprite": "S2:1052",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:3696"
+     ]
+    },
+    "S2:6097": {
+     "sprite": "S2:1009",
+     "order": 0,
+     "tint": "hair",
+     "uses": [
+      "S2:3696"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:6121",
+    "S2:6097"
+   ],
+   "count": 2
+  },
+  "MH47": {
+   "row": "S2:7533",
+   "gender": 2,
+   "root": "S2:2829",
+   "consumers": [
+    "S2:7533"
+   ],
+   "static": [
+    "S2:1509",
+    "S2:1404",
+    null,
+    "S2:2000",
+    null
+   ],
+   "battle": {
+    "S2:5922": {
+     "sprite": "S2:2390",
+     "order": 120,
+     "tint": "hair",
+     "uses": [
+      "S2:2829"
+     ]
+    },
+    "S2:6087": {
+     "sprite": "S2:1101",
+     "order": 102,
+     "tint": "hair",
+     "uses": [
+      "S2:2829"
+     ]
+    }
+   },
+   "tintRefs": [
+    "S2:5922",
+    "S2:6087"
+   ],
+   "count": 2
+  }
+ },
+ "uses": {
+  "S2:1180": [
+   [
+    "S2:7503",
+    "F"
+   ]
+  ],
+  "S2:1181": [
+   [
+    "S2:7508",
+    "F"
+   ]
+  ],
+  "S2:1198": [
+   [
+    "S2:7503",
+    "F"
+   ]
+  ],
+  "S2:1221": [
+   [
+    "S2:7505",
+    "M"
+   ]
+  ],
+  "S2:1224": [
+   [
+    "S2:7511",
+    "F"
+   ]
+  ],
+  "S2:1226": [
+   [
+    "S2:7508",
+    "F"
+   ]
+  ],
+  "S2:1236": [
+   [
+    "S2:7519",
+    "M"
+   ]
+  ],
+  "S2:1254": [
+   [
+    "S2:7500",
+    "M"
+   ]
+  ],
+  "S2:1277": [
+   [
+    "S2:7529",
+    "F"
+   ]
+  ],
+  "S2:1314": [
+   [
+    "S2:7503",
+    "F"
+   ]
+  ],
+  "S2:1341": [
+   [
+    "S2:7529",
+    "F"
+   ]
+  ],
+  "S2:1351": [
+   [
+    "S2:7511",
+    "F"
+   ]
+  ],
+  "S2:1384": [
+   [
+    "S2:7522",
+    "F"
+   ]
+  ],
+  "S2:1396": [
+   [
+    "S2:7523",
+    "M"
+   ]
+  ],
+  "S2:1404": [
+   [
+    "S2:7533",
+    "M"
+   ]
+  ],
+  "S2:1405": [
+   [
+    "S2:7506",
+    "M"
+   ]
+  ],
+  "S2:1420": [
+   [
+    "S2:7525",
+    "M"
+   ]
+  ],
+  "S2:1434": [
+   [
+    "S2:7496",
+    "M"
+   ]
+  ],
+  "S2:1437": [
+   [
+    "S2:7508",
+    "F"
+   ]
+  ],
+  "S2:1463": [
+   [
+    "S2:7525",
+    "M"
+   ]
+  ],
+  "S2:1467": [
+   [
+    "S2:7499",
+    "F"
+   ]
+  ],
+  "S2:1479": [
+   [
+    "S2:7519",
+    "M"
+   ]
+  ],
+  "S2:1480": [
+   [
+    "S2:7532",
+    "M"
+   ]
+  ],
+  "S2:1481": [
+   [
+    "S2:7522",
+    "F"
+   ]
+  ],
+  "S2:1496": [
+   [
+    "S2:7525",
+    "M"
+   ]
+  ],
+  "S2:1509": [
+   [
+    "S2:7533",
+    "M"
+   ]
+  ],
+  "S2:1511": [
+   [
+    "S2:7508",
+    "F"
+   ]
+  ],
+  "S2:1512": [
+   [
+    "S2:7496",
+    "M"
+   ]
+  ],
+  "S2:1548": [
+   [
+    "S2:7517",
+    "M"
+   ]
+  ],
+  "S2:1549": [
+   [
+    "S2:7514",
+    "M"
+   ]
+  ],
+  "S2:1555": [
+   [
+    "S2:7524",
+    "M"
+   ]
+  ],
+  "S2:1571": [
+   [
+    "S2:7527",
+    "F"
+   ]
+  ],
+  "S2:1578": [
+   [
+    "S2:7502",
+    "F"
+   ]
+  ],
+  "S2:1591": [
+   [
+    "S2:7505",
+    "M"
+   ]
+  ],
+  "S2:1605": [
+   [
+    "S2:7524",
+    "M"
+   ]
+  ],
+  "S2:1607": [
+   [
+    "S2:7516",
+    "F"
+   ]
+  ],
+  "S2:1628": [
+   [
+    "S2:7516",
+    "F"
+   ]
+  ],
+  "S2:1656": [
+   [
+    "S2:7499",
+    "F"
+   ]
+  ],
+  "S2:1658": [
+   [
+    "S2:7497",
+    "F"
+   ]
+  ],
+  "S2:1659": [
+   [
+    "S2:7506",
+    "M"
+   ]
+  ],
+  "S2:1660": [
+   [
+    "S2:7496",
+    "M"
+   ]
+  ],
+  "S2:1667": [
+   [
+    "S2:7522",
+    "F"
+   ]
+  ],
+  "S2:1682": [
+   [
+    "S2:7517",
+    "M"
+   ]
+  ],
+  "S2:1685": [
+   [
+    "S2:7528",
+    "F"
+   ]
+  ],
+  "S2:1688": [
+   [
+    "S2:7532",
+    "M"
+   ]
+  ],
+  "S2:1705": [
+   [
+    "S2:7513",
+    "F"
+   ]
+  ],
+  "S2:1712": [
+   [
+    "S2:7519",
+    "M"
+   ]
+  ],
+  "S2:1741": [
+   [
+    "S2:7496",
+    "M"
+   ]
+  ],
+  "S2:1747": [
+   [
+    "S2:7517",
+    "M"
+   ]
+  ],
+  "S2:1764": [
+   [
+    "S2:7525",
+    "M"
+   ]
+  ],
+  "S2:1799": [
+   [
+    "S2:7529",
+    "F"
+   ]
+  ],
+  "S2:1801": [
+   [
+    "S2:7516",
+    "F"
+   ]
+  ],
+  "S2:1812": [
+   [
+    "S2:7532",
+    "M"
+   ]
+  ],
+  "S2:1858": [
+   [
+    "S2:7502",
+    "F"
+   ]
+  ],
+  "S2:1861": [
+   [
+    "S2:7505",
+    "M"
+   ]
+  ],
+  "S2:1862": [
+   [
+    "S2:7531",
+    "M"
+   ]
+  ],
+  "S2:1873": [
+   [
+    "S2:7506",
+    "M"
+   ]
+  ],
+  "S2:1887": [
+   [
+    "S2:7523",
+    "M"
+   ]
+  ],
+  "S2:1902": [
+   [
+    "S2:7519",
+    "M"
+   ]
+  ],
+  "S2:1924": [
+   [
+    "S2:7497",
+    "F"
+   ]
+  ],
+  "S2:1926": [
+   [
+    "S2:7499",
+    "F"
+   ]
+  ],
+  "S2:1947": [
+   [
+    "S2:7513",
+    "F"
+   ]
+  ],
+  "S2:1970": [
+   [
+    "S2:7497",
+    "F"
+   ]
+  ],
+  "S2:1980": [
+   [
+    "S2:7523",
+    "M"
+   ]
+  ],
+  "S2:1988": [
+   [
+    "S2:7532",
+    "M"
+   ]
+  ],
+  "S2:2000": [
+   [
+    "S2:7533",
+    "M"
+   ]
+  ],
+  "S2:2002": [
+   [
+    "S2:7514",
+    "M"
+   ]
+  ],
+  "S2:2003": [
+   [
+    "S2:7531",
+    "M"
+   ]
+  ],
+  "S2:2012": [
+   [
+    "S2:7517",
+    "M"
+   ]
+  ],
+  "S2:2017": [
+   [
+    "S2:7502",
+    "F"
+   ]
+  ],
+  "S2:2019": [
+   [
+    "S2:7500",
+    "M"
+   ]
+  ],
+  "S2:2021": [
+   [
+    "S2:7513",
+    "F"
+   ]
+  ],
+  "S2:2025": [
+   [
+    "S2:7514",
+    "M"
+   ]
+  ],
+  "S2:2030": [
+   [
+    "S2:7514",
+    "M"
+   ]
+  ],
+  "S2:2037": [
+   [
+    "S2:7524",
+    "M"
+   ]
+  ],
+  "S2:2038": [
+   [
+    "S2:7500",
+    "M"
+   ]
+  ],
+  "S2:2048": [
+   [
+    "S2:7502",
+    "F"
+   ]
+  ],
+  "S2:2055": [
+   [
+    "S2:7504",
+    "M"
+   ]
+  ],
+  "S2:2058": [
+   [
+    "S2:7531",
+    "M"
+   ]
+  ],
+  "S2:2066": [
+   [
+    "S2:7516",
+    "F"
+   ]
+  ],
+  "S2:2071": [
+   [
+    "S2:7528",
+    "F"
+   ]
+  ],
+  "S2:2086": [
+   [
+    "S2:7519",
+    "M"
+   ]
+  ],
+  "S2:2116": [
+   [
+    "S2:7524",
+    "M"
+   ]
+  ],
+  "S2:2120": [
+   [
+    "S2:7499",
+    "F"
+   ]
+  ],
+  "S2:2125": [
+   [
+    "S2:7505",
+    "M"
+   ]
+  ],
+  "S2:2129": [
+   [
+    "S2:7513",
+    "F"
+   ]
+  ],
+  "S2:2179": [
+   [
+    "S2:7527",
+    "F"
+   ]
+  ],
+  "S2:2183": [
+   [
+    "S2:7517",
+    "M"
+   ]
+  ],
+  "S2:2190": [
+   [
+    "S2:7522",
+    "F"
+   ]
+  ],
+  "S2:2198": [
+   [
+    "S2:7527",
+    "F"
+   ]
+  ],
+  "S2:2233": [
+   [
+    "S2:7511",
+    "F"
+   ]
+  ],
+  "S2:2256": [
+   [
+    "S2:7497",
+    "F"
+   ]
+  ],
+  "S2:2268": [
+   [
+    "S2:7503",
+    "F"
+   ]
+  ],
+  "S2:2269": [
+   [
+    "S2:7504",
+    "M"
+   ]
+  ],
+  "S2:2284": [
+   [
+    "S2:7511",
+    "F"
+   ]
+  ],
+  "S2:2300": [
+   [
+    "S2:7528",
+    "F"
+   ]
+  ],
+  "S2:2309": [
+   [
+    "S2:7527",
+    "F"
+   ]
+  ]
+ },
+ "static": [
+  "S2:1180",
+  "S2:1181",
+  "S2:1198",
+  "S2:1221",
+  "S2:1224",
+  "S2:1226",
+  "S2:1236",
+  "S2:1254",
+  "S2:1277",
+  "S2:1314",
+  "S2:1341",
+  "S2:1351",
+  "S2:1384",
+  "S2:1396",
+  "S2:1404",
+  "S2:1405",
+  "S2:1420",
+  "S2:1434",
+  "S2:1437",
+  "S2:1463",
+  "S2:1467",
+  "S2:1479",
+  "S2:1480",
+  "S2:1481",
+  "S2:1496",
+  "S2:1509",
+  "S2:1511",
+  "S2:1512",
+  "S2:1548",
+  "S2:1549",
+  "S2:1555",
+  "S2:1571",
+  "S2:1578",
+  "S2:1591",
+  "S2:1605",
+  "S2:1607",
+  "S2:1628",
+  "S2:1656",
+  "S2:1658",
+  "S2:1659",
+  "S2:1660",
+  "S2:1667",
+  "S2:1682",
+  "S2:1685",
+  "S2:1688",
+  "S2:1705",
+  "S2:1712",
+  "S2:1741",
+  "S2:1747",
+  "S2:1764",
+  "S2:1799",
+  "S2:1801",
+  "S2:1812",
+  "S2:1858",
+  "S2:1861",
+  "S2:1862",
+  "S2:1873",
+  "S2:1887",
+  "S2:1902",
+  "S2:1924",
+  "S2:1926",
+  "S2:1947",
+  "S2:1970",
+  "S2:1980",
+  "S2:1988",
+  "S2:2000",
+  "S2:2002",
+  "S2:2003",
+  "S2:2012",
+  "S2:2017",
+  "S2:2019",
+  "S2:2021",
+  "S2:2025",
+  "S2:2030",
+  "S2:2037",
+  "S2:2038",
+  "S2:2048",
+  "S2:2055",
+  "S2:2058",
+  "S2:2066",
+  "S2:2071",
+  "S2:2086",
+  "S2:2116",
+  "S2:2120",
+  "S2:2125",
+  "S2:2129",
+  "S2:2179",
+  "S2:2183",
+  "S2:2190",
+  "S2:2198",
+  "S2:2233",
+  "S2:2256",
+  "S2:2268",
+  "S2:2269",
+  "S2:2284",
+  "S2:2300",
+  "S2:2309"
+ ],
+ "battle": [
+  "S2:1000",
+  "S2:1003",
+  "S2:1009",
+  "S2:1010",
+  "S2:1011",
+  "S2:1012",
+  "S2:1023",
+  "S2:1029",
+  "S2:1038",
+  "S2:1045",
+  "S2:1048",
+  "S2:1052",
+  "S2:1064",
+  "S2:1068",
+  "S2:1078",
+  "S2:1080",
+  "S2:1083",
+  "S2:1085",
+  "S2:1089",
+  "S2:1094",
+  "S2:1101",
+  "S2:1107",
+  "S2:1112",
+  "S2:1113",
+  "S2:1124",
+  "S2:1125",
+  "S2:1130",
+  "S2:1134",
+  "S2:1141",
+  "S2:1146",
+  "S2:1148",
+  "S2:2321",
+  "S2:2323",
+  "S2:2330",
+  "S2:2337",
+  "S2:2340",
+  "S2:2353",
+  "S2:2360",
+  "S2:2361",
+  "S2:2362",
+  "S2:2366",
+  "S2:2377",
+  "S2:2378",
+  "S2:2382",
+  "S2:2383",
+  "S2:2390",
+  "S2:2392",
+  "S2:2418",
+  "S2:2419",
+  "S2:2420",
+  "S2:2421",
+  "S2:2423",
+  "S2:2425",
+  "S2:2426",
+  "S2:2438",
+  "S2:2443",
+  "S2:2450",
+  "S2:2451",
+  "S2:2452",
+  "S2:2457",
+  "S2:2460",
+  "S2:2467",
+  "S2:2472",
+  "S2:2475",
+  "S2:2480",
+  "S2:2481",
+  "S2:2489",
+  "S2:2504",
+  "S2:2508",
+  "S2:2520",
+  "S2:2522",
+  "S2:955",
+  "S2:961",
+  "S2:962",
+  "S2:963",
+  "S2:964",
+  "S2:967",
+  "S2:969",
+  "S2:971",
+  "S2:972",
+  "S2:973",
+  "S2:988",
+  "S2:992",
+  "S2:995",
+  "S2:996",
+  "S2:999"
+ ]
+}

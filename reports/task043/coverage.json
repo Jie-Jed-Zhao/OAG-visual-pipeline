@@ -1,0 +1,1210 @@
+{
+  "Claymore": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "TrainerWarrior"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 23,
+      "skinned": 19,
+      "groups": {
+        "Armor_01_Hit": 2,
+        "Armor_01_Attack": 1,
+        "Armor_01_Casting_1": 2,
+        "Armor_01_Idle": 17,
+        "Armor_01_Hostile_Casting": 1
+      }
+    },
+    "F": {
+      "slots": [
+        0
+      ],
+      "body": 26,
+      "skinned": 22,
+      "groups": {
+        "Armor_01_Idle": 20,
+        "Armor_01_Hit": 2,
+        "Armor_01_Attack": 1,
+        "Armor_01_Casting_1": 2,
+        "Armor_01_Hostile_Casting": 1
+      }
+    }
+  },
+  "ArcaneKnight": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "ArcaneKnight_ObjectRequirements_AttributeRequirement1"
+      ],
+      [
+        "AttributeRequirement",
+        "ArcaneKnight_ObjectRequirements_AttributeRequirement2"
+      ]
+    ],
+    "trainers": [
+      "TrainerArcaneKnight"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 34,
+      "skinned": 23,
+      "groups": {
+        "ArcaneKnight_Male_Idle": 21,
+        "ArcaneKnight_Male_HostileCasting": 3,
+        "ArcaneKnight_Male_Hit": 4,
+        "ArcaneKnight_Male_FriendlyCasting": 2,
+        "ArcaneKnight_Male_Attack": 4
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 51,
+      "skinned": 28,
+      "groups": {
+        "ArcaneKnight_Female_Idle": 26,
+        "ArcaneKnight_Female_FriendlyCasting": 4,
+        "ArcaneKnight_Female_Attack": 9,
+        "ArcaneKnight_Female_Hit": 5,
+        "ArcaneKnight_Female_HostileCasting": 7
+      }
+    }
+  },
+  "BardClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "BardClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "BardClass_ObjectRequirements_AttributeRequirement03"
+      ]
+    ],
+    "trainers": [
+      "TrainerBard"
+    ],
+    "M": {
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "body": 50,
+      "skinned": 30,
+      "groups": {
+        "Bard_Class_Male_Attack": 7,
+        "Bard_Class_Male_FriendlyCasting": 4,
+        "Bard_Class_Male_Hit": 7,
+        "Bard_Class_Male_HostileCasting": 4,
+        "Bard_Class_Male_Idle": 28
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 45,
+      "skinned": 28,
+      "groups": {
+        "Bard_Class_Female_Idle": 26,
+        "Bard_Class_Female_HostileCasting": 3,
+        "Bard_Class_Female_Hit": 7,
+        "Bard_Class_Female_FriendlyCasting": 3,
+        "Bard_Class_Female_Attack": 6
+      }
+    }
+  },
+  "MonkClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "MonkClass_ObjectRequirements_AttributeRequirement1"
+      ],
+      [
+        "AttributeRequirement",
+        "MonkClass_ObjectRequirements_AttributeRequirement2"
+      ],
+      [
+        "AttributeRequirement",
+        "MonkClass_ObjectRequirements_AttributeRequirement3"
+      ],
+      [
+        "AttributeRequirement",
+        "MonkClass_ObjectRequirements_AttributeRequirement4"
+      ]
+    ],
+    "trainers": [
+      "TrainerMonk"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 44,
+      "skinned": 28,
+      "groups": {
+        "MonkClass_Male_Idle": 26,
+        "MonkClass_Male_Hit": 6,
+        "MonkClass_Male_FriendlyCasting": 3,
+        "MonkClass_Male_Attack": 3,
+        "MonkClass_Male_HostileCasting": 3,
+        "MonkClass_Male_Jump": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 52,
+      "skinned": 33,
+      "groups": {
+        "MonkClass_Female_Idle": 31,
+        "MonkClass_Female_Hit": 6,
+        "MonkClass_Female_FriendlyCasting": 3,
+        "MonkClass_Female_Attack": 6,
+        "MonkClass_Female_HostileCasting": 3,
+        "MonkClass_Female_Jump": 3
+      }
+    }
+  },
+  "ImpalerClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "RangerClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "RangerClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "SpearTrainer"
+    ],
+    "M": {
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "body": 50,
+      "skinned": 27,
+      "groups": {
+        "Attack": 4,
+        "FriendlyCasting": 9,
+        "Hit": 6,
+        "HostileCasting": 6,
+        "Idle": 25
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "body": 51,
+      "skinned": 28,
+      "groups": {
+        "Attack": 4,
+        "FriendlyCasting": 9,
+        "Hit": 6,
+        "HostileCasting": 6,
+        "Idle": 26
+      }
+    }
+  },
+  "NinjaClass": {
+    "helmet": true,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "AssassinClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "AssassinClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "NinjaTrainer"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 29,
+      "skinned": 19,
+      "groups": {
+        "Idle": 17,
+        "Attack": 4,
+        "FriendlyCasting": 4,
+        "Hit": 3,
+        "HostileCasting": 1
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 34,
+      "skinned": 19,
+      "groups": {
+        "Attack": 4,
+        "FriendlyCasting": 4,
+        "Hit": 5,
+        "HostileCasting": 4,
+        "Idle": 17
+      }
+    }
+  },
+  "SpearmanClass": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "SpearTrainer"
+    ],
+    "M": {
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "body": 35,
+      "skinned": 21,
+      "groups": {
+        "Attack": 4,
+        "FriendlyCasting": 4,
+        "Hit": 4,
+        "HostileCasting": 4,
+        "Idle": 19
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "body": 33,
+      "skinned": 19,
+      "groups": {
+        "Attack": 4,
+        "FriendlyCasting": 4,
+        "Hit": 4,
+        "HostileCasting": 4,
+        "Idle": 17
+      }
+    }
+  },
+  "StormpiercerClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "StormpiercerClass_ObjectRequirements_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "SpearTrainerAdvanced"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 36,
+      "skinned": 25,
+      "groups": {
+        "Attack": 2,
+        "FriendlyCasting": 3,
+        "Hit": 5,
+        "HostileCasting": 3,
+        "Idle": 23
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 36,
+      "skinned": 26,
+      "groups": {
+        "Attack": 2,
+        "FriendlyCasting": 3,
+        "Hit": 4,
+        "HostileCasting": 3,
+        "Idle": 24
+      }
+    }
+  },
+  "Archer": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "TrainerArcher"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 42,
+      "skinned": 19,
+      "groups": {
+        "Archer_Armor_01_Male": 18,
+        "Archer_Armor_01_Male_Attack": 3,
+        "Archer_Armor_01_Male_Hit": 1,
+        "Archer_Armor_01_Male_Casting1": 18,
+        "Archer_Armor_01_Male_Hostile_Casting": 1,
+        "Archer_Armor_01_Male_AttackAlt": 1
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 76,
+      "skinned": 40,
+      "groups": {
+        "Archer_Armor_01": 26,
+        "Archer_Armor_01_Attack": 5,
+        "Archer_Armor_01_Casting1": 26,
+        "Archer_Armor_01_Hit": 3,
+        "Archer_Armor_01_Hostile_Casting": 3,
+        "Archer_Armor_01_AttackAlt": 1,
+        "Archer_Armor_01_QuestMap": 12
+      }
+    }
+  },
+  "Mage": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "TrainerMage"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 56,
+      "skinned": 23,
+      "groups": {
+        "Armor_03_Idle": 21,
+        "Armor_03_Hit": 5,
+        "Armor_03_Hostile_Casting": 6,
+        "Armor_03_Casting1": 21,
+        "Armor_03_Strike": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 66,
+      "skinned": 27,
+      "groups": {
+        "Armor_03_Idle": 25,
+        "Armor_03_HostileCasting": 7,
+        "Armor_03_Hit": 6,
+        "Armor_03_Casting1": 25,
+        "Armor_03_Strike": 3
+      }
+    }
+  },
+  "Priest": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "TrainerPriest"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 41,
+      "skinned": 22,
+      "groups": {
+        "PriestMaleIdle": 20,
+        "PriestMaleHostileCasting": 6,
+        "PriestMaleHit": 6,
+        "PriestMaleFriendlyCasting": 6,
+        "PriestMaleAttack": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 40,
+      "skinned": 21,
+      "groups": {
+        "PriestFemaleIdle": 19,
+        "PriestFemaleHostileCasting": 6,
+        "PriestFemaleHit": 6,
+        "PriestFemaleFriendlyCasting": 6,
+        "PriestFemaleAttack": 3
+      }
+    }
+  },
+  "Rogue": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "TrainerRogue"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 38,
+      "skinned": 18,
+      "groups": {
+        "Armor_04_Idle": 16,
+        "Armor_04_Hit": 3,
+        "Armor_04_Attack": 1,
+        "Armor_04_Casting1": 16,
+        "Armor_04_Hostile_Casting": 2
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 64,
+      "skinned": 28,
+      "groups": {
+        "Armor_04_Idle": 26,
+        "Armor_04_Hit": 5,
+        "Armor_04_Attack": 3,
+        "Armor_04_Casting1": 26,
+        "Armor_04_Hostile_Casting": 4
+      }
+    }
+  },
+  "ShieldBearer": {
+    "helmet": false,
+    "requirements": [],
+    "trainers": [
+      "TrainerWarrior"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 35,
+      "skinned": 18,
+      "groups": {
+        "Armor_05_Idle": 16,
+        "Armor_05_Hit": 1,
+        "Armor_05_Attack": 1,
+        "Armor_05_Casting1": 16,
+        "Armor_05_Hostile_Casting": 1
+      }
+    },
+    "F": {
+      "slots": [
+        0
+      ],
+      "body": 37,
+      "skinned": 19,
+      "groups": {
+        "Armor_05_Idle": 17,
+        "Armor_05_Attack": 1,
+        "Armor_05_Hit": 1,
+        "Armor_05_Casting1": 17,
+        "Armor_05_Hostile_Casting": 1
+      }
+    }
+  },
+  "AssassinClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "AssassinClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "AssassinClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "TrainerRogue"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 38,
+      "skinned": 24,
+      "groups": {
+        "AssasinClass_Male_Idle": 22,
+        "AssasinClass_Male_FriendlyCasting": 4,
+        "AssasinClass_Male_Hit": 4,
+        "AssasinClass_Male_HostileCasting": 5,
+        "AssasinClass_Male_Attack": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 36,
+      "skinned": 21,
+      "groups": {
+        "AssasinClass_Female_Idle": 19,
+        "AssasinClass_Female_Attack": 4,
+        "AssasinClass_Female_FriendlyCasting": 4,
+        "AssasinClass_Female_Hit": 4,
+        "AssasinClass_Female_HostileCasting": 5
+      }
+    }
+  },
+  "BishopClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "BishopClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "BishopClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "TrainerPriest"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 36,
+      "skinned": 23,
+      "groups": {
+        "BishopMale_Attack": 3,
+        "BishopMale_FriendlyCasting": 3,
+        "BishopMale_Hit": 6,
+        "BishopMale_HostileCasting": 3,
+        "BishopMale_Idle": 21
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 33,
+      "skinned": 18,
+      "groups": {
+        "BishopFemale_Idle": 17,
+        "BishopFemale_HostileCasting": 3,
+        "BishopFemale_Hit": 6,
+        "BishopFemale_FriendlyCasting": 3,
+        "BishopFemale_Attack": 4
+      }
+    }
+  },
+  "GuardianClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "GuardianClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "GuardianClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "TrainerWarrior"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 23,
+      "skinned": 14,
+      "groups": {
+        "Guardian_Class_Male_Idle": 12,
+        "Guardian_Class_Male_HostileCasting": 3,
+        "Guardian_Class_Male_Hit": 2,
+        "Guardian_Class_Male_FriendlyCasting": 3,
+        "Guardian_Class_Male_Attack": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0
+      ],
+      "body": 20,
+      "skinned": 11,
+      "groups": {
+        "Guardian_Class_Female_Idle": 9,
+        "Guardian_Class_Female_HostileCasting": 3,
+        "Guardian_Class_Female_Hit": 2,
+        "Guardian_Class_Female_FriendlyCasting": 3,
+        "Guardian_Class_Female_Attack": 3
+      }
+    }
+  },
+  "HighMageClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "HighMageClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "HighMageClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "TrainerMage"
+    ],
+    "M": {
+      "slots": [
+        0,
+        1
+      ],
+      "body": 31,
+      "skinned": 24,
+      "groups": {
+        "HighMage_Class_01_Male_Idle": 22,
+        "HighMage_Class_01_Male_HostileCasting": 2,
+        "HighMage_Class_01_Male_Hit": 3,
+        "HighMage_Class_01_Male_FriendlyCasting": 3,
+        "HighMage_Class_01_Male_Attack": 1
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "body": 37,
+      "skinned": 23,
+      "groups": {
+        "HighMage_Class_01_Female_Idle": 21,
+        "HighMage_Class_01_Female_HostileCasting": 4,
+        "HighMage_Class_01_Female_Hit": 5,
+        "HighMage_Class_01_Female_FriendlyCasting": 4,
+        "HighMage_Class_01_Female_Attack": 3
+      }
+    }
+  },
+  "KnightClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "KnightClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "KnightClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "TrainerWarrior"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 28,
+      "skinned": 20,
+      "groups": {
+        "KnightClass_Male_Idle": 18,
+        "KnightClass_Male_HostileCasting": 2,
+        "KnightClass_Male_Hit": 3,
+        "KnightClass_Male_FriendlyCasting": 2,
+        "KnightClass_Male_Attack": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0
+      ],
+      "body": 28,
+      "skinned": 20,
+      "groups": {
+        "KnightClass_Female_Idle": 18,
+        "KnightClass_Female_HostileCasting": 2,
+        "KnightClass_Female_Hit": 3,
+        "KnightClass_Female_FriendlyCasting": 2,
+        "KnightClass_Female_Attack": 3
+      }
+    }
+  },
+  "PaladinClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "PaladinClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "PaladinClass_ObjectRequirements_AttributeRequirement04"
+      ],
+      [
+        "AttributeRequirement",
+        "PaladinClass_ObjectRequirements_AttributeRequirement02"
+      ],
+      [
+        "AttributeRequirement",
+        "PaladinClass_ObjectRequirements_AttributeRequirement03"
+      ]
+    ],
+    "trainers": [
+      "TrainerPaladin"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 21,
+      "skinned": 16,
+      "groups": {
+        "Paladin_Class_Male_Attack": 2,
+        "Paladin_Class_Male_FriendlyCasting": 2,
+        "Paladin_Class_Male_Hit": 2,
+        "Paladin_Class_Male_HostileCasting": 1,
+        "Paladin_Class_Male_Idle": 14
+      }
+    },
+    "F": {
+      "slots": [
+        0
+      ],
+      "body": 18,
+      "skinned": 13,
+      "groups": {
+        "Paladin_Class_Female_Attack": 2,
+        "Paladin_Class_Female_FriendlyCasting": 2,
+        "Paladin_Class_Female_Hit": 2,
+        "Paladin_Class_Female_HostileCasting": 1,
+        "Paladin_Class_Female_Idle": 11
+      }
+    }
+  },
+  "RangerClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "AttributeRequirement",
+        "RangerClass_ObjectRequirements_AttributeRequirement01"
+      ],
+      [
+        "AttributeRequirement",
+        "RangerClass_ObjectRequirements_AttributeRequirement02"
+      ]
+    ],
+    "trainers": [
+      "TrainerArcher"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 63,
+      "skinned": 36,
+      "groups": {
+        "Ranger_Class_01_Male_Idle": 34,
+        "Ranger_Class_01_Male_HostileCasting": 5,
+        "Ranger_Class_01_Male_Hit": 7,
+        "Ranger_Class_01_Male_FriendlyCasting": 7,
+        "Ranger_Class_01_Male_Custom1": 3,
+        "Ranger_Class_01_Male_Attack": 7
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 72,
+      "skinned": 38,
+      "groups": {
+        "Ranger_Class_01_Female_Attack": 10,
+        "Ranger_Class_01_Female_Custom01": 4,
+        "Ranger_Class_01_Female_FriendlyCasting": 7,
+        "Ranger_Class_01_Female_Hit": 6,
+        "Ranger_Class_01_Female_HostileCasting": 8,
+        "Ranger_Class_01_Female_Idle": 37
+      }
+    }
+  },
+  "Beastmaster": {
+    "helmet": false,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "AnimalSpeaker_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerBeastman"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 56,
+      "skinned": 31,
+      "groups": {
+        "BeastmasterClassMale_Idle": 29,
+        "BeastmasterClassMale_HostileCasting": 5,
+        "BeastmasterClassMale_Hit": 8,
+        "BeastmasterClassMale_FriendlyCasting": 8,
+        "BeastmasterClassMale_Attack": 6
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 54,
+      "skinned": 29,
+      "groups": {
+        "BeastmasterClassFemale_Idle": 27,
+        "BeastmasterClassFemale_HostileCasting": 5,
+        "BeastmasterClassFemale_Hit": 8,
+        "BeastmasterClassFemale_FriendlyCasting": 8,
+        "BeastmasterClassFemale_Attack": 6
+      }
+    }
+  },
+  "DragonKnight": {
+    "helmet": true,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "DragonOrbPower_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerDragonKnight"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 56,
+      "skinned": 44,
+      "groups": {
+        "DragonKnightMale_Idle": 21,
+        "DragonKnightMale_Hit": 4,
+        "DragonKnightMale_FriendlyCasting": 4,
+        "DragonKnightMale_Attack": 3,
+        "DragonKnightMale_Custom": 3,
+        "DragonKnightMale_DragonFury_FriendlyCasting": 2,
+        "DragonKnightMale_DragonFury_Hit": 1,
+        "DragonKnightMale_DragonFury_Idle": 21
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2
+      ],
+      "body": 63,
+      "skinned": 49,
+      "groups": {
+        "DragonKnightFemale_Idle": 24,
+        "DragonKnightFemale_Hit": 4,
+        "DragonKnightFemale_FriendlyCasting": 4,
+        "DragonKnightFemale_Attack": 5,
+        "DragonKnightFemale_Custom": 5,
+        "DragonKnightFemale_DragonFury_Idle": 23,
+        "DragonKnightFemale_DragonFury_Hit": 1,
+        "DragonKnightFemale_DragonFury_FriendlyCasting": 2
+      }
+    }
+  },
+  "ReaperClass": {
+    "helmet": false,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "FamiliarWithTheDarkness_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerReaper"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 60,
+      "skinned": 27,
+      "groups": {
+        "ReaperClass_Male_Attack": 9,
+        "ReaperClass_Male_Custom1": 4,
+        "ReaperClass_Male_FriendlyCasting": 7,
+        "ReaperClass_Male_Hit": 7,
+        "ReaperClass_Male_HostileCasting": 8,
+        "ReaperClass_Male_Idle": 25
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 63,
+      "skinned": 31,
+      "groups": {
+        "ReaperClass_Female_Attack": 10,
+        "ReaperClass_Female_Custom1": 4,
+        "ReaperClass_Female_FriendlyCasting": 7,
+        "ReaperClass_Female_Hit": 7,
+        "ReaperClass_Female_HostileCasting": 6,
+        "ReaperClass_Female_Idle": 29
+      }
+    }
+  },
+  "Saint": {
+    "helmet": false,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "SaintTrait_Requirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerSaint"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 45,
+      "skinned": 22,
+      "groups": {
+        "SaintMale_Idle": 20,
+        "SaintMale_HostileCasting": 7,
+        "SaintMale_Attack": 4,
+        "SaintMale_FriendlyCasting": 7,
+        "SaintMale_Hit": 7
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 47,
+      "skinned": 24,
+      "groups": {
+        "SaintessFemale_Idle": 22,
+        "SaintessFemale_HostileCasting": 7,
+        "SaintessFemale_Hit": 7,
+        "SaintessFemale_FriendlyCasting": 7,
+        "SaintessFemale_Attack": 4
+      }
+    }
+  },
+  "SwordMaster_Class": {
+    "helmet": false,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "DiscipleAzureBlade_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerSwordmaster"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 54,
+      "skinned": 33,
+      "groups": {
+        "SwordmasterMale_Idle": 31,
+        "SwordmasterMale_Attack": 4,
+        "SwordmasterMale_Custom01": 3,
+        "SwordmasterMale_FriendlyCasting": 6,
+        "SwordmasterMale_Hit": 3,
+        "SwordmasterMale_HostileCasting": 3,
+        "SwordmasterMale_Jump": 4
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 46,
+      "skinned": 27,
+      "groups": {
+        "SwordmasterFemale_Idle": 25,
+        "SwordmasterFemale_Attack": 3,
+        "SwordmasterFemale_Custom1": 3,
+        "SwordmasterFemale_FriendlyCasting": 6,
+        "SwordmasterFemale_Hit": 3,
+        "SwordmasterFemale_HostileCasting": 3,
+        "SwordmasterFemale_Jump": 3
+      }
+    }
+  },
+  "TowerKnightClass": {
+    "helmet": true,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "TowerKnightClass_ObjectRequirements_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerSaint"
+    ],
+    "M": {
+      "slots": [
+        0
+      ],
+      "body": 28,
+      "skinned": 19,
+      "groups": {
+        "Attack": 3,
+        "FriendlyCasting": 2,
+        "Hit": 4,
+        "HostileCasting": 2,
+        "Idle": 17
+      }
+    },
+    "F": {
+      "slots": [
+        0
+      ],
+      "body": 24,
+      "skinned": 16,
+      "groups": {
+        "Attack": 3,
+        "FriendlyCasting": 2,
+        "Hit": 3,
+        "HostileCasting": 2,
+        "Idle": 14
+      }
+    }
+  },
+  "Witch_CharacterClass": {
+    "helmet": true,
+    "requirements": [
+      [
+        "TraitRequirement",
+        "StudiedDarkMagic_TraitRequirement"
+      ]
+    ],
+    "trainers": [
+      "TrainerWitch"
+    ],
+    "M": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 33,
+      "skinned": 20,
+      "groups": {
+        "DemonicWitchMale_Idle": 18,
+        "DemonicWitchMale_HostileCasting": 4,
+        "DemonicWitchMale_Hit": 4,
+        "DemonicWitchMale_FriendlyCasting": 4,
+        "DemonicWitchMale_Attack": 3
+      }
+    },
+    "F": {
+      "slots": [
+        0,
+        2,
+        3
+      ],
+      "body": 46,
+      "skinned": 27,
+      "groups": {
+        "DemonicWitchFemale_Idle": 25,
+        "DemonicWitchFemale_HostileCasting": 6,
+        "DemonicWitchFemale_Hit": 6,
+        "DemonicWitchFemale_FriendlyCasting": 6,
+        "DemonicWitchFemale_Attack": 3
+      }
+    }
+  }
+}

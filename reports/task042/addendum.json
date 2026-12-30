@@ -1,0 +1,90 @@
+{
+  "scope": "Task042 Addendum / independent rollback audit and import safety",
+  "audit": "artifacts/task042/7d477d35dc4043c6adbc158196bcb7bf/39-audit/bound.json",
+  "lineage": [
+    "Original audit content reproduced. Deployment lineage matches.",
+    "Rejected historical audit: 39 audit missing or stale task"
+  ],
+  "tests": [
+    "test_bad_integrity_and_log_failure (test_task042.Recovery.test_bad_integrity_and_log_failure) ... ok",
+    "test_changed_candidate_and_build (test_task042.Recovery.test_changed_candidate_and_build) ... ok",
+    "test_copy_failure_with_persistent_log_loss (test_task042.Recovery.test_copy_failure_with_persistent_log_loss) ... ok",
+    "test_diagnostic_import (test_task042.Recovery.test_diagnostic_import) ... ok",
+    "test_evidence (test_task042.Recovery.test_evidence) ... ok",
+    "test_failed_restore_is_not_success (test_task042.Recovery.test_failed_restore_is_not_success) ... ok",
+    "test_log_loss (test_task042.Recovery.test_log_loss) ... ok",
+    "test_normal (test_task042.Recovery.test_normal) ... ok",
+    "test_post_replace_mismatch (test_task042.Recovery.test_post_replace_mismatch) ... ok",
+    "test_retry (test_task042.Recovery.test_retry) ... ok",
+    "test_rollback_binding (test_task042.Recovery.test_rollback_binding) ... ok",
+    "test_unknown (test_task042.Recovery.test_unknown) ... ok",
+    "*_test.py 0 []",
+    "test_*.py 12 []",
+    "pytest installed False",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 12 tests in 15.318s",
+    "",
+    "OK"
+  ],
+  "discovery": "unittest discover via TestLoader with open guard on task028.py, -B. No pytest installation.",
+  "snapshots": "Before and after identical. extraDigest covers all files under artifacts/task028 and artifacts/task042 except newly added 39-audit. historySHA256 covers Task039-041 historical JSON, PNG and undo files.",
+  "verified": {
+    "agents": "92786f2b717906fc103bb86820471dd3e1166e7178d8eda26e67dfe6dcc2d63f",
+    "backup": {
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862"
+    },
+    "extraCount": 147,
+    "extraDigest": "c3d1dd030a5dec995939a53a8220189a14fbd7803af681cb71a85a2104972f19",
+    "historyFiles": 101,
+    "historySHA256": "768ec03aa3720b181a73f6bba39bf9e83dc749b9f29b122b695f27b1fdb7b66b",
+    "live": {
+      "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+      "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+      "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+      "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+      "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617"
+    },
+    "packages": {
+      "34": {
+        "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+        "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+        "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+        "sharedassets2.assets": "8f01cdb42f177a3a890caf54dd8770c1851058eb9e57d100136359d29706f37f",
+        "sharedassets2.assets.resS": "6f272bb9d3c689f50c69fb26a370f57e9a40834bfb9fe4df808988168cf12fc3"
+      },
+      "35": {
+        "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+        "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+        "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+        "sharedassets2.assets": "e862b795b794c0bdc4d43deb4338d10b8dd89ece8a391336f7394fa4fffd9e0e",
+        "sharedassets2.assets.resS": "321f960a37364344c9fb20ef8a21bb4078af4722b306d252b4f0f30fcafae227"
+      },
+      "36": {
+        "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+        "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+        "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+        "sharedassets2.assets": "f764cdeb5739b239a64a1b215d7f887be3cdc15658e30fcee55b52ca8000e6b7",
+        "sharedassets2.assets.resS": "d6c3b6e399080ee15c3ec6bc2c84336065b21cefac3ca19250f0666cac7d4474"
+      },
+      "39": {
+        "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+        "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+        "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+        "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+        "sharedassets2.assets.resS": "19cd02eb70e237801a27286ae9d36d73091d8613a46dffd784022480d5d4e62c"
+      },
+      "40": {
+        "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+        "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+        "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+        "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+        "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617"
+      }
+    }
+  }
+}

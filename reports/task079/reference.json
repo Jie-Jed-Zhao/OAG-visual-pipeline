@@ -1,0 +1,1048 @@
+{
+ "inputs": {
+  "reports/task079/preflight.json": "23f651caaefdc890cd3fff45995a0def28b08ba4629fd78502ac6799d000a6b5",
+  "reports/checkpoint018/evidence.json": "409827e0da7ffb2768fa9539a4664167f1681d77607f58d6bddca4ba0ae11701",
+  "reports/task075/review.json": "0c337f69a5431f85dd3c8a465926237b8bdd42d1de42071e984c8378f776197f",
+  "reports/task075/ledger.json": "f1660b7ecd87cb42ea4f8701dd1b409da9ce72934bf15338cb4174db036baee5",
+  "reports/task075/fingerprints.json": "5ffa933cdd5bef1ad80537187d1069ba19d8e9ebae5d521c24d6425b4920ea81",
+  "reports/task076/fingerprints.json": "70fd753982134e4a3ca101bcfacc66d030f97f8ca453fd572bb98bcfef766c6f",
+  "scripts/task075.py": "0c65eaae363d84ab28bede0f72346f3a831af9707f8ec122bf5cc4cf12fd495e",
+  "artifacts/task075/review/10F.png": "2e86885ff7e77715d36018de5560ba99423ecff636c6fbc4d03deaffe592a729",
+  "artifacts/task075/review/15F.png": "752e45ac5db9590fecb7d178b5ed2b2ca20f2cb9951e49d97b42893ad55d35d8",
+  "artifacts/task076/package/sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "reports/task078/inventory.json": "b5e10cd6a5f09c7f8f45119ba6ae169d3884bacf33ac5b825442f7f080df3b54"
+ },
+ "parent": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "references": {
+  "10F": {
+   "source": "artifacts/task075/review/10F.png",
+   "slots": [
+    "S1:2385",
+    "S1:2101",
+    "S1:2303",
+    "S2:2120",
+    "S2:1467",
+    "S2:1926",
+    "S2:1656",
+    "S2:2035",
+    "S2:1613",
+    "S2:1173",
+    "S2:2278",
+    "R:3001",
+    "R:3057",
+    "R:2767"
+   ],
+   "label": "法师",
+   "image": "artifacts/task079/review/style-mage.png",
+   "sha256": "1b7f99476f90da147468d0e2cc6f1ef426b6a34b6b9c3dfe258cf4fded1dec0a"
+  },
+  "15F": {
+   "source": "artifacts/task075/review/15F.png",
+   "slots": [
+    "S1:2385",
+    "S1:2101",
+    "S1:2303",
+    "S2:2120",
+    "S2:1467",
+    "S2:1926",
+    "S2:1656",
+    "S2:2035",
+    "S2:1613",
+    "S2:1173",
+    "S2:2278",
+    "R:2761",
+    "R:2913",
+    "R:2813"
+   ],
+   "label": "主教",
+   "image": "artifacts/task079/review/style-bishop.png",
+   "sha256": "2b3cb9a55b59754f5af1dd072cef1f328cdda695fc64beae0c56a0e09b7d2aab"
+  }
+ },
+ "style": "Task075 终版离线合成，14 个实际使用层逐一核对 Task076 终版指纹。示例发色、眼色及服装仅示画法。全画布缩放，底色 RGB 73、95、119。",
+ "serialized": {
+  "S2:11439": [
+   {
+    "id": 6982,
+    "node": 3783,
+    "name": "Portrait_Face",
+    "parent": 6737,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6737,
+    "node": 3282,
+    "name": "Portrait",
+    "parent": 6947,
+    "anchors": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "delta": [
+     94.0,
+     88.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     9.2,
+     -6.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6947,
+    "node": 2690,
+    "name": "Mask",
+    "parent": 6969,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     -2.0,
+     -2.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6969,
+    "node": 3938,
+    "name": "NotInteractable",
+    "parent": 6773,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6773,
+    "node": 3328,
+    "name": "AdventurerUIOpticalOnly",
+    "parent": 6631,
+    "anchors": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     40.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     20.0,
+     -22.5
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6631,
+    "node": 3983,
+    "name": "AssignedCharactersGroup",
+    "parent": 6818,
+    "anchors": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.5,
+      0.0
+     ]
+    ],
+    "delta": [
+     220.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "offset": [
+     0.0,
+     -2.0
+    ],
+    "scale": [
+     0.7,
+     0.7
+    ]
+   }
+  ],
+  "S2:11459": [
+   {
+    "id": 6620,
+    "node": 2737,
+    "name": "Portrait_Face",
+    "parent": 6895,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6895,
+    "node": 3183,
+    "name": "Portrait",
+    "parent": 6639,
+    "anchors": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "delta": [
+     94.0,
+     88.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     9.2,
+     -6.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6639,
+    "node": 3838,
+    "name": "Mask",
+    "parent": 6624,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     -2.0,
+     -2.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6624,
+    "node": 2544,
+    "name": "NotInteractable",
+    "parent": 6832,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6832,
+    "node": 3061,
+    "name": "AdventurerUIOpticalOnly (4)",
+    "parent": 6631,
+    "anchors": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     40.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     200.0,
+     -22.5
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6631,
+    "node": 3983,
+    "name": "AssignedCharactersGroup",
+    "parent": 6818,
+    "anchors": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.5,
+      0.0
+     ]
+    ],
+    "delta": [
+     220.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "offset": [
+     0.0,
+     -2.0
+    ],
+    "scale": [
+     0.7,
+     0.7
+    ]
+   }
+  ],
+  "S2:11523": [
+   {
+    "id": 6670,
+    "node": 2543,
+    "name": "Portrait_Face",
+    "parent": 6835,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6835,
+    "node": 2973,
+    "name": "Portrait",
+    "parent": 6693,
+    "anchors": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "delta": [
+     94.0,
+     88.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     9.2,
+     -6.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6693,
+    "node": 3616,
+    "name": "Mask",
+    "parent": 6680,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     -2.0,
+     -2.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6680,
+    "node": 2733,
+    "name": "NotInteractable",
+    "parent": 6899,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6899,
+    "node": 2927,
+    "name": "AdventurerUIOpticalOnly (1)",
+    "parent": 6631,
+    "anchors": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     40.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     65.0,
+     -22.5
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6631,
+    "node": 3983,
+    "name": "AssignedCharactersGroup",
+    "parent": 6818,
+    "anchors": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.5,
+      0.0
+     ]
+    ],
+    "delta": [
+     220.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "offset": [
+     0.0,
+     -2.0
+    ],
+    "scale": [
+     0.7,
+     0.7
+    ]
+   }
+  ],
+  "S2:11605": [
+   {
+    "id": 6709,
+    "node": 3097,
+    "name": "Portrait_Face",
+    "parent": 6989,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6989,
+    "node": 2822,
+    "name": "Portrait",
+    "parent": 6749,
+    "anchors": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "delta": [
+     94.0,
+     88.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     9.2,
+     -6.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6749,
+    "node": 3468,
+    "name": "Mask",
+    "parent": 6734,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     -2.0,
+     -2.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6734,
+    "node": 2864,
+    "name": "NotInteractable",
+    "parent": 6932,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6932,
+    "node": 2700,
+    "name": "AdventurerUIOpticalOnly (3)",
+    "parent": 6631,
+    "anchors": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     40.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     155.0,
+     -22.5
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6631,
+    "node": 3983,
+    "name": "AssignedCharactersGroup",
+    "parent": 6818,
+    "anchors": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.5,
+      0.0
+     ]
+    ],
+    "delta": [
+     220.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "offset": [
+     0.0,
+     -2.0
+    ],
+    "scale": [
+     0.7,
+     0.7
+    ]
+   }
+  ],
+  "S2:11695": [
+   {
+    "id": 6805,
+    "node": 3003,
+    "name": "Portrait_Face",
+    "parent": 6901,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6901,
+    "node": 2569,
+    "name": "Portrait",
+    "parent": 6792,
+    "anchors": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "delta": [
+     94.0,
+     88.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     9.2,
+     -6.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6792,
+    "node": 3331,
+    "name": "Mask",
+    "parent": 6799,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     -2.0,
+     -2.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6799,
+    "node": 3216,
+    "name": "NotInteractable",
+    "parent": 6953,
+    "anchors": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     0.0,
+     0.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6953,
+    "node": 2698,
+    "name": "AdventurerUIOpticalOnly (2)",
+    "parent": 6631,
+    "anchors": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "delta": [
+     40.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "offset": [
+     110.0,
+     -22.5
+    ],
+    "scale": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "id": 6631,
+    "node": 3983,
+    "name": "AssignedCharactersGroup",
+    "parent": 6818,
+    "anchors": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.5,
+      0.0
+     ]
+    ],
+    "delta": [
+     220.0,
+     45.0
+    ],
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "offset": [
+     0.0,
+     -2.0
+    ],
+    "scale": [
+     0.7,
+     0.7
+    ]
+   }
+  ]
+ },
+ "simulated": {
+  "size": [
+   38,
+   43
+  ],
+  "box1024": [
+   204.79999999999998,
+   192.0,
+   618.7574468085106,
+   692.3636363636364
+  ],
+  "limits": "仅取 S2 任务分派小像的预制 RectTransform 边界，假定整图拉伸覆盖 Image，忽略运行时缩放和动态切图。未取得 L2 编队及详情窗口的实际几何，不将其当成游戏截图。"
+ }
+}

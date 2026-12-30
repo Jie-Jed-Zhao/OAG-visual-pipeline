@@ -1,0 +1,35 @@
+{
+  "matches": [
+    "unit0.png",
+    "Attack0.png",
+    "Hit0.png",
+    "Casting10.png",
+    "unit1.png",
+    "Attack1.png",
+    "Hit1.png",
+    "Casting11.png",
+    "unit2.png",
+    "Attack2.png",
+    "Hit2.png",
+    "Casting12.png",
+    "unit3.png",
+    "unit4.png",
+    "unit5.png",
+    "Attack5.png",
+    "Hit5.png",
+    "Casting15.png",
+    "unit6.png",
+    "Attack6.png",
+    "Hit6.png",
+    "Casting16.png",
+    "unit7.png",
+    "Attack7.png",
+    "Hit7.png",
+    "Casting17.png"
+  ],
+  "H31B03": [
+    1,
+    5,
+    3
+  ]
+}

@@ -1,0 +1,434 @@
+{
+ "01M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "01F": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "02M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "02F": {
+  "responseBelow850": 46416,
+  "slots": [
+   "R:3419",
+   "R:3036"
+  ],
+  "alpha": "same"
+ },
+ "03M": {
+  "responseBelow850": 10690,
+  "slots": [
+   "R:3180",
+   "R:3611"
+  ],
+  "alpha": "same"
+ },
+ "03F": {
+  "responseBelow850": 4717,
+  "slots": [
+   "R:2678",
+   "R:3144"
+  ],
+  "alpha": "same"
+ },
+ "04M": {
+  "responseBelow850": 251461,
+  "slots": [
+   "R:2759",
+   "R:3291"
+  ],
+  "alpha": "same"
+ },
+ "04F": {
+  "responseBelow850": 136644,
+  "slots": [
+   "R:3500",
+   "R:3695"
+  ],
+  "alpha": "same"
+ },
+ "05M": {
+  "responseBelow850": 20784,
+  "slots": [
+   "S1:2433",
+   "S1:2479"
+  ],
+  "alpha": "same"
+ },
+ "05F": {
+  "responseBelow850": 20237,
+  "slots": [
+   "S1:2012",
+   "S1:2043"
+  ],
+  "alpha": "same"
+ },
+ "06M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "06F": {
+  "responseBelow850": 24185,
+  "slots": [
+   "S1:2485",
+   "S1:2534"
+  ],
+  "alpha": "same"
+ },
+ "07M": {
+  "responseBelow850": 0,
+  "slots": [
+   "S1:1824",
+   "S1:1783"
+  ],
+  "alpha": "same"
+ },
+ "07F": {
+  "responseBelow850": 0,
+  "slots": [
+   "S1:1883",
+   "S1:1587"
+  ],
+  "alpha": "same"
+ },
+ "08M": {
+  "responseBelow850": 0,
+  "slots": [
+   "S1:1967",
+   "S1:2450"
+  ],
+  "alpha": "same"
+ },
+ "08F": {
+  "responseBelow850": 0,
+  "slots": [
+   "S1:1775",
+   "S1:1577"
+  ],
+  "alpha": "same"
+ },
+ "09M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3322",
+   "R:3146"
+  ],
+  "alpha": "same"
+ },
+ "09F": {
+  "responseBelow850": 57456,
+  "slots": [
+   "R:3149",
+   "R:2563"
+  ],
+  "alpha": "same"
+ },
+ "10M": {
+  "responseBelow850": 17319,
+  "slots": [
+   "R:3255",
+   "R:3191"
+  ],
+  "alpha": "same"
+ },
+ "10F": {
+  "responseBelow850": 21025,
+  "slots": [
+   "R:3057",
+   "R:2767"
+  ],
+  "alpha": "same"
+ },
+ "11M": {
+  "responseBelow850": 29519,
+  "slots": [
+   "R:3288",
+   "R:2833"
+  ],
+  "alpha": "same"
+ },
+ "11F": {
+  "responseBelow850": 3870,
+  "slots": [
+   "R:3009",
+   "R:3501"
+  ],
+  "alpha": "same"
+ },
+ "12M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3348",
+   "R:3518"
+  ],
+  "alpha": "same"
+ },
+ "12F": {
+  "responseBelow850": 10150,
+  "slots": [
+   "R:3319",
+   "R:3605"
+  ],
+  "alpha": "same"
+ },
+ "13M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "13F": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "14M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3408",
+   "R:2719"
+  ],
+  "alpha": "same"
+ },
+ "14F": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3198",
+   "R:2566"
+  ],
+  "alpha": "same"
+ },
+ "15M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "15F": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:2913",
+   "R:2813"
+  ],
+  "alpha": "same"
+ },
+ "16M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "16F": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "17M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "17F": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:2894",
+   "R:3280"
+  ],
+  "alpha": "same"
+ },
+ "18M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "18F": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "19M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "19F": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "20M": {
+  "responseBelow850": 73944,
+  "slots": [
+   "R:3293",
+   "R:3433"
+  ],
+  "alpha": "same"
+ },
+ "20F": {
+  "responseBelow850": 19835,
+  "slots": [
+   "R:3105",
+   "R:3385"
+  ],
+  "alpha": "same"
+ },
+ "21M": {
+  "responseBelow850": 8804,
+  "slots": [
+   "R:2959",
+   "R:3203"
+  ],
+  "alpha": "same"
+ },
+ "21F": {
+  "responseBelow850": 50951,
+  "slots": [
+   "R:2967",
+   "R:2875"
+  ],
+  "alpha": "same"
+ },
+ "22M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "22F": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:2785",
+   null
+  ],
+  "alpha": "same"
+ },
+ "23M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3535",
+   "R:3299"
+  ],
+  "alpha": "same"
+ },
+ "23F": {
+  "responseBelow850": 19563,
+  "slots": [
+   "R:3621",
+   "R:2985"
+  ],
+  "alpha": "same"
+ },
+ "24M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3638",
+   "R:3082"
+  ],
+  "alpha": "same"
+ },
+ "24F": {
+  "responseBelow850": 16145,
+  "slots": [
+   "R:2718",
+   "R:2948"
+  ],
+  "alpha": "same"
+ },
+ "25M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3137",
+   "R:3324"
+  ],
+  "alpha": "same"
+ },
+ "25F": {
+  "responseBelow850": 3982,
+  "slots": [
+   "R:2680",
+   "R:2754"
+  ],
+  "alpha": "same"
+ },
+ "26M": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "26F": {
+  "responseBelow850": 0,
+  "slots": [
+   null,
+   null
+  ],
+  "alpha": "same"
+ },
+ "27M": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:3263",
+   "R:3447"
+  ],
+  "alpha": "same"
+ },
+ "27F": {
+  "responseBelow850": 0,
+  "slots": [
+   "R:2720",
+   "R:2684"
+  ],
+  "alpha": "same"
+ }
+}

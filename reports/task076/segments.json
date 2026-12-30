@@ -1,0 +1,212 @@
+{
+ "07M": {
+  "pose": "Idle",
+  "parts": {
+   "S1:1682": {
+    "color": "#55fbe3",
+    "region": [
+     0,
+     11,
+     462,
+     272
+    ],
+    "visiblePixels": 6820
+   }
+  }
+ },
+ "06M": {
+  "pose": "Idle",
+  "parts": {
+   "S1:1671": {
+    "color": "#55fbe3",
+    "region": [
+     0,
+     109,
+     80,
+     194
+    ],
+    "visiblePixels": 2291
+   },
+   "S1:1564": {
+    "color": "#f53584",
+    "region": [
+     63,
+     170,
+     97,
+     203
+    ],
+    "visiblePixels": 89
+   },
+   "S1:2436": {
+    "color": "#ffba25",
+    "region": [
+     219,
+     133,
+     295,
+     216
+    ],
+    "visiblePixels": 2360
+   },
+   "S1:2104": {
+    "color": "#bd6cff",
+    "region": [
+     214,
+     113,
+     242,
+     139
+    ],
+    "visiblePixels": 75
+   }
+  }
+ },
+ "13M": {
+  "pose": "Armor_05_Idle",
+  "parts": {
+   "S1:1899": {
+    "color": "#55fbe3",
+    "region": [
+     0,
+     216,
+     93,
+     347
+    ],
+    "visiblePixels": 4564
+   },
+   "S1:2236": {
+    "color": "#f53584",
+    "region": [
+     11,
+     196,
+     33,
+     231
+    ],
+    "visiblePixels": 212
+   },
+   "S1:2020": {
+    "color": "#ffba25",
+    "region": [
+     158,
+     107,
+     274,
+     264
+    ],
+    "visiblePixels": 13519
+   }
+  }
+ },
+ "18F": {
+  "pose": "KnightClass_Female_Idle",
+  "parts": {
+   "R:2623": {
+    "color": "#55fbe3",
+    "region": [
+     64,
+     0,
+     171,
+     217
+    ],
+    "visiblePixels": 6201
+   },
+   "R:2909": {
+    "color": "#f53584",
+    "region": [
+     116,
+     224,
+     126,
+     286
+    ],
+    "visiblePixels": 192
+   }
+  }
+ },
+ "10F": {
+  "pose": "Armor_03_Idle",
+  "parts": {
+   "S1:1677": {
+    "color": "#55fbe3",
+    "region": [
+     8,
+     82,
+     21,
+     380
+    ],
+    "visiblePixels": 2711
+   }
+  }
+ },
+ "09M": {
+  "pose": "Archer_Armor_01_Male",
+  "parts": {
+   "R:2971": {
+    "color": "#55fbe3",
+    "region": [
+     72,
+     101,
+     262,
+     248
+    ],
+    "visiblePixels": 4518
+   },
+   "R:2884": {
+    "color": "#f53584",
+    "region": [
+     177,
+     198,
+     218,
+     231
+    ],
+    "visiblePixels": 127
+   }
+  }
+ },
+ "25M": {
+  "pose": "SwordmasterMale_Idle",
+  "parts": {
+   "S1:1899": {
+    "color": "#55fbe3",
+    "region": [
+     0,
+     215,
+     104,
+     342
+    ],
+    "visiblePixels": 4562
+   },
+   "S1:2236": {
+    "color": "#f53584",
+    "region": [
+     73,
+     240,
+     78,
+     244
+    ],
+    "visiblePixels": 6
+   }
+  }
+ },
+ "23M": {
+  "pose": "ReaperClass_Male_HostileCasting",
+  "parts": {
+   "S1:1671": {
+    "color": "#55fbe3",
+    "region": [
+     31,
+     170,
+     128,
+     221
+    ],
+    "visiblePixels": 2210
+   },
+   "S1:1564": {
+    "color": "#f53584",
+    "region": [
+     109,
+     170,
+     147,
+     190
+    ],
+    "visiblePixels": 94
+   }
+  }
+ }
+}

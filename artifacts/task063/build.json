@@ -1,0 +1,71 @@
+{
+ "files": {
+  "sharedassets2.assets.resS": {
+   "before": "5dcad6b5c808bbc3e9970d726c103ade5a6a1de66b1cb17f68609e05958543f9",
+   "candidate": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+   "restored": "5dcad6b5c808bbc3e9970d726c103ade5a6a1de66b1cb17f68609e05958543f9",
+   "undo": "f399adf697612fe0525d7c1c151334c16afb5dcea5674da57fab00a508398220",
+   "ranges": 2411
+  },
+  "sharedassets2.assets": {
+   "before": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+   "candidate": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+   "restored": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed"
+  },
+  "resources.assets.resS": {
+   "before": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "candidate": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+   "restored": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+  },
+  "sharedassets1.assets.resS": {
+   "before": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "candidate": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "restored": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f"
+  },
+  "sharedassets1.assets": {
+   "before": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "candidate": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "restored": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c"
+  }
+ },
+ "textures": {
+  "S2:81": [
+   {
+    "refined": 35,
+    "offset": 42313856,
+    "rgb": 0,
+    "bc3": 1726,
+    "alphaMAE": 0.007761955261230469
+   },
+   {
+    "refined": 18,
+    "offset": 43362432,
+    "rgb": 0,
+    "bc3": 482,
+    "alphaMAE": 0.1418609619140625
+   },
+   {
+    "refined": 14,
+    "offset": 43624576,
+    "rgb": 0,
+    "bc3": 140,
+    "alphaMAE": 0.3210296630859375
+   },
+   {
+    "refined": 4,
+    "offset": 43690112,
+    "rgb": 0,
+    "bc3": 47,
+    "alphaMAE": 0.511474609375
+   },
+   {
+    "refined": 3,
+    "offset": 43706496,
+    "rgb": 0,
+    "bc3": 16,
+    "alphaMAE": 3.098876953125
+   }
+  ]
+ },
+ "allow": "1d36f443df7196bfa64c7150e20fcb34fbb7df5a6d41fd2e0e7f0aa27b6b0d99"
+}

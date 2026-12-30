@@ -1,0 +1,50 @@
+{
+ "utc": "2026-12-26T12:09:52.368321+00:00",
+ "status": "STAGE_A_VERIFIED",
+ "run": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task069\\deploy-0ecb0cbe1050450b962a417e1b2ad4c6",
+ "installed": {
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4"
+ },
+ "identity": "c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6",
+ "original": {
+  "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+  "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+  "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+  "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1"
+ },
+ "fullPackage": {
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+ },
+ "originalBackup": {
+  "resources.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task069\\original\\resources.assets",
+  "resources.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\resources.assets.resS",
+  "sharedassets1.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets1.assets",
+  "sharedassets1.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets1.assets.resS",
+  "sharedassets2.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets2.assets",
+  "sharedassets2.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets2.assets.resS"
+ },
+ "candidateIdentity": "c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6",
+ "official": "CP016",
+ "commit": "fddfb318183a0ac4dcbad9d7975c30fa378f8c66",
+ "offlineAccepted": true,
+ "humanRuntimeVerified": false,
+ "savesUnchanged": true,
+ "readback": "d1bf96f2a459ada9a67727f7a4f67ede586a5045c9c409becf612c429188e66b",
+ "manifest": "e2d6db0f427d82b8efb39253be97998e19fab420e30de46e9a0f6df5cbd5ebf1",
+ "rehearsal": "5e9ae9c9c8904fb9c40b6d0a9058efa3e6094fdf81c4e52f0b274a2306454ba9",
+ "resources": 26,
+ "parentPID": 25508,
+ "readerPID": 29984
+}

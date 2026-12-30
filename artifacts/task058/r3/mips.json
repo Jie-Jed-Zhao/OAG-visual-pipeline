@@ -1,0 +1,62 @@
+{
+ "candidate": {
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets.resS": "a48df34ea243af7f057f605e1f8cbaf97bc067d57c0772543ab284fa5b1d6ac8",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "levels": {
+  "S1:47": [
+   21621,
+   5488,
+   1360,
+   345,
+   81
+  ],
+  "S2:129": [
+   25528,
+   6453,
+   1643,
+   408,
+   104
+  ],
+  "S2:75": [
+   4995,
+   1124,
+   286,
+   70,
+   18
+  ],
+  "S2:85": [
+   2671,
+   596,
+   146,
+   31,
+   9
+  ],
+  "S2:315": [
+   2179,
+   464,
+   127,
+   39,
+   13
+  ]
+ },
+ "priorOutliers": {
+  "S1:1779": 119,
+  "S2:1306": 116,
+  "S2:2029": 127
+ },
+ "finalOutliers": {
+  "S1:1779": 13,
+  "S2:1306": 9,
+  "S2:2029": 10
+ },
+ "cast": [
+  362,
+  289,
+  557,
+  461
+ ]
+}

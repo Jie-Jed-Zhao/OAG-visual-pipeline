@@ -1,0 +1,1640 @@
+{
+ "source": {
+  "sharedassets2.assets.resS": "9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9"
+ },
+ "inventory": {
+  "FH13": {
+   "layers": {
+    "S": "S2:2120",
+    "F": "S2:1467",
+    "H": "S2:1926",
+    "M": null,
+    "R": "S2:1656"
+   },
+   "independent": {
+    "sprite": "S2:1926",
+    "consumers": [
+     "FH13"
+    ],
+    "name": "Hair_13_Portrait_Female_Glow",
+    "texture": 76,
+    "atlas": 7051,
+    "alphaMax": 255,
+    "pixels": 834,
+    "opaque": 392,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     306,
+     299,
+     605,
+     374
+    ]
+   },
+   "front": "Hair_13_Portrait_Female_Front_Base"
+  },
+  "MH19": {
+   "layers": {
+    "S": "S2:1861",
+    "F": "S2:1591",
+    "H": "S2:1221",
+    "M": null,
+    "R": "S2:2125"
+   },
+   "independent": {
+    "sprite": "S2:1221",
+    "consumers": [
+     "MH19"
+    ],
+    "name": "Hair_19_Portrait_Male_Glow",
+    "texture": 108,
+    "atlas": 7057,
+    "alphaMax": 255,
+    "pixels": 997,
+    "opaque": 330,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     398,
+     339,
+     763,
+     408
+    ]
+   },
+   "front": "Hair_19_Portrait_Male_Front_Base"
+  },
+  "FH30": {
+   "layers": {
+    "S": "S2:2066",
+    "F": "S2:1628",
+    "H": "S2:1607",
+    "M": null,
+    "R": "S2:1801"
+   },
+   "independent": {
+    "sprite": "S2:1607",
+    "consumers": [
+     "FH30"
+    ],
+    "name": "Hair_30_Portrait_Female_Glow",
+    "texture": 92,
+    "atlas": 7068,
+    "alphaMax": 250,
+    "pixels": 361,
+    "opaque": 13,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     367,
+     312,
+     590,
+     345
+    ]
+   },
+   "front": "Hair_30_Portrait_Female_Front_Base"
+  },
+  "FH32": {
+   "layers": {
+    "S": "S2:1649",
+    "F": "S2:2301",
+    "H": "S2:2053",
+    "M": null,
+    "R": "S2:1600"
+   },
+   "independent": {
+    "sprite": "S2:2053",
+    "consumers": [
+     "FH32"
+    ],
+    "name": "Hair_32_Portrait_Female_Glow",
+    "texture": 70,
+    "atlas": 7070,
+    "alphaMax": 91,
+    "pixels": 235,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     381,
+     310,
+     588,
+     346
+    ]
+   },
+   "front": "Hair_32_Portrait_Female_Front_Base"
+  },
+  "FH36": {
+   "layers": {
+    "S": "S2:1667",
+    "F": "S2:1384",
+    "H": "S2:2190",
+    "M": null,
+    "R": "S2:1481"
+   },
+   "independent": {
+    "sprite": "S2:2190",
+    "consumers": [
+     "FH36"
+    ],
+    "name": "Hair_36_Portrait_Female_Glow",
+    "texture": 81,
+    "atlas": 7074,
+    "alphaMax": 255,
+    "pixels": 794,
+    "opaque": 272,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     378,
+     297,
+     590,
+     348
+    ]
+   },
+   "front": "Hair_36_Portrait_Female_Front_Base"
+  },
+  "MH06": {
+   "layers": {
+    "S": "S2:1689",
+    "F": "S2:1733",
+    "H": "S2:1176",
+    "M": null,
+    "R": "S2:1310"
+   },
+   "independent": {
+    "sprite": "S2:1176",
+    "consumers": [
+     "MH06"
+    ],
+    "name": "Hair_06_Portrait_Male_Glow",
+    "texture": 78,
+    "atlas": 7044,
+    "alphaMax": 255,
+    "pixels": 1305,
+    "opaque": 320,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     341,
+     294,
+     627,
+     451
+    ]
+   },
+   "front": "Hair_06_Portrait_Male_Front_Base"
+  },
+  "MH39": {
+   "layers": {
+    "S": "S2:1764",
+    "F": "S2:1496",
+    "H": null,
+    "M": "S2:1463",
+    "R": "S2:1420"
+   },
+   "independent": {},
+   "front": "Hair_39_Portrait_Male_Front_Base"
+  },
+  "FH08": {
+   "layers": {
+    "S": "S2:1161",
+    "F": "S2:1423",
+    "H": "S2:2027",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:2027",
+    "consumers": [
+     "FH08"
+    ],
+    "name": "Hair_08_Portrait_Female_Glow",
+    "texture": 660,
+    "atlas": 0,
+    "alphaMax": 255,
+    "pixels": 1063,
+    "opaque": 227,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     392,
+     253,
+     590,
+     327
+    ]
+   },
+   "front": "Hair_08_Portrait_Female_Front_Base"
+  },
+  "FH41": {
+   "layers": {
+    "S": "S2:2198",
+    "F": "S2:1571",
+    "H": null,
+    "M": "S2:2179",
+    "R": "S2:2309"
+   },
+   "independent": {},
+   "front": "Hair_41_Portrait_Female_Front_Base"
+  },
+  "FH17": {
+   "layers": {
+    "S": "S2:2268",
+    "F": "S2:1314",
+    "H": "S2:1180",
+    "M": null,
+    "R": "S2:1198"
+   },
+   "independent": {
+    "sprite": "S2:1180",
+    "consumers": [
+     "FH17"
+    ],
+    "name": "Hair_17_Portrait_Female_Glow",
+    "texture": 69,
+    "atlas": 7055,
+    "alphaMax": 255,
+    "pixels": 1353,
+    "opaque": 650,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     450,
+     381,
+     739,
+     442
+    ]
+   },
+   "front": "Hair_17_Portrait_Female_Front_Base"
+  },
+  "MH14": {
+   "layers": {
+    "S": "S2:1254",
+    "F": "S2:2019",
+    "H": "S2:2038",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:2038",
+    "consumers": [
+     "MH14"
+    ],
+    "name": "Hair_14_Portrait_Male_Glow",
+    "texture": 60,
+    "atlas": 7052,
+    "alphaMax": 255,
+    "pixels": 306,
+    "opaque": 58,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     344,
+     315,
+     567,
+     326
+    ]
+   },
+   "front": "Hair_14_Portrait_Male_Front_Base"
+  },
+  "MH37": {
+   "layers": {
+    "S": "S2:1980",
+    "F": "S2:1887",
+    "H": null,
+    "M": null,
+    "R": "S2:1396"
+   },
+   "independent": {},
+   "front": "Hair_37_Portrait_Male_Front_Base"
+  },
+  "MH46": {
+   "layers": {
+    "S": "S2:1480",
+    "F": "S2:1688",
+    "H": null,
+    "M": "S2:1812",
+    "R": "S2:1988"
+   },
+   "independent": {},
+   "front": "Hair_46_Portrait_Male_Front_Base"
+  },
+  "FH01": {
+   "layers": {
+    "S": "S2:1322",
+    "F": "S2:1488",
+    "H": "S2:1989",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1989",
+    "consumers": [
+     "FH01"
+    ],
+    "name": "Hair_01_Portrait_Female_Glow",
+    "texture": 126,
+    "atlas": 7040,
+    "alphaMax": 255,
+    "pixels": 1854,
+    "opaque": 787,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     273,
+     263,
+     640,
+     335
+    ]
+   },
+   "front": "Hair_01_Portrait_Female_Base"
+  },
+  "FH02": {
+   "layers": {
+    "S": "S2:1318",
+    "F": "S2:1153",
+    "H": "S2:1815",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1815",
+    "consumers": [
+     "FH02"
+    ],
+    "name": "Hair_02_Portrait_Female_Glow",
+    "texture": 65,
+    "atlas": 7041,
+    "alphaMax": 255,
+    "pixels": 1721,
+    "opaque": 494,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     319,
+     325,
+     603,
+     440
+    ]
+   },
+   "front": "Hair_02_Portrait_Female_Base"
+  },
+  "FH03": {
+   "layers": {
+    "S": "S1:1719",
+    "F": "S1:2500",
+    "H": "S1:2185",
+    "M": null,
+    "R": "S1:2307"
+   },
+   "independent": {
+    "sprite": "S1:2185",
+    "consumers": [
+     "FH03"
+    ],
+    "name": "Hair_03_Portrait_Female_Glow",
+    "texture": 47,
+    "atlas": 43865,
+    "alphaMax": 188,
+    "pixels": 565,
+    "opaque": 0,
+    "meanRGB": [
+     254.9716814159292,
+     254.9575221238938,
+     254.9716814159292
+    ],
+    "box": [
+     345,
+     306,
+     548,
+     351
+    ]
+   },
+   "front": "Hair_03_Portrait_Female_Front_Base"
+  },
+  "FH04": {
+   "layers": {
+    "S": "S2:1623",
+    "F": "S2:1781",
+    "H": "S2:1297",
+    "M": null,
+    "R": "S2:1783"
+   },
+   "independent": {
+    "sprite": "S2:1297",
+    "consumers": [
+     "FH04"
+    ],
+    "name": "Hair_04_Portrait_Female_Glow",
+    "texture": 129,
+    "atlas": 7042,
+    "alphaMax": 92,
+    "pixels": 1573,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     327,
+     283,
+     591,
+     381
+    ]
+   },
+   "front": "Hair_04_Portrait_Female_Front_Base"
+  },
+  "FH05": {
+   "layers": {
+    "S": "S2:1298",
+    "F": "S2:1597",
+    "H": "S2:2004",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:2004",
+    "consumers": [
+     "FH05"
+    ],
+    "name": "Hair_05_Portrait_Female_Glow",
+    "texture": 85,
+    "atlas": 7043,
+    "alphaMax": 255,
+    "pixels": 1806,
+    "opaque": 429,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     346,
+     241,
+     603,
+     344
+    ]
+   },
+   "front": "Hair_05_Portrait_Female_Front_Base"
+  },
+  "FH06": {
+   "layers": {
+    "S": "S2:1816",
+    "F": "S2:1158",
+    "H": "S2:2141",
+    "M": null,
+    "R": "S2:1602"
+   },
+   "independent": {
+    "sprite": "S2:2141",
+    "consumers": [
+     "FH06"
+    ],
+    "name": "Hair_06_Portrait_Female_Glow",
+    "texture": 78,
+    "atlas": 7044,
+    "alphaMax": 255,
+    "pixels": 1276,
+    "opaque": 295,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     341,
+     296,
+     627,
+     451
+    ]
+   },
+   "front": "Hair_06_Portrait_Female_Front_Base"
+  },
+  "FH07": {
+   "layers": {
+    "S": "S2:1441",
+    "F": "S2:1220",
+    "H": "S2:1863",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1863",
+    "consumers": [
+     "FH07"
+    ],
+    "name": "Hair_07_Portrait_Female_Glow",
+    "texture": 91,
+    "atlas": 7045,
+    "alphaMax": 255,
+    "pixels": 964,
+    "opaque": 146,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     313,
+     281,
+     604,
+     406
+    ]
+   },
+   "front": "Hair_07_Portrait_Female_Front_Base"
+  },
+  "FH09": {
+   "layers": {
+    "S": "S2:1958",
+    "F": "S2:1451",
+    "H": "S2:1961",
+    "M": null,
+    "R": "S2:2280"
+   },
+   "independent": {
+    "sprite": "S2:1961",
+    "consumers": [
+     "FH09"
+    ],
+    "name": "Hair_09_Portrait_Female_Glow",
+    "texture": 98,
+    "atlas": 7047,
+    "alphaMax": 255,
+    "pixels": 786,
+    "opaque": 256,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     341,
+     288,
+     589,
+     346
+    ]
+   },
+   "front": "Hair_09_Portrait_Female_Front_Base"
+  },
+  "FH11": {
+   "layers": {
+    "S": "S2:2256",
+    "F": "S2:1658",
+    "H": "S2:1970",
+    "M": null,
+    "R": "S2:1924"
+   },
+   "independent": {
+    "sprite": "S2:1970",
+    "consumers": [
+     "FH11"
+    ],
+    "name": "Hair_11_Portrait_Female_Glow",
+    "texture": 104,
+    "atlas": 7049,
+    "alphaMax": 255,
+    "pixels": 858,
+    "opaque": 494,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     333,
+     314,
+     587,
+     377
+    ]
+   },
+   "front": "Hair_11_Portrait_Female_Front_Base"
+  },
+  "FH15": {
+   "layers": {
+    "S": "S2:1415",
+    "F": "S2:1615",
+    "H": "S2:1950",
+    "M": null,
+    "R": "S2:1449"
+   },
+   "independent": {
+    "sprite": "S2:1950",
+    "consumers": [
+     "FH15"
+    ],
+    "name": "Hair_15_Portrait_Female_Glow",
+    "texture": 72,
+    "atlas": 7053,
+    "alphaMax": 92,
+    "pixels": 1060,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     342,
+     308,
+     566,
+     340
+    ]
+   },
+   "front": "Hair_15_Portrait_Female_Front_Base"
+  },
+  "FH16": {
+   "layers": {
+    "S": "S2:1578",
+    "F": "S2:2017",
+    "H": "S2:2048",
+    "M": null,
+    "R": "S2:1858"
+   },
+   "independent": {
+    "sprite": "S2:2048",
+    "consumers": [
+     "FH16"
+    ],
+    "name": "Hair_16_Portrait_Female_Glow",
+    "texture": 133,
+    "atlas": 7054,
+    "alphaMax": 255,
+    "pixels": 1935,
+    "opaque": 971,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     384,
+     383,
+     743,
+     408
+    ]
+   },
+   "front": "Hair_16_Portrait_Female_Front_Base"
+  },
+  "FH21": {
+   "layers": {
+    "S": "S2:1853",
+    "F": "S2:1769",
+    "H": "S2:2153",
+    "M": null,
+    "R": "S2:1237"
+   },
+   "independent": {
+    "sprite": "S2:2153",
+    "consumers": [
+     "FH21"
+    ],
+    "name": "Hair_21_Portrait_Female_Glow",
+    "texture": 99,
+    "atlas": 7059,
+    "alphaMax": 255,
+    "pixels": 1397,
+    "opaque": 619,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     403,
+     375,
+     736,
+     464
+    ]
+   },
+   "front": "Hair_21_Portrait_Female_Front_Base"
+  },
+  "FH22": {
+   "layers": {
+    "S": "S2:1511",
+    "F": "S2:1226",
+    "H": "S2:1437",
+    "M": null,
+    "R": "S2:1181"
+   },
+   "independent": {
+    "sprite": "S2:1437",
+    "consumers": [
+     "FH22"
+    ],
+    "name": "Hair_22_Portrait_Female_Glow",
+    "texture": 113,
+    "atlas": 7060,
+    "alphaMax": 255,
+    "pixels": 754,
+    "opaque": 230,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     430,
+     392,
+     756,
+     447
+    ]
+   },
+   "front": "Hair_22_Portrait_Female_Front_Base"
+  },
+  "FH25": {
+   "layers": {
+    "S": "S2:2233",
+    "F": "S2:1224",
+    "H": "S2:2284",
+    "M": null,
+    "R": "S2:1351"
+   },
+   "independent": {
+    "sprite": "S2:2284",
+    "consumers": [
+     "FH25"
+    ],
+    "name": "Hair_25_Portrait_Female_Glow",
+    "texture": 115,
+    "atlas": 7063,
+    "alphaMax": 255,
+    "pixels": 797,
+    "opaque": 186,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     465,
+     411,
+     761,
+     449
+    ]
+   },
+   "front": "Hair_25_Portrait_Female_Front_Base"
+  },
+  "FH26": {
+   "layers": {
+    "S": "S2:1519",
+    "F": "S2:2241",
+    "H": "S2:1455",
+    "M": null,
+    "R": "S2:2061"
+   },
+   "independent": {
+    "sprite": "S2:1455",
+    "consumers": [
+     "FH26"
+    ],
+    "name": "Hair_26_Portrait_Female_Glow",
+    "texture": 67,
+    "atlas": 7064,
+    "alphaMax": 91,
+    "pixels": 269,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     471,
+     469,
+     751,
+     517
+    ]
+   },
+   "front": "Hair_26_Portrait_Female_Front_Base"
+  },
+  "FH27": {
+   "layers": {
+    "S": "S2:2129",
+    "F": "S2:2021",
+    "H": "S2:1705",
+    "M": null,
+    "R": "S2:1947"
+   },
+   "independent": {
+    "sprite": "S2:1705",
+    "consumers": [
+     "FH27"
+    ],
+    "name": "Hair_27_Portrait_Female_Glow",
+    "texture": 93,
+    "atlas": 7065,
+    "alphaMax": 255,
+    "pixels": 786,
+    "opaque": 256,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     402,
+     437,
+     737,
+     511
+    ]
+   },
+   "front": "Hair_27_Portrait_Female_Front_Base"
+  },
+  "FH29": {
+   "layers": {
+    "S": "S2:1272",
+    "F": "S2:2222",
+    "H": "S2:1321",
+    "M": null,
+    "R": "S2:1671"
+   },
+   "independent": {
+    "sprite": "S2:1321",
+    "consumers": [
+     "FH29"
+    ],
+    "name": "Hair_29_Portrait_Female_Glow",
+    "texture": 62,
+    "atlas": 7067,
+    "alphaMax": 251,
+    "pixels": 375,
+    "opaque": 23,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     358,
+     331,
+     611,
+     369
+    ]
+   },
+   "front": "Hair_29_Portrait_Female_Front_Base"
+  },
+  "FH34": {
+   "layers": {
+    "S": "S2:2260",
+    "F": "S2:1692",
+    "H": "S2:1582",
+    "M": null,
+    "R": "S2:1581"
+   },
+   "independent": {
+    "sprite": "S2:1582",
+    "consumers": [
+     "FH34"
+    ],
+    "name": "Hair_34_Portrait_Female_Glow",
+    "texture": 96,
+    "atlas": 7072,
+    "alphaMax": 252,
+    "pixels": 291,
+    "opaque": 22,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     360,
+     343,
+     604,
+     386
+    ]
+   },
+   "front": "Hair_34_Portrait_Female_Front_Base"
+  },
+  "FH35": {
+   "layers": {
+    "S": "S2:2075",
+    "F": "S2:1566",
+    "H": "S2:1179",
+    "M": null,
+    "R": "S2:1156"
+   },
+   "independent": {
+    "sprite": "S2:1179",
+    "consumers": [
+     "FH35"
+    ],
+    "name": "Hair_35_Portrait_Female_Glow",
+    "texture": 105,
+    "atlas": 7073,
+    "alphaMax": 255,
+    "pixels": 499,
+    "opaque": 156,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     380,
+     284,
+     568,
+     314
+    ]
+   },
+   "front": "Hair_35_Portrait_Female_Front_Base"
+  },
+  "FH42": {
+   "layers": {
+    "S": null,
+    "F": "S2:1685",
+    "H": null,
+    "M": "S2:2071",
+    "R": "S2:2300"
+   },
+   "independent": {},
+   "front": "Hair_42_Portrait_Female_Front_Base"
+  },
+  "FH43": {
+   "layers": {
+    "S": null,
+    "F": "S2:1341",
+    "H": null,
+    "M": "S2:1277",
+    "R": "S2:1799"
+   },
+   "independent": {},
+   "front": "Hair_43_Portrait_Female_Front_Base"
+  },
+  "FH44": {
+   "layers": {
+    "S": "S2:1936",
+    "F": "S2:1937",
+    "H": "S2:1710",
+    "M": null,
+    "R": "S2:1513"
+   },
+   "independent": {
+    "sprite": "S2:1710",
+    "consumers": [
+     "FH44"
+    ],
+    "name": "Hair_44_Portrait_Female_Misc",
+    "texture": 107,
+    "atlas": 7082,
+    "alphaMax": 255,
+    "pixels": 18901,
+    "opaque": 18435,
+    "meanRGB": [
+     147.13671234326227,
+     22.419607428178402,
+     49.86635627744564
+    ],
+    "box": [
+     288,
+     107,
+     515,
+     274
+    ]
+   },
+   "front": "Hair_44_Portrait_Female_Front_Base"
+  },
+  "MH01": {
+   "layers": {
+    "S": "S2:2052",
+    "F": "S2:1308",
+    "H": "S2:1342",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1342",
+    "consumers": [
+     "MH01"
+    ],
+    "name": "Hair_01_Portrait_Male_Glow",
+    "texture": 126,
+    "atlas": 7040,
+    "alphaMax": 92,
+    "pixels": 1802,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     271,
+     257,
+     638,
+     331
+    ]
+   },
+   "front": "Hair_01_Portrait_Male_Base"
+  },
+  "MH02": {
+   "layers": {
+    "S": "S2:1686",
+    "F": "S2:1709",
+    "H": "S2:2147",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:2147",
+    "consumers": [
+     "MH02"
+    ],
+    "name": "Hair_02_Portrait_Male_Glow",
+    "texture": 65,
+    "atlas": 7041,
+    "alphaMax": 255,
+    "pixels": 1698,
+    "opaque": 491,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     319,
+     325,
+     603,
+     440
+    ]
+   },
+   "front": "Hair_02_Portrait_Male_Base"
+  },
+  "MH03": {
+   "layers": {
+    "S": "S1:1732",
+    "F": "S1:2287",
+    "H": "S1:2420",
+    "M": null,
+    "R": "S1:1779"
+   },
+   "independent": {
+    "sprite": "S1:2420",
+    "consumers": [
+     "MH03"
+    ],
+    "name": "Hair_03_Portrait_Male_Glow",
+    "texture": 47,
+    "atlas": 43865,
+    "alphaMax": 255,
+    "pixels": 1334,
+    "opaque": 319,
+    "meanRGB": [
+     254.82608695652175,
+     254.7391304347826,
+     254.82608695652175
+    ],
+    "box": [
+     339,
+     307,
+     609,
+     414
+    ]
+   },
+   "front": "Hair_03_Portrait_Male_Front_Base"
+  },
+  "MH04": {
+   "layers": {
+    "S": "S2:1364",
+    "F": "S2:1306",
+    "H": "S2:1486",
+    "M": null,
+    "R": "S2:2029"
+   },
+   "independent": {
+    "sprite": "S2:1486",
+    "consumers": [
+     "MH04"
+    ],
+    "name": "Hair_04_Portrait_Male_Glow",
+    "texture": 129,
+    "atlas": 7042,
+    "alphaMax": 220,
+    "pixels": 346,
+    "opaque": 0,
+    "meanRGB": [
+     254.69942196531792,
+     254.5491329479769,
+     254.69942196531792
+    ],
+    "box": [
+     352,
+     328,
+     573,
+     341
+    ]
+   },
+   "front": "Hair_04_Portrait_Male_Front_Base"
+  },
+  "MH05": {
+   "layers": {
+    "S": "S2:1943",
+    "F": "S2:1551",
+    "H": "S2:1386",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1386",
+    "consumers": [
+     "MH05"
+    ],
+    "name": "Hair_05_Portrait_Male_Glow",
+    "texture": 85,
+    "atlas": 7043,
+    "alphaMax": 255,
+    "pixels": 1770,
+    "opaque": 454,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     346,
+     241,
+     603,
+     344
+    ]
+   },
+   "front": "Hair_05_Portrait_Male_Front_Base"
+  },
+  "MH07": {
+   "layers": {
+    "S": "S2:2121",
+    "F": "S2:2117",
+    "H": "S2:1906",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1906",
+    "consumers": [
+     "MH07"
+    ],
+    "name": "Hair_07_Portrait_Male_Glow",
+    "texture": 91,
+    "atlas": 7045,
+    "alphaMax": 255,
+    "pixels": 944,
+    "opaque": 161,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     313,
+     281,
+     604,
+     406
+    ]
+   },
+   "front": "Hair_07_Portrait_Male_Front_Base"
+  },
+  "MH08": {
+   "layers": {
+    "S": "S2:1414",
+    "F": "S2:1780",
+    "H": "S2:2034",
+    "M": null,
+    "R": "S2:1690"
+   },
+   "independent": {
+    "sprite": "S2:2034",
+    "consumers": [
+     "MH08"
+    ],
+    "name": "Hair_08_Portrait_Male_Glow",
+    "texture": 75,
+    "atlas": 7046,
+    "alphaMax": 247,
+    "pixels": 456,
+    "opaque": 28,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     321,
+     333,
+     602,
+     370
+    ]
+   },
+   "front": "Hair_08_Portrait_Male_Front_Base"
+  },
+  "MH09": {
+   "layers": {
+    "S": "S2:1946",
+    "F": "S2:1677",
+    "H": "S2:2072",
+    "M": null,
+    "R": "S2:1933"
+   },
+   "independent": {
+    "sprite": "S2:2072",
+    "consumers": [
+     "MH09"
+    ],
+    "name": "Hair_09_Portrait_Male_Glow",
+    "texture": 98,
+    "atlas": 7047,
+    "alphaMax": 255,
+    "pixels": 786,
+    "opaque": 246,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     343,
+     288,
+     591,
+     346
+    ]
+   },
+   "front": "Hair_09_Portrait_Male_Front_Base"
+  },
+  "MH10": {
+   "layers": {
+    "S": "S2:1660",
+    "F": "S2:1434",
+    "H": "S2:1741",
+    "M": null,
+    "R": "S2:1512"
+   },
+   "independent": {
+    "sprite": "S2:1741",
+    "consumers": [
+     "MH10"
+    ],
+    "name": "Hair_10_Portrait_Male_Glow",
+    "texture": 63,
+    "atlas": 7048,
+    "alphaMax": 255,
+    "pixels": 899,
+    "opaque": 422,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     351,
+     284,
+     582,
+     331
+    ]
+   },
+   "front": "Hair_10_Portrait_Male_Front_Base"
+  },
+  "MH12": {
+   "layers": {
+    "S": "S2:1403",
+    "F": "S2:1856",
+    "H": "S2:2276",
+    "M": null,
+    "R": "S2:1757"
+   },
+   "independent": {
+    "sprite": "S2:2276",
+    "consumers": [
+     "MH12"
+    ],
+    "name": "Hair_12_Portrait_Male_Glow",
+    "texture": 131,
+    "atlas": 7050,
+    "alphaMax": 92,
+    "pixels": 527,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     350,
+     303,
+     622,
+     343
+    ]
+   },
+   "front": "Hair_12_Portrait_Male_Front_Base"
+  },
+  "MH18": {
+   "layers": {
+    "S": "S2:2269",
+    "F": "S2:2055",
+    "H": null,
+    "M": null,
+    "R": null
+   },
+   "independent": {},
+   "front": "Hair_18_Portrait_Male_Front_Base"
+  },
+  "MH20": {
+   "layers": {
+    "S": "S2:1659",
+    "F": "S2:1405",
+    "H": "S2:1873",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1873",
+    "consumers": [
+     "MH20"
+    ],
+    "name": "Hair_20_Portrait_Male_Glow",
+    "texture": 90,
+    "atlas": 7058,
+    "alphaMax": 255,
+    "pixels": 528,
+    "opaque": 59,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     408,
+     405,
+     767,
+     478
+    ]
+   },
+   "front": "Hair_20_Portrait_Male_Front_Base"
+  },
+  "MH23": {
+   "layers": {
+    "S": "S2:1823",
+    "F": "S2:2184",
+    "H": "S2:2249",
+    "M": null,
+    "R": "S2:1929"
+   },
+   "independent": {
+    "sprite": "S2:2249",
+    "consumers": [
+     "MH23"
+    ],
+    "name": "Hair_23_Portrait_Male_Glow",
+    "texture": 110,
+    "atlas": 7061,
+    "alphaMax": 255,
+    "pixels": 696,
+    "opaque": 197,
+    "meanRGB": [
+     254.1264367816092,
+     253.68965517241378,
+     254.1264367816092
+    ],
+    "box": [
+     368,
+     385,
+     719,
+     408
+    ]
+   },
+   "front": "Hair_23_Portrait_Male_Front_Base"
+  },
+  "MH24": {
+   "layers": {
+    "S": "S2:1430",
+    "F": "S2:1655",
+    "H": "S2:1775",
+    "M": null,
+    "R": null
+   },
+   "independent": {
+    "sprite": "S2:1775",
+    "consumers": [
+     "MH24"
+    ],
+    "name": "Hair_24_Portrait_Male_Glow",
+    "texture": 120,
+    "atlas": 7062,
+    "alphaMax": 90,
+    "pixels": 660,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     461,
+     361,
+     776,
+     401
+    ]
+   },
+   "front": "Hair_24_Portrait_Male_Front_Base"
+  },
+  "MH28": {
+   "layers": {
+    "S": "S2:2002",
+    "F": "S2:1549",
+    "H": "S2:2025",
+    "M": null,
+    "R": "S2:2030"
+   },
+   "independent": {
+    "sprite": "S2:2025",
+    "consumers": [
+     "MH28"
+    ],
+    "name": "Hair_28_Portrait_Male_Glow",
+    "texture": 97,
+    "atlas": 7066,
+    "alphaMax": 255,
+    "pixels": 401,
+    "opaque": 176,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     424,
+     450,
+     491,
+     471
+    ]
+   },
+   "front": "Hair_28_Portrait_Male_Front_Base"
+  },
+  "MH29": {
+   "layers": {
+    "S": "S2:1311",
+    "F": "S2:1969",
+    "H": "S2:2195",
+    "M": null,
+    "R": "S2:2279"
+   },
+   "independent": {
+    "sprite": "S2:2195",
+    "consumers": [
+     "MH29"
+    ],
+    "name": "Hair_29_Portrait_Male_Glow",
+    "texture": 62,
+    "atlas": 7067,
+    "alphaMax": 92,
+    "pixels": 413,
+    "opaque": 0,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     353,
+     317,
+     606,
+     358
+    ]
+   },
+   "front": "Hair_29_Portrait_Male_Front_Base"
+  },
+  "MH31": {
+   "layers": {
+    "S": "S2:2183",
+    "F": "S2:2012",
+    "H": "S2:1682",
+    "M": "S2:1548",
+    "R": "S2:1747"
+   },
+   "independent": {
+    "sprite": "S2:1682",
+    "consumers": [
+     "MH31"
+    ],
+    "name": "Hair_31_Portrait_Male_Glow",
+    "texture": 59,
+    "atlas": 7069,
+    "alphaMax": 252,
+    "pixels": 377,
+    "opaque": 23,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     327,
+     306,
+     602,
+     375
+    ]
+   },
+   "front": "Hair_31_Portrait_Male_Front_Base"
+  },
+  "MH33": {
+   "layers": {
+    "S": "S2:1712",
+    "F": "S2:1236",
+    "H": "S2:1479",
+    "M": "S2:2086",
+    "R": "S2:1902"
+   },
+   "independent": {
+    "sprite": "S2:1479",
+    "consumers": [
+     "MH33"
+    ],
+    "name": "Hair_33_Portrait_Male_Glow",
+    "texture": 84,
+    "atlas": 7071,
+    "alphaMax": 250,
+    "pixels": 298,
+    "opaque": 26,
+    "meanRGB": [
+     255.0,
+     255.0,
+     255.0
+    ],
+    "box": [
+     366,
+     313,
+     591,
+     370
+    ]
+   },
+   "front": "Hair_33_Portrait_Male_Front_Base"
+  },
+  "MH38": {
+   "layers": {
+    "S": "S2:1555",
+    "F": "S2:2116",
+    "H": null,
+    "M": "S2:1605",
+    "R": "S2:2037"
+   },
+   "independent": {},
+   "front": "Hair_38_Portrait_Male_Front_Base"
+  },
+  "MH45": {
+   "layers": {
+    "S": null,
+    "F": "S2:1862",
+    "H": null,
+    "M": "S2:2058",
+    "R": "S2:2003"
+   },
+   "independent": {},
+   "front": "Hair_45_Portrait_Male_Front_Base"
+  },
+  "MH47": {
+   "layers": {
+    "S": "S2:1509",
+    "F": "S2:1404",
+    "H": null,
+    "M": "S2:2000",
+    "R": null
+   },
+   "independent": {},
+   "front": "Hair_47_Portrait_Male_Front_Base"
+  }
+ },
+ "order": "R, body, head, S, line, M, face, F, H; H untinted in offline renderer"
+}

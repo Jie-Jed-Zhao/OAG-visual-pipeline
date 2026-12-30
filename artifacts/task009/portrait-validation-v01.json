@@ -1,0 +1,63 @@
+{
+  "pillow_version": "13.0.0",
+  "source_path": "__WORK_VOLUME__\\素材\\绿发金环法杖魔法师.png",
+  "source": {
+    "file": "task009_C08_aola_source_v01.png",
+    "sha256": "fac894473cb6af304272d1b611c662a361655f849667a4c0f593cfdc13f470d3",
+    "bytes": 1624236,
+    "format": "PNG",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alpha_bbox": [
+      39,
+      0,
+      1238,
+      1254
+    ],
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_zero": 669723,
+    "alpha_partial": 901778,
+    "alpha_opaque": 1015
+  },
+  "output": {
+    "file": "task009_C08_aola_import_v01.png",
+    "sha256": "52fbd193cab6c86572aed6e633c1a9e50e4247db210318339cb3fd14f802fa1a",
+    "bytes": 1025394,
+    "format": "PNG",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_bbox": [
+      62,
+      64,
+      980,
+      1024
+    ],
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_zero": 519670,
+    "alpha_partial": 526864,
+    "alpha_opaque": 2042
+  },
+  "operations": [
+    "byte-exact archive",
+    "premultiplied-alpha LANCZOS 1254 to 960 square",
+    "place at (32,64) on transparent 1024 square; bottom flush"
+  ],
+  "no_repaint": true,
+  "no_color_or_alpha_cleanup": true,
+  "original_unchanged": true,
+  "preview": "task009_C08_aola_preview_v01.png",
+  "game_acceptance": "NOT TESTED",
+  "visual_review": "See README; technical checks do not certify art or edges"
+}

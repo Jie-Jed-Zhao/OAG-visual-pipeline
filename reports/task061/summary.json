@@ -1,0 +1,99 @@
+{
+ "task": "061",
+ "status": "offline previews complete, Human selection pending",
+ "official": "CP016",
+ "acceptedParent": "058 r3",
+ "candidate": {
+  "sharedassets2.assets.resS": "9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9"
+ },
+ "priorHuman": "060 highlight and attachment direction accepted, FH13 combined marginal, mass unresolved, parameters not individually approved",
+ "accepted061": false,
+ "productionVerified": false,
+ "packageBuilt": false,
+ "externalCostUSD": 0,
+ "quota": null,
+ "review": [
+  "artifacts/task061/review/06.png",
+  "artifacts/task061/review/02.png",
+  "artifacts/task061/review/03.png",
+  "artifacts/task061/review/04.png",
+  "artifacts/task061/review/05.png",
+  "artifacts/task061/review/01.png",
+  "artifacts/task061/review/07.png"
+ ],
+ "controls": {
+  "A": "059",
+  "B": "060 recommended structures, FH13 comboE pixel-identical, E for 3 primaries, C light FH30, original muted FH32",
+  "C": "local crown and perspective",
+  "D": "redrawn flow and contour"
+ },
+ "recommendation": {
+  "FH13": "D bob",
+  "FH36": "D gathered",
+  "MH19": "D tension, compare B fan",
+  "FH30": "D jaw release",
+  "FH32": "B flare"
+ },
+ "findings": "Flow and enclosed volume supported, incorrect base skull unproven. See docs/task061.md",
+ "checks": "720px F07. C,D vs B zero added exposed head and eye ROI front alpha changes at 128. No projected slot overflow at 24 or glow beyond 2px. Tight mesh, native lower portions, BC3 and mip levels untested.",
+ "transparentEnclosedPixels128": {
+  "FH13": {
+   "A": 6,
+   "B": 8,
+   "C": 6,
+   "D": 2
+  },
+  "FH36": {
+   "A": 4,
+   "B": 6,
+   "C": 6,
+   "D": 6
+  },
+  "MH19": {
+   "A": 564,
+   "B": 559,
+   "C": 560,
+   "D": 197
+  },
+  "FH30": {
+   "A": 1028,
+   "B": 1069,
+   "C": 1083,
+   "D": 216
+  },
+  "FH32": {
+   "A": 1631,
+   "B": 1567,
+   "C": 1567,
+   "D": 1728
+  }
+ },
+ "outputs": {
+  "reports/task061/atlas.json": "dedaf9141d0f204f5f3bd5818a956c917508565c1205bd44cfc5f2d2738ff6c1",
+  "reports/task061/checks.json": "3dd2190e630a98919383b21eb73689e37d3d6d299f6bbde7d4068d2ad8b888a6",
+  "reports/task061/FH13.json": "69435789c58958a5540deb6bac12ee3359109d06df30a2f82dd6302665822d83",
+  "reports/task061/FH30.json": "6d508d851569d7960a3854476376f08ea9f5ec49a3fb87a7d262ef13242d1043",
+  "reports/task061/FH32.json": "e11bb4037a7ed2e963024c238a611df54c9cdf9e0f707e0d451ff23b65033206",
+  "reports/task061/FH36.json": "46f3bcbd15f9f7b062587471684f784cb4cd39c655ed3687ae8dba527c2ed288",
+  "reports/task061/guides.json": "948ad845c7287cd7cc2ea18ec95ad1de8a62d68c8dd1572c0dce215c5d8bf9dc",
+  "reports/task061/MH19.json": "5b3fd8f8dfb4dfa8d9224b41497fb87ddb518b41c22e3663afd54b2010a542fd",
+  "reports/task061/source.json": "bb8a6a20e3183f80ef17cd58ffdf8ade519921b99089401130007fac4c8cfe5e",
+  "artifacts/task061/review/01.png": "4b0e7db2aa36eb7c1c4320a82ef33e400f9fa2c95d81782fb2ae38ac04bc2630",
+  "artifacts/task061/review/02.png": "142c08c301243749a7cae70113acf470c25c5e161e0d8d79019a416d6265369b",
+  "artifacts/task061/review/03.png": "6e06de51cdb7060d90385bc047b8c37ba05dc66d8eb76d1a7e7dbd682079e6b6",
+  "artifacts/task061/review/04.png": "93564ae9e49ba941f80d412602c0e8db543957e820ee63d47d6345f4595bce7f",
+  "artifacts/task061/review/05.png": "e7305610dacc50e1ba8dc5cbca120adde1b850ee28c8dc8bb4f30746060b5974",
+  "artifacts/task061/review/06.png": "bad96b046feeafc7395ed5e49c412d7de2914d493af60dab0614358e235cc407",
+  "artifacts/task061/review/07.png": "b95f4057f6dc111bfa1a10454368bd911dac92fcd2f93a0a55718045b9860099",
+  "scripts/task061_atlas.py": "47f9d5ecbb82c0946c3581f8707b7c29d6ffb7db428fa20392a9cf092877ea42",
+  "scripts/task061_draw.py": "20c9a2c4bf87d50c6890e4ac87e6f85fd0ae49e71e2cda8ec7095978245ba8d6",
+  "scripts/task061_finish.py": "cd16b734dd551032e2fcc98c0a663c228b574039520bf1c096d044eaaa6302f7",
+  "scripts/task061_review.py": "b5202259475a649b7c8d20c283f1ccfc285dc8c5720a2d97ddbe6ccec24fbc60",
+  "docs/task061.md": "7fd4604195b66b32d765d61ac1fb318d5ed3a802f50a2c2b38f210629c60ea63"
+ },
+ "resume": "From root run .venv/Scripts/python.exe -B scripts/task061_draw.py check. Read docs/task061.md. No further work authorized."
+}

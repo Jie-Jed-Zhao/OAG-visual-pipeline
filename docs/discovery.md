@@ -105,7 +105,7 @@ Assets/Sprites/UI/NPCBattlePortrait/Others/Bodyguard_BattlePortrait.png
 项目仅用于个人学习及私人、非商业美化，不以公开发布或商业化为目标。以下为用户已完成的外部调查摘要；本轮未访问链接、核对原文、时效或个案适用条件，也不作合法性结论：
 
 1. [Steam Subscriber Agreement Section 2.G](https://store.steampowered.com/agreement/?l=english)：据用户调查，对逆向工程、反编译、修改存在一般限制，并保留适用法律或其他许可允许的例外。
-2. [New Zealand Copyright Act 1994 Sections 43、80、80A–80D](https://www.legislation.govt.nz/act/public/1994/143/en/latest/)：据用户调查，存在有条件的研究、软件观察、备份和互操作例外；不能仅凭个人/非商业目的认定条件均已满足。
+2. [New Zealand Copyright Act 1994 Sections 43、80、80A–80D（IPONZ 法规入口）](https://www.iponz.govt.nz/get-ip/copyright/legislation/)：据用户调查，存在有条件的研究、软件观察、备份和互操作例外；不能仅凭个人/非商业目的认定条件均已满足。
 3. [开发者 Steam 社区表态](https://steamcommunity.com/app/2026000/discussions/0/663845090710631856/)：据用户调查，开发者于 2025-11-10 表示不反对合法的非官方 Mod 开发；不能扩展为对任意反编译、资产分发或第三方内容的全面许可。
 
 这些背景不解除当前操作限制。未经明确授权，不反编译、不提取原始资源、不修改游戏、不注入；不向外部服务上传原始资产或程序集，不绕过 DRM、DLC 或其他授权机制。
@@ -217,8 +217,8 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 - [U6：UnityPy BundleFile 解压实现](https://github.com/K0lb3/UnityPy/blob/master/UnityPy/files/BundleFile.py)
 - [A1：AssetRipper 官方仓库及 Unity 支持范围](https://github.com/AssetRipper/AssetRipper)
 - [A2：AssetRipper 官方界面文本](https://github.com/AssetRipper/AssetRipper/blob/master/Localizations/en_US.json)
-- [A3：AssetRipper ScriptContentLevel](https://github.com/AssetRipper/AssetRipper/blob/master/Source/AssetRipper.Import/Configuration/ScriptContentLevel.cs)
-- [A4：AssetRipper ImportSettings](https://github.com/AssetRipper/AssetRipper/blob/master/Source/AssetRipper.Import/Configuration/ImportSettings.cs)
+- [A3：AssetRipper ScriptContentLevel](https://github.com/AssetRipper/AssetRipper/blob/b946b919/Source/AssetRipper.Import/Configuration/ScriptContentLevel.cs)
+- [A4：AssetRipper ImportSettings](https://github.com/AssetRipper/AssetRipper/blob/b946b919/Source/AssetRipper.Import/Configuration/ImportSettings.cs)
 - [A5：AssetRipper Requirements](https://assetripper.github.io/AssetRipper/articles/Requirements.html)
 - [A6：AssetRipper 官方发布记录](https://github.com/AssetRipper/AssetRipper/releases)
 - [I1：ILSpy 官方 README](https://github.com/icsharpcode/ILSpy/blob/master/README.md)
@@ -233,7 +233,7 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 
 安装最初强制全部 wheel，因 `tpk_ar` 无匹配 wheel 失败。随后仅允许该必要依赖从官方 PyPI sdist 构建，得到纯 Python wheel，安装成功。[官方 tpk_ar 发布页](https://pypi.org/project/tpk-ar/)说明其用途为 TPK 解析器；它不是可选 TypeTreeGenerator。
 
-实际版本：UnityPy 1.25.4、tpk_ar 0.2.4、lz4 4.4.5、brotli 1.2.1、Pillow 13.0.0、texture2ddecoder 1.0.6、etcpak 0.9.15、astc-encoder-py 0.1.12、fmod_toolkit 0.1.3、pyfmodex 0.7.2、fsspec 2026.9.0、attrs 26.1.0、archspec 0.2.8；pip 保持 25.0.1。完整固定版本见 [requirements-lock.txt](../reports/task005/requirements-lock.txt)，来源 URL、下载哈希与环境见 [install-report.json](../reports/task005/install-report.json)。锁定的是已安装运行环境；sdist 的临时隔离构建依赖未完整固定，不声称构建 wheel 可逐字节重现。
+实际版本：UnityPy 1.25.4、tpk_ar 0.2.4、lz4 4.4.5、brotli 1.2.1、Pillow 13.0.0、texture2ddecoder 1.0.6、etcpak 0.9.15、astc-encoder-py 0.1.12、fmod_toolkit 0.1.3、pyfmodex 0.7.2、fsspec 2026.9.0、attrs 26.1.0、archspec 0.2.8；pip 保持 25.0.1。完整固定版本见 [requirements-lock.txt](../reports/task005/requirements-lock.txt)，来源 URL、下载哈希与环境见 install-report.json（仅本地）。锁定的是已安装运行环境；sdist 的临时隔离构建依赖未完整固定，不声称构建 wheel 可逐字节重现。
 
 获准环境中重装的等效命令（本轮已执行安装，不需重复）：
 
@@ -258,13 +258,13 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 | --- | --- |
 | UnityPy 实际识别目标版本 2021.3.16f1 | [summary.json](../reports/task005/summary.json) |
 | 输入 69,545,712 字节，SHA-256 `8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1` | 同上；哈希针对本轮唯一输入 |
-| 共 22,828 个对象 | [objects.json](../reports/task005/objects.json)，包含 PathID、类型、名称、大小、嵌入结构状态；候选是名称筛选，不是已验证角色分类 |
+| 共 22,828 个对象 | objects.json（仅本地），包含 PathID、类型、名称、大小、嵌入结构状态；候选是名称筛选，不是已验证角色分类 |
 | 4,423 GameObject、4,247 MonoBehaviour、3,265 Sprite、1,018 Texture2D、751 SpriteRenderer、116 Animator、100 AnimationClip、37 AnimatorController | summary 类型统计；此文件未发现 MonoScript 对象 |
 | 文件关闭嵌入 Type Tree | `embedded_type_tree_enabled=false`；内建对象可由 UnityPy 自带结构读取，不代表自定义字段可读 |
-| 4,247 个 MonoBehaviour 均可读取基础头部，m_Script 全部指向 FileID 1 | [references.json](../reports/task005/references.json)；全部引用目标都尚未加载 |
+| 4,247 个 MonoBehaviour 均可读取基础头部，m_Script 全部指向 FileID 1 | references.json（仅本地）；全部引用目标都尚未加载 |
 | 37,053 条引用记录 | references；仅选择的结构类型及 MonoBehaviour 头部，不是所有资源的完整引用图 |
 | 外部声明：FileID 1=`globalgamemanagers.assets`，2=`sharedassets0.assets`，3=`Library/unity default resources`，4=`Resources/unity_builtin_extra` | [externals.json](../reports/task005/externals.json)；仅记录声明，没有打开目标 |
-| 最终运行退出码 0，耗时约 1.84 秒 | [monitor.json](../reports/task005/monitor.json)；实际 worker PID 与 launcher PID 分开 |
+| 最终运行退出码 0，耗时约 1.84 秒 | monitor.json（仅本地）；实际 worker PID 与 launcher PID 分开 |
 | 监测到的工作集峰值 260,063,232 字节（约 248 MiB），采样私有内存峰值 242,343,936 字节 | 同上；开始可用约 3.98 GiB、最低采样可用约 3.69 GiB，未触发保护；不推广为 bundle 内存预测 |
 | 报告计数、PathID 唯一性、本地引用目标完整性、单输入访问及脚本语法校验通过 | [validation.json](../reports/task005/validation.json)，另记录最终脚本哈希 |
 
@@ -287,7 +287,7 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 
 结合关闭的嵌入 Type Tree、未配置生成器以及 UnityPy 基础头部读取行为，当前基础结构不能完整解释这些对象。未将剩余字节自行猜测为发型索引、颜色或 Sprite 引用；未读取程序集生成结构。名称读取成功与自定义字段读取成功是两个不同结论。
 
-诊断记录：第一次全 wheel 安装失败见 [install.log](../reports/task005/install.log)，成功重试见 [install-retry.log](../reports/task005/install-retry.log)。最初 PowerShell 监控脚本被未签名执行策略拒绝，随后移除，改用 Python 标准库监控，未改执行策略。第一次监控误采 Windows venv 启动器，结果保留为 [monitor-launcher-invalid.json](../reports/task005/monitor-launcher-invalid.json)，不得用于性能判断。最终版增加 PID 握手，确保监控实际 worker。一次读取报告的辅助命令因 PowerShell 引号处理失败，未影响资源或报告；最终校验已通过。
+诊断记录：第一次全 wheel 安装失败见 install.log（仅本地），成功重试见 install-retry.log（仅本地）。最初 PowerShell 监控脚本被未签名执行策略拒绝，随后移除，改用 Python 标准库监控，未改执行策略。第一次监控误采 Windows venv 启动器，结果保留为 monitor-launcher-invalid.json（仅本地），不得用于性能判断。最终版增加 PID 握手，确保监控实际 worker。一次读取报告的辅助命令因 PowerShell 引号处理失败，未影响资源或报告；最终校验已通过。
 
 本轮未定位 AppearanceManager、Hair/Face 的实际脚本类，未将 BattleCharacter 类名和资源实例关联。Animator 等已枚举并记录结构引用，但未证明和目标外观对象的关联。输出 fields.json 仅保留候选或每种结构类型的首例字段摘要，避免重复保存完整机器结构。
 
@@ -310,11 +310,11 @@ Windows 文档提示 brotli 需要 Visual C++ Redistributable；本机是否满�
 
 最小修订：监控分别记录 Worker/Launcher 退出码，Worker 非零退出标记 `worker_failed`；检查终止 API 返回值及有界等待，清理失败显式标记 `cleanup_failed`。每次运行使用 UUID 独立目录、原子 JSON 握手和 token 校验，不再使用固定 PID 文件或覆盖 `reports/task005`。`monitor.json` 初始为 running，只有双进程成功退出且必需报告齐全才设置 `reports_complete=true` 并记录报告哈希；失败运行的部分输出不作为成功结果。握手尚未取得 Worker 身份时，无法核实其后代清理会明确报告，而非宣称清理成功。
 
-无游戏资源的标准库测试：正常退出、退出码 17、0.8 秒超时、将测试内存阈值降到 1 字节触发保护、两组无害 Worker 并发隔离，共 **5 PASS / 0 FAIL**。保护路径检查了 Worker/Launcher 已退出且 cleanup_errors 为空；不是通过大量分配内存制造压力。首次并发测试曾在读取新 `ready.json` 时遇到 PermissionError，保留于 [该运行 stderr](../reports/harness-maintenance001/d30df591c3964ac699a725f9bbb55092/stderr.log)。增加同路径、同权限的限时重试后通过，原因未证实，不解释为已确认的 Sandbox 缺陷。正式测试记录：[tests-a363162a56dd44e9ac22097a8e59bb3b.json](../reports/harness-maintenance001/tests-a363162a56dd44e9ac22097a8e59bb3b.json)。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py`。
+无游戏资源的标准库测试：正常退出、退出码 17、0.8 秒超时、将测试内存阈值降到 1 字节触发保护、两组无害 Worker 并发隔离，共 **5 PASS / 0 FAIL**。保护路径检查了 Worker/Launcher 已退出且 cleanup_errors 为空；不是通过大量分配内存制造压力。首次并发测试曾在读取新 `ready.json` 时遇到 PermissionError，保留于 该运行 stderr（仅本地）。增加同路径、同权限的限时重试后通过，原因未证实，不解释为已确认的 Sandbox 缺陷。正式测试记录：tests-a363162a56dd44e9ac22097a8e59bb3b.json（仅本地）。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py`。
 
-资源回归：[regression-33fbe7c798f74adbb69745df6f443ebb.json](../reports/harness-maintenance001/regression-33fbe7c798f74adbb69745df6f443ebb.json) 中全部检查通过，原 Task 005 目录的逐文件 SHA-256 在运行前后完全一致。唯一输入仍为 resources.assets，输入 SHA-256 与基线相同（`8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1`），UnityPy 1.25.4、22,828 对象、37,053 引用、Hair→Head、Beard00→外部脚本 2862、两个自定义结构解析失败均一致。objects/references/fields/errors/externals/appearance-evidence 的 JSON 内容全部与基线一致，未调整结果迁就计数。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py --regression`；该选项会读取已授权游戏输入，普通测试不会。
+资源回归：regression-33fbe7c798f74adbb69745df6f443ebb.json（仅本地） 中全部检查通过，原 Task 005 目录的逐文件 SHA-256 在运行前后完全一致。唯一输入仍为 resources.assets，输入 SHA-256 与基线相同（`8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1`），UnityPy 1.25.4、22,828 对象、37,053 引用、Hair→Head、Beard00→外部脚本 2862、两个自定义结构解析失败均一致。objects/references/fields/errors/externals/appearance-evidence 的 JSON 内容全部与基线一致，未调整结果迁就计数。复测命令：`.\.venv\Scripts\python.exe -I -B scripts/test_harness.py --regression`；该选项会读取已授权游戏输入，普通测试不会。
 
-本次 [monitor.json](../reports/harness-maintenance001/33fbe7c798f74adbb69745df6f443ebb/monitor.json)：1.75 秒，工作集峰值 250,593,280 字节（约 239 MiB），采样私有内存峰值 222,248,960 字节，Worker/Launcher 退出码均 0，reason=completed，无清理错误。相对旧基线约 1.84 秒/248 MiB 的性能变化属于本次测量波动，不作速度提升结论。保护仍为采样阈值而非内核硬配额；强制终止失败、握手前无法识别后代等异常分支未全部注入测试。资源共享机制与自定义 Type Tree 缺失仍未解决。`运行结果.txt` 为人工诊断记录，未读取、删除或纳入版本基线。本轮未改 AGENTS.md、未安装依赖、未更改系统配置或游戏文件、未创建 Commit。
+本次 monitor.json（仅本地）：1.75 秒，工作集峰值 250,593,280 字节（约 239 MiB），采样私有内存峰值 222,248,960 字节，Worker/Launcher 退出码均 0，reason=completed，无清理错误。相对旧基线约 1.84 秒/248 MiB 的性能变化属于本次测量波动，不作速度提升结论。保护仍为采样阈值而非内核硬配额；强制终止失败、握手前无法识别后代等异常分支未全部注入测试。资源共享机制与自定义 Type Tree 缺失仍未解决。`运行结果.txt` 为人工诊断记录，未读取、删除或纳入版本基线。本轮未改 AGENTS.md、未安装依赖、未更改系统配置或游戏文件、未创建 Commit。
 
 ## Task 006：跨文件脚本类型映射（2026-12-02）
 
@@ -361,7 +361,7 @@ Beard00 的跨文件链确认为 `resources.assets:18776 → m_Script(FileID=1, 
 
 ### 实现与验证
 
-新增 [inspect_crossfile.py](../scripts/inspect_crossfile.py)、[test_crossfile.py](../scripts/test_crossfile.py)；现有 Watchdog 仅增加 task006 输出组、明确的必需报告列表及 `--task006` 入口。原 Task 005 输出未覆盖。20 项校验通过，包括跨文件同 PathID 冲突、来源 FileID 重映射、空指针、缺失目标、错误对象类型、解析失败保留，以及实际覆盖率/图边来源/报告哈希验证。原 Watchdog 的无游戏测试仍为 5 PASS / 0 FAIL，记录为 [tests-e0ca22efe8324e65b052fea41490338d.json](../reports/harness-maintenance001/tests-e0ca22efe8324e65b052fea41490338d.json)。
+新增 [inspect_crossfile.py](../scripts/inspect_crossfile.py)、[test_crossfile.py](../scripts/test_crossfile.py)；现有 Watchdog 仅增加 task006 输出组、明确的必需报告列表及 `--task006` 入口。原 Task 005 输出未覆盖。20 项校验通过，包括跨文件同 PathID 冲突、来源 FileID 重映射、空指针、缺失目标、错误对象类型、解析失败保留，以及实际覆盖率/图边来源/报告哈希验证。原 Watchdog 的无游戏测试仍为 5 PASS / 0 FAIL，记录为 tests-e0ca22efe8324e65b052fea41490338d.json（仅本地）。
 
 默认 Sandbox 下正式运行约 1.484 秒，监测工作集峰值 165,699,584 字节（约 158 MiB），Worker/Launcher 均退出 0，无清理错误，未触发保护。仅访问白名单新增资源；没有安装依赖、读取 DLL、生成自定义 Type Tree、导出资产或创建 Commit。AGENTS.md 未修改。
 

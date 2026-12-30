@@ -1,0 +1,30 @@
+{
+ "utc": "2026-12-27T08:01:40.964116+00:00",
+ "source": "Human",
+ "task": "Task077 Stage B",
+ "result": "PASS",
+ "scope": "Representative in-game testing of the installed Task076 candidate",
+ "exhaustive": false,
+ "observations": [
+  "Game operation was normal.",
+  "Character portraits and the party formation UI were normal.",
+  "Class clothing integrated satisfactorily with general appearance.",
+  "Target class selection offered a useful battle appearance preview without promotion.",
+  "Representative attack and hit reactions worked normally.",
+  "The Archer reaction-shot close-up displayed facial components correctly.",
+  "Actual battle equipment showed distinct weapon and shield appearances beyond the wooden-looking defaults.",
+  "No blocking visual or functional defect was observed."
+ ],
+ "weaponDecision": "Retain the current independent weapon resources. No new weapon production requested.",
+ "authorization": {
+  "testingComplete": true,
+  "gameClosedReported": true,
+  "restoreOriginalA": true,
+  "createCP018": false,
+  "commitOrPush": false
+ },
+ "candidate": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "operation": "deploy-4346543626a5483d9b83141ab75212c4",
+ "stageA": "eed8b19876fc366adb67c7e3ae1c3a4891efb23a55495aea2dfc194e105b5a7e",
+ "readback": "1b620dd8c852a57edb8ce3535af495e60d30e2368a8b4c654d9beda9e49297ed"
+}

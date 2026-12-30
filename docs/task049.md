@@ -1,6 +1,6 @@
 ﻿# Task049 · 综合部署与人工实机复验
 
-M3-3。正式基线 CP014，HEAD d4f1e1cb1da41654f8229f5dd9f4bde62f3751f4。阶段 A 仅把原版 A 换成 [Task048 r2 完整包 T](../artifacts/task048/r2/package/)。实际状态以 [批次记录](../artifacts/task049/resume.md) 和独立回读为准。阶段 B 尚未执行，需要人工另行明确指示。
+M3-3。正式基线 CP014，HEAD d4f1e1cb1da41654f8229f5dd9f4bde62f3751f4。阶段 A 仅把原版 A 换成 Task048 r2 完整包 T（仅本地）。实际状态以 [批次记录](../artifacts/task049/resume.md) 和独立回读为准。阶段 B 尚未执行，需要人工另行明确指示。
 
 ## 人工复验卡
 
@@ -30,7 +30,7 @@ Set-Location -LiteralPath '__WORK_VOLUME__\OAG-Workspace'
 
 仅接受每项均属于 A/T 的已知状态，包括部分替换。用 Task029 原版备份恢复 A，另起进程回读。恢复前重新取当时存档快照，保留游玩产生的变化。出现未知哈希、进程活动或缺少备份时停写，勿盲目重跑 deploy。中断先检查实际状态和最近操作目录的 intent、done、readback。不要使用旧部署命令或离线逆差分恢复安装。
 
-[恢复清单](../artifacts/task049/recovery.json) · [操作脚本](../scripts/task049_install.py) · [阶段 A 汇总](../reports/task049/summary.json)
+恢复清单（仅本地） · [操作脚本](../scripts/task049_install.py) · 阶段 A 汇总（仅本地）
 
 ## 人工决策
 

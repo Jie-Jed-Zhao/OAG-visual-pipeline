@@ -19,7 +19,7 @@ FH36 人工最终接受现状，沿用 Task063。关闭此前延后提示，无�
 
 ## 六文件交接
 
-唯一[候选包](../artifacts/task068/package/)来自 task067/r3/package，父身份 be7e4f3ef4bac67b8a2b0b6a7384e9bae32273db4843eac39750a7cb76b6cdf9。仅 sharedassets2.assets.resS 改变。后续须整体核验，配套 resources.assets 与 resources.assets.resS 同包使用。
+唯一候选包（仅本地）来自 task067/r3/package，父身份 be7e4f3ef4bac67b8a2b0b6a7384e9bae32273db4843eac39750a7cb76b6cdf9。仅 sharedassets2.assets.resS 改变。后续须整体核验，配套 resources.assets 与 resources.assets.resS 同包使用。
 
 [完整清单](../reports/task068/summary.json)中 fullPackage 按键排序紧凑 JSON 的 SHA-256 为 `c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6`。
 
@@ -34,8 +34,8 @@ FH36 人工最终接受现状，沿用 Task063。关闭此前延后提示，无�
 
 [构建前许可](../artifacts/task068/allow.json) → [构建](../artifacts/task068/build.json) → [独立审计](../artifacts/task068/audit.json)。四张纹理 557 个 BC3 块。原生尺寸、网格、槽位、UV、轴点均保留。2693 项中仅表中四项颜色与 alpha 指纹改变，340 项战斗零变化，其余发型、脸、耳、身体、胡须及装备保持。[回归](../reports/task068/regression.txt) 18/18。[mip](../reports/task068/mips.json) 0–4 邻项保护区无变化，局部 mip 4 相对基级缩图的 alpha 平均偏差最高 7.14/255，5 起字节不变，远距可能显示旧边。
 
-[隔离逆恢复](../artifacts/task068/recovery.json) 068 → 067 r3 → 065 → 064 每级 6/6。064 → 063 独立撤回 resources.assets 八处修改并匹配原版，五文件链经 063、062、059、058 r3、055 到 CP016 每级 5/5。[执行前](../reports/task068/before.json)与[执行后](../reports/task068/after.json)安装 A、独立备份、原始配套、CP016 与父包一致。安装回退目标为 A。独立原版备份仅五文件，未来写入前须另行保全并核验原始 resources.assets（8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1）。
+隔离逆恢复（仅本地） 068 → 067 r3 → 065 → 064 每级 6/6。064 → 063 独立撤回 resources.assets 八处修改并匹配原版，五文件链经 063、062、059、058 r3、055 到 CP016 每级 5/5。[执行前](../reports/task068/before.json)与[执行后](../reports/task068/after.json)安装 A、独立备份、原始配套、CP016 与父包一致。安装回退目标为 A。独立原版备份仅五文件，未来写入前须另行保全并核验原始 resources.assets（8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1）。
 
 尚待人工验收及另行部署授权。未部署、未启动游戏、未访问存档、未创建检查点或提交。实机仍需核查 MH04 远距 mip、中间发层次序、胡须保护块采样、实际 UI 缩放、动态装备遮挡、特殊角色（含 Bernard 间接 MB10）、法师历史孤立图形及肩部与网格表现。
 
-[续作记录](../reports/task068/resume.json) · [分步哈希](../reports/task068/resume.jsonl)。现有产物仅运行 `.venv/Scripts/python.exe -B scripts/task068_base.py` 核验。最终原画在 artifacts/task068/native，外层 PNG 为草稿。独立空目录重建时 task068_ 脚本顺序为 base start、probe、art save、plan、build、audit、recovery、mips、review、test、finish。保留历级 undo。
+[续作记录](../reports/task068/resume.json) · 分步哈希（仅本地）。现有产物仅运行 `.venv/Scripts/python.exe -B scripts/task068_base.py` 核验。最终原画在 artifacts/task068/native，外层 PNG 为草稿。独立空目录重建时 task068_ 脚本顺序为 base start、probe、art save、plan、build、audit、recovery、mips、review、test、finish。保留历级 undo。

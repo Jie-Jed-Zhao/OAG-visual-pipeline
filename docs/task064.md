@@ -2,7 +2,7 @@
 
 2026-12-26。人工选择 Task063 法师 B。064 直接基于 063 最终候选，已通过内部离线检查，待人工验收。包内 FH36 仍为 063，FH32 保持 061 B。正式基线 CP016。覆盖 91/98，男发 27/27，女发 29/29，7 款胡须未动。未部署、启动游戏、访问存档、提交或建立检查点。
 
-**WARNING · 交接须包含第六个文件。** [候选目录](../artifacts/task064/package/)中 resources.assets 为独立的离线网格副本，必须与 resources.assets.resS 配套使用。沿用旧五文件读取器会漏掉网格修改。完整身份见[摘要 fullPackage](../reports/task064/summary.json)。原安装配套文件未修改。
+**WARNING · 交接须包含第六个文件。** 候选目录（仅本地）中 resources.assets 为独立的离线网格副本，必须与 resources.assets.resS 配套使用。沿用旧五文件读取器会漏掉网格修改。完整身份见[摘要 fullPackage](../reports/task064/summary.json)。原安装配套文件未修改。
 
 ## 先审图
 
@@ -12,7 +12,7 @@
 
 ## FH36 独立试验
 
-使用 063 前发、反光、投影局部逆向映射，不改脸、身体及后发。按 360 画幅参考，内移系数 5.5，减薄系数 24%，围绕 x254.5 压缩。上段从 y108 到 170 渐接，内移在 y244 至 320 渐退，减薄在 y235 至 266 渐退。初试在额角和辫根出现局部变形，最终限制内缘、固定眼侧并在辫根提前结束减薄。[实现](../scripts/task064_hair.py) · [参数和逐截面记录](../reports/task064/hair.json) · [实验图层](../artifacts/task064/hair/)
+使用 063 前发、反光、投影局部逆向映射，不改脸、身体及后发。按 360 画幅参考，内移系数 5.5，减薄系数 24%，围绕 x254.5 压缩。上段从 y108 到 170 渐接，内移在 y244 至 320 渐退，减薄在 y235 至 266 渐退。初试在额角和辫根出现局部变形，最终限制内缘、固定眼侧并在辫根提前结束减薄。[实现](../scripts/task064_hair.py) · [参数和逐截面记录](../reports/task064/hair.json) · 实验图层（仅本地）
 
 |条件|y215 区间中点|可见宽|原下颌框透底像素|判断|
 |---|---:|---:|---:|---|
@@ -31,10 +31,10 @@ C 在额颊交界比 A 多露出 104 个头层像素，检查为既有脸缘延�
 
 选稿原网格外 alpha ≥128 有 1059 像素。沿 x 方向调整 178 个顶点中的 8 个，合计 8 处四字节浮点，保持三角形索引、绕序、轴心、UV 和槽位，回读越界零。首版沿用了试稿无位移区的重采样色差，已隔离在 r1，禁止混用。最终取选稿远肩区域，按块限定变化；回读实际差异框 [681,687,813,840)，没有改动近肩、杖和胸扣。局部相对选稿 RGBA 平均绝对差约 0.98、0.81、0.97、0.064（0–255）。放大仍可见 BC3 金边细微锯齿。911 个块变化，mip 0–4 邻项保护区变化为零，5 及更低分辨率仍为旧数据。历史法师孤立图形另行保留，未扩修。
 
-[构建](../artifacts/task064/build.json) · [回读精度](../reports/task064/fidelity.json) · [指纹](../artifacts/task064/audit.json) · [采样](../reports/task064/mips.json) · [逆恢复](../artifacts/task064/recovery.json) · [回归](../reports/task064/regression.txt)
+[构建](../artifacts/task064/build.json) · [回读精度](../reports/task064/fidelity.json) · [指纹](../artifacts/task064/audit.json) · [采样](../reports/task064/mips.json) · 逆恢复（仅本地） · [回归](../reports/task064/regression.txt)
 
 2612 个历史指纹加 81 个额外对照，共 2693，仅 R:3001 变化。340 个战斗对照、全部头发及其他装备不变。历史回归 18/18。隔离逆恢复 064 → 063 → 062 → 059 → 058 r3 → 055 → CP016 每级 5/5。另以独立逆差分还原 resources.assets 并匹配原始 SHA-256。[前](../reports/task064/before.json)与[后](../reports/task064/after.json)保护覆盖 CP016、父包、安装 A、独立备份和原始配套文件。实机远距、网格采样、菜单、动态遮挡仍未验证。
 
 ## 恢复
 
-从根目录用 .venv/Scripts/python.exe -B scripts/task064_base.py 核验来源与日志。另核对 summary.json 的 SHA256 和 fullPackage。[恢复记录](../reports/task064/resume.jsonl)按阶段绑定。独立试验入口 task064_hair.py。生产顺序为 task064_base.py start、plan、build、audit、mips、review、finish（后六项均为 scripts/task064_名称.py）。生产回读须用 task064_build.reload64()。既有结果不必重建。后续等待人工选型和验收。
+从根目录用 .venv/Scripts/python.exe -B scripts/task064_base.py 核验来源与日志。另核对 summary.json 的 SHA256 和 fullPackage。恢复记录（仅本地）按阶段绑定。独立试验入口 task064_hair.py。生产顺序为 task064_base.py start、plan、build、audit、mips、review、finish（后六项均为 scripts/task064_名称.py）。生产回读须用 task064_build.reload64()。既有结果不必重建。后续等待人工选型和验收。

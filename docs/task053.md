@@ -1,6 +1,6 @@
 ﻿# Task053 · 综合候选实机验证
 
-M3-3，阶段 A。只从安装原版 A 直接切换到 [Task052 r2 T53](../artifacts/task052/r2/package/)，不经过 CP015、Task050 或 Task052 首包。安装现场以 [本批次进度](../artifacts/task053/resume.md) 和 [独立回读汇总](../reports/task053/summary.json) 为准。只有部署及独立回读均成功才可启动。阶段 B 另需人工明确授权。
+M3-3，阶段 A。只从安装原版 A 直接切换到 Task052 r2 T53（仅本地），不经过 CP015、Task050 或 Task052 首包。安装现场以 [本批次进度](../artifacts/task053/resume.md) 和 独立回读汇总（仅本地） 为准。只有部署及独立回读均成功才可启动。阶段 B 另需人工明确授权。
 
 ## 人工抽查顺序
 
@@ -27,7 +27,7 @@ A 已是原版，无需重复恢复。T 是候选，正常验收期间保留。m
 
 从 Task029 原版备份逐项恢复，使用恢复当时新取的存档快照并另起进程核验。检查 restore-*/readback.json 后才能认定恢复成功。状态未知、游戏仍在运行、备份或伴随文件不符时停止写入。中断先核对现场与最近操作目录的 operation、intent、done 和 readback，勿盲目重跑 deploy 或使用旧任务命令。
 
-[本批恢复清单](../artifacts/task053/recovery.json) · [批次脚本](../scripts/task053_install.py)
+本批恢复清单（仅本地） · [批次脚本](../scripts/task053_install.py)
 
 ## 验收边界
 

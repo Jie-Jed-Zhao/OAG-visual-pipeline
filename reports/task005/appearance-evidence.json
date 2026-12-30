@@ -1,0 +1,1699 @@
+{
+  "note": "Selected evidence, not a complete appearance-system graph",
+  "objects": [
+    {
+      "path_id": 211,
+      "type": "Texture2D",
+      "byte_size": 188,
+      "embedded_type_tree": false,
+      "name": "sactx-0-512x512-DXT5|BC3-ScoundrelMaskFaceExtra-fb409c85",
+      "candidate": true
+    },
+    {
+      "path_id": 757,
+      "type": "Texture2D",
+      "byte_size": 144,
+      "embedded_type_tree": false,
+      "name": "Crosshair",
+      "candidate": true
+    },
+    {
+      "path_id": 1614,
+      "type": "Sprite",
+      "byte_size": 1392,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade1",
+      "candidate": true
+    },
+    {
+      "path_id": 1618,
+      "type": "Sprite",
+      "byte_size": 1480,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase2",
+      "candidate": true
+    },
+    {
+      "path_id": 1648,
+      "type": "Sprite",
+      "byte_size": 3000,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase4",
+      "candidate": true
+    },
+    {
+      "path_id": 1657,
+      "type": "Sprite",
+      "byte_size": 2952,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade2",
+      "candidate": true
+    },
+    {
+      "path_id": 1660,
+      "type": "Sprite",
+      "byte_size": 2376,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade3",
+      "candidate": true
+    },
+    {
+      "path_id": 2070,
+      "type": "Sprite",
+      "byte_size": 1360,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2072,
+      "type": "Sprite",
+      "byte_size": 4576,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade2",
+      "candidate": true
+    },
+    {
+      "path_id": 2110,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase1",
+      "candidate": true
+    },
+    {
+      "path_id": 2201,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2337,
+      "type": "Sprite",
+      "byte_size": 708,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2480,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade1",
+      "candidate": true
+    },
+    {
+      "path_id": 2490,
+      "type": "Sprite",
+      "byte_size": 3876,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase2",
+      "candidate": true
+    },
+    {
+      "path_id": 2563,
+      "type": "Sprite",
+      "byte_size": 5244,
+      "embedded_type_tree": false,
+      "name": "Archer_Armor_01_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2566,
+      "type": "Sprite",
+      "byte_size": 2892,
+      "embedded_type_tree": false,
+      "name": "Assassin_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2588,
+      "type": "Sprite",
+      "byte_size": 12152,
+      "embedded_type_tree": false,
+      "name": "Knight_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2591,
+      "type": "Sprite",
+      "byte_size": 16128,
+      "embedded_type_tree": false,
+      "name": "HighMage_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2621,
+      "type": "Sprite",
+      "byte_size": 23104,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2646,
+      "type": "Sprite",
+      "byte_size": 1780,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 2678,
+      "type": "Sprite",
+      "byte_size": 4216,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2680,
+      "type": "Sprite",
+      "byte_size": 1680,
+      "embedded_type_tree": false,
+      "name": "Swordmaster_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2681,
+      "type": "Sprite",
+      "byte_size": 9676,
+      "embedded_type_tree": false,
+      "name": "Armor_01_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2684,
+      "type": "Sprite",
+      "byte_size": 3192,
+      "embedded_type_tree": false,
+      "name": "DemonicWitch_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2691,
+      "type": "Sprite",
+      "byte_size": 2024,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Male_Front",
+      "candidate": true
+    },
+    {
+      "path_id": 2718,
+      "type": "Sprite",
+      "byte_size": 3248,
+      "embedded_type_tree": false,
+      "name": "Saintess_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2719,
+      "type": "Sprite",
+      "byte_size": 2636,
+      "embedded_type_tree": false,
+      "name": "Assassin_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2720,
+      "type": "Sprite",
+      "byte_size": 2180,
+      "embedded_type_tree": false,
+      "name": "DemonicWitch_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2721,
+      "type": "Sprite",
+      "byte_size": 10276,
+      "embedded_type_tree": false,
+      "name": "DragonKnight_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2732,
+      "type": "Sprite",
+      "byte_size": 6720,
+      "embedded_type_tree": false,
+      "name": "TowerKnight_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2744,
+      "type": "Sprite",
+      "byte_size": 10940,
+      "embedded_type_tree": false,
+      "name": "Assassin_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2754,
+      "type": "Sprite",
+      "byte_size": 4568,
+      "embedded_type_tree": false,
+      "name": "Swordmaster_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2759,
+      "type": "Sprite",
+      "byte_size": 9280,
+      "embedded_type_tree": false,
+      "name": "MonkClassPortrait_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2761,
+      "type": "Sprite",
+      "byte_size": 9364,
+      "embedded_type_tree": false,
+      "name": "Bishop_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2767,
+      "type": "Sprite",
+      "byte_size": 4024,
+      "embedded_type_tree": false,
+      "name": "Armor_03_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2775,
+      "type": "Sprite",
+      "byte_size": 12548,
+      "embedded_type_tree": false,
+      "name": "Armor_01_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2785,
+      "type": "Sprite",
+      "byte_size": 1024,
+      "embedded_type_tree": false,
+      "name": "DragonKnight_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2789,
+      "type": "Sprite",
+      "byte_size": 4728,
+      "embedded_type_tree": false,
+      "name": "DragonKnight_Portrait_Male_Helmet",
+      "candidate": true
+    },
+    {
+      "path_id": 2808,
+      "type": "Sprite",
+      "byte_size": 9276,
+      "embedded_type_tree": false,
+      "name": "Reaper_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2813,
+      "type": "Sprite",
+      "byte_size": 1248,
+      "embedded_type_tree": false,
+      "name": "Bishop_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2826,
+      "type": "Sprite",
+      "byte_size": 17112,
+      "embedded_type_tree": false,
+      "name": "PriestFemalePortrait",
+      "candidate": true
+    },
+    {
+      "path_id": 2833,
+      "type": "Sprite",
+      "byte_size": 6044,
+      "embedded_type_tree": false,
+      "name": "PriestMalePortrait_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2859,
+      "type": "Sprite",
+      "byte_size": 2756,
+      "embedded_type_tree": false,
+      "name": "HighMage_Portrait_Male_Front",
+      "candidate": true
+    },
+    {
+      "path_id": 2868,
+      "type": "Sprite",
+      "byte_size": 14068,
+      "embedded_type_tree": false,
+      "name": "HighMage_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2870,
+      "type": "Sprite",
+      "byte_size": 10220,
+      "embedded_type_tree": false,
+      "name": "Armor_04_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2875,
+      "type": "Sprite",
+      "byte_size": 6036,
+      "embedded_type_tree": false,
+      "name": "Beastmaster_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2877,
+      "type": "Sprite",
+      "byte_size": 4728,
+      "embedded_type_tree": false,
+      "name": "DragonKnight_Portrait_Female_Helmet",
+      "candidate": true
+    },
+    {
+      "path_id": 2894,
+      "type": "Sprite",
+      "byte_size": 1712,
+      "embedded_type_tree": false,
+      "name": "HighMage_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2913,
+      "type": "Sprite",
+      "byte_size": 1196,
+      "embedded_type_tree": false,
+      "name": "Bishop_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2924,
+      "type": "Sprite",
+      "byte_size": 9204,
+      "embedded_type_tree": false,
+      "name": "TowerKnight_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2948,
+      "type": "Sprite",
+      "byte_size": 8340,
+      "embedded_type_tree": false,
+      "name": "Saintess_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 2957,
+      "type": "Sprite",
+      "byte_size": 16912,
+      "embedded_type_tree": false,
+      "name": "MonkClassPortrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2959,
+      "type": "Sprite",
+      "byte_size": 3860,
+      "embedded_type_tree": false,
+      "name": "Beastmaster_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2967,
+      "type": "Sprite",
+      "byte_size": 3044,
+      "embedded_type_tree": false,
+      "name": "Beastmaster_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 2968,
+      "type": "Sprite",
+      "byte_size": 11276,
+      "embedded_type_tree": false,
+      "name": "Armor_04_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2970,
+      "type": "Sprite",
+      "byte_size": 10596,
+      "embedded_type_tree": false,
+      "name": "Paladin_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 2982,
+      "type": "Sprite",
+      "byte_size": 12984,
+      "embedded_type_tree": false,
+      "name": "Paladin_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 2985,
+      "type": "Sprite",
+      "byte_size": 2780,
+      "embedded_type_tree": false,
+      "name": "Reaper_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3001,
+      "type": "Sprite",
+      "byte_size": 16212,
+      "embedded_type_tree": false,
+      "name": "Armor_03_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3009,
+      "type": "Sprite",
+      "byte_size": 2744,
+      "embedded_type_tree": false,
+      "name": "PriestFemalePortrait_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3018,
+      "type": "Sprite",
+      "byte_size": 1464,
+      "embedded_type_tree": false,
+      "name": "BurnMarks_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3023,
+      "type": "Sprite",
+      "byte_size": 2056,
+      "embedded_type_tree": false,
+      "name": "Scars_PortraitFemale",
+      "candidate": true
+    },
+    {
+      "path_id": 3036,
+      "type": "Sprite",
+      "byte_size": 2396,
+      "embedded_type_tree": false,
+      "name": "ArcaneKnight_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3057,
+      "type": "Sprite",
+      "byte_size": 2720,
+      "embedded_type_tree": false,
+      "name": "Armor_03_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3073,
+      "type": "Sprite",
+      "byte_size": 3784,
+      "embedded_type_tree": false,
+      "name": "TowerKnight_Portrait_Male_Helmet",
+      "candidate": true
+    },
+    {
+      "path_id": 3082,
+      "type": "Sprite",
+      "byte_size": 968,
+      "embedded_type_tree": false,
+      "name": "Saint_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3105,
+      "type": "Sprite",
+      "byte_size": 3192,
+      "embedded_type_tree": false,
+      "name": "Ranger_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3120,
+      "type": "Sprite",
+      "byte_size": 14008,
+      "embedded_type_tree": false,
+      "name": "Armor_02_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3134,
+      "type": "Sprite",
+      "byte_size": 18544,
+      "embedded_type_tree": false,
+      "name": "PriestMalePortrait",
+      "candidate": true
+    },
+    {
+      "path_id": 3137,
+      "type": "Sprite",
+      "byte_size": 1512,
+      "embedded_type_tree": false,
+      "name": "Swordmaster_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3144,
+      "type": "Sprite",
+      "byte_size": 6688,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3146,
+      "type": "Sprite",
+      "byte_size": 1188,
+      "embedded_type_tree": false,
+      "name": "Archer_Armor_01_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3149,
+      "type": "Sprite",
+      "byte_size": 4832,
+      "embedded_type_tree": false,
+      "name": "Archer_Armor_01_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3162,
+      "type": "Sprite",
+      "byte_size": 12640,
+      "embedded_type_tree": false,
+      "name": "Armor_03_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3178,
+      "type": "Sprite",
+      "byte_size": 10112,
+      "embedded_type_tree": false,
+      "name": "Beastmaster_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3180,
+      "type": "Sprite",
+      "byte_size": 4968,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3191,
+      "type": "Sprite",
+      "byte_size": 1744,
+      "embedded_type_tree": false,
+      "name": "Armor_03_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3194,
+      "type": "Sprite",
+      "byte_size": 2684,
+      "embedded_type_tree": false,
+      "name": "SimpleBattlecharacterPortraitFrame",
+      "candidate": true
+    },
+    {
+      "path_id": 3198,
+      "type": "Sprite",
+      "byte_size": 1144,
+      "embedded_type_tree": false,
+      "name": "Assassin_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3199,
+      "type": "Sprite",
+      "byte_size": 1404,
+      "embedded_type_tree": false,
+      "name": "SimpleBattlecharacterPortraitMask",
+      "candidate": true
+    },
+    {
+      "path_id": 3202,
+      "type": "Sprite",
+      "byte_size": 15324,
+      "embedded_type_tree": false,
+      "name": "Saint_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3203,
+      "type": "Sprite",
+      "byte_size": 4188,
+      "embedded_type_tree": false,
+      "name": "Beastmaster_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3216,
+      "type": "Sprite",
+      "byte_size": 9964,
+      "embedded_type_tree": false,
+      "name": "SwordMaster_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3217,
+      "type": "Sprite",
+      "byte_size": 17556,
+      "embedded_type_tree": false,
+      "name": "ArcaneKnight_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3222,
+      "type": "Sprite",
+      "byte_size": 9084,
+      "embedded_type_tree": false,
+      "name": "Reaper_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3241,
+      "type": "Sprite",
+      "byte_size": 3280,
+      "embedded_type_tree": false,
+      "name": "DragonicFuryFace_MalePortrait_Base",
+      "candidate": true
+    },
+    {
+      "path_id": 3252,
+      "type": "Sprite",
+      "byte_size": 13320,
+      "embedded_type_tree": false,
+      "name": "Armor_05_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3255,
+      "type": "Sprite",
+      "byte_size": 1096,
+      "embedded_type_tree": false,
+      "name": "Armor_03_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3263,
+      "type": "Sprite",
+      "byte_size": 1220,
+      "embedded_type_tree": false,
+      "name": "DemonicWitch_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3267,
+      "type": "Sprite",
+      "byte_size": 19972,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3269,
+      "type": "Sprite",
+      "byte_size": 11444,
+      "embedded_type_tree": false,
+      "name": "Beastmaster_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3270,
+      "type": "Sprite",
+      "byte_size": 13024,
+      "embedded_type_tree": false,
+      "name": "SwordMaster_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3280,
+      "type": "Sprite",
+      "byte_size": 2104,
+      "embedded_type_tree": false,
+      "name": "HighMage_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3281,
+      "type": "Sprite",
+      "byte_size": 17000,
+      "embedded_type_tree": false,
+      "name": "Ranger_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3288,
+      "type": "Sprite",
+      "byte_size": 2000,
+      "embedded_type_tree": false,
+      "name": "PriestMalePortrait_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3291,
+      "type": "Sprite",
+      "byte_size": 8268,
+      "embedded_type_tree": false,
+      "name": "MonkClassPortrait_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3293,
+      "type": "Sprite",
+      "byte_size": 6420,
+      "embedded_type_tree": false,
+      "name": "Ranger_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3295,
+      "type": "Sprite",
+      "byte_size": 14168,
+      "embedded_type_tree": false,
+      "name": "DemonicWitch_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3299,
+      "type": "Sprite",
+      "byte_size": 984,
+      "embedded_type_tree": false,
+      "name": "Reaper_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3312,
+      "type": "Sprite",
+      "byte_size": 18048,
+      "embedded_type_tree": false,
+      "name": "ArcaneKnight_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3314,
+      "type": "Sprite",
+      "byte_size": 2896,
+      "embedded_type_tree": false,
+      "name": "TowerKnight_Portrait_Female_Helmet",
+      "candidate": true
+    },
+    {
+      "path_id": 3319,
+      "type": "Sprite",
+      "byte_size": 4568,
+      "embedded_type_tree": false,
+      "name": "Armor_04_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3322,
+      "type": "Sprite",
+      "byte_size": 1236,
+      "embedded_type_tree": false,
+      "name": "Armor_02_Portrait_Male_SkinColorbase",
+      "candidate": true
+    },
+    {
+      "path_id": 3324,
+      "type": "Sprite",
+      "byte_size": 2140,
+      "embedded_type_tree": false,
+      "name": "Swordmaster_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3348,
+      "type": "Sprite",
+      "byte_size": 1088,
+      "embedded_type_tree": false,
+      "name": "Armor_04_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3385,
+      "type": "Sprite",
+      "byte_size": 8688,
+      "embedded_type_tree": false,
+      "name": "Ranger_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3408,
+      "type": "Sprite",
+      "byte_size": 1768,
+      "embedded_type_tree": false,
+      "name": "Assassin_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3419,
+      "type": "Sprite",
+      "byte_size": 2832,
+      "embedded_type_tree": false,
+      "name": "ArcaneKnight_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3433,
+      "type": "Sprite",
+      "byte_size": 12444,
+      "embedded_type_tree": false,
+      "name": "Ranger_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3443,
+      "type": "Sprite",
+      "byte_size": 20532,
+      "embedded_type_tree": false,
+      "name": "Archer_Armor_01_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3447,
+      "type": "Sprite",
+      "byte_size": 892,
+      "embedded_type_tree": false,
+      "name": "DemonicWitch_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3474,
+      "type": "Sprite",
+      "byte_size": 15736,
+      "embedded_type_tree": false,
+      "name": "Knight_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3477,
+      "type": "Sprite",
+      "byte_size": 4472,
+      "embedded_type_tree": false,
+      "name": "WitchHatPortrait",
+      "candidate": true
+    },
+    {
+      "path_id": 3478,
+      "type": "Sprite",
+      "byte_size": 3024,
+      "embedded_type_tree": false,
+      "name": "DragonicFuryFace_FemalePortrait_Base",
+      "candidate": true
+    },
+    {
+      "path_id": 3480,
+      "type": "Sprite",
+      "byte_size": 3896,
+      "embedded_type_tree": false,
+      "name": "ArcaneKnight_Portrait_Male_Front",
+      "candidate": true
+    },
+    {
+      "path_id": 3500,
+      "type": "Sprite",
+      "byte_size": 7128,
+      "embedded_type_tree": false,
+      "name": "MonkClassPortrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3501,
+      "type": "Sprite",
+      "byte_size": 4924,
+      "embedded_type_tree": false,
+      "name": "PriestFemalePortrait_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3516,
+      "type": "Sprite",
+      "byte_size": 1476,
+      "embedded_type_tree": false,
+      "name": "BurnMarks_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3518,
+      "type": "Sprite",
+      "byte_size": 1104,
+      "embedded_type_tree": false,
+      "name": "Armor_04_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3523,
+      "type": "Sprite",
+      "byte_size": 2212,
+      "embedded_type_tree": false,
+      "name": "HighMage_Portrait_Female_Front",
+      "candidate": true
+    },
+    {
+      "path_id": 3528,
+      "type": "Sprite",
+      "byte_size": 10564,
+      "embedded_type_tree": false,
+      "name": "Bishop_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3535,
+      "type": "Sprite",
+      "byte_size": 988,
+      "embedded_type_tree": false,
+      "name": "Reaper_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3558,
+      "type": "Sprite",
+      "byte_size": 14044,
+      "embedded_type_tree": false,
+      "name": "DemonicWitch_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3573,
+      "type": "Sprite",
+      "byte_size": 13908,
+      "embedded_type_tree": false,
+      "name": "Guardian_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3576,
+      "type": "Sprite",
+      "byte_size": 13792,
+      "embedded_type_tree": false,
+      "name": "Ranger_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3584,
+      "type": "Sprite",
+      "byte_size": 11680,
+      "embedded_type_tree": false,
+      "name": "Guardian_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3605,
+      "type": "Sprite",
+      "byte_size": 4288,
+      "embedded_type_tree": false,
+      "name": "Armor_04_Portrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3611,
+      "type": "Sprite",
+      "byte_size": 6180,
+      "embedded_type_tree": false,
+      "name": "Bard_Portrait_Male_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3621,
+      "type": "Sprite",
+      "byte_size": 2396,
+      "embedded_type_tree": false,
+      "name": "Reaper_Portrait_Female_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3638,
+      "type": "Sprite",
+      "byte_size": 1056,
+      "embedded_type_tree": false,
+      "name": "Saint_Portrait_Male_SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3656,
+      "type": "Sprite",
+      "byte_size": 16304,
+      "embedded_type_tree": false,
+      "name": "Saintess_Portrait_Female",
+      "candidate": true
+    },
+    {
+      "path_id": 3666,
+      "type": "Sprite",
+      "byte_size": 14524,
+      "embedded_type_tree": false,
+      "name": "Assassin_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3670,
+      "type": "Sprite",
+      "byte_size": 17408,
+      "embedded_type_tree": false,
+      "name": "DragonKnight_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3676,
+      "type": "Sprite",
+      "byte_size": 11544,
+      "embedded_type_tree": false,
+      "name": "MonkClassPortrait",
+      "candidate": true
+    },
+    {
+      "path_id": 3695,
+      "type": "Sprite",
+      "byte_size": 7852,
+      "embedded_type_tree": false,
+      "name": "MonkClassPortrait_Female_SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 3709,
+      "type": "Sprite",
+      "byte_size": 13292,
+      "embedded_type_tree": false,
+      "name": "Armor_05_Portrait_Male",
+      "candidate": true
+    },
+    {
+      "path_id": 3768,
+      "type": "Sprite",
+      "byte_size": 3000,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade4",
+      "candidate": true
+    },
+    {
+      "path_id": 3770,
+      "type": "Sprite",
+      "byte_size": 2756,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3817,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 3903,
+      "type": "Sprite",
+      "byte_size": 2296,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase1",
+      "candidate": true
+    },
+    {
+      "path_id": 3927,
+      "type": "Sprite",
+      "byte_size": 1624,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase2",
+      "candidate": true
+    },
+    {
+      "path_id": 3965,
+      "type": "Sprite",
+      "byte_size": 1796,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase2",
+      "candidate": true
+    },
+    {
+      "path_id": 4071,
+      "type": "Sprite",
+      "byte_size": 3164,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade1",
+      "candidate": true
+    },
+    {
+      "path_id": 4169,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 4304,
+      "type": "Sprite",
+      "byte_size": 2964,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 4323,
+      "type": "Sprite",
+      "byte_size": 2288,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade1",
+      "candidate": true
+    },
+    {
+      "path_id": 4350,
+      "type": "Sprite",
+      "byte_size": 2528,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase3",
+      "candidate": true
+    },
+    {
+      "path_id": 4425,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 4436,
+      "type": "Sprite",
+      "byte_size": 1268,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase1",
+      "candidate": true
+    },
+    {
+      "path_id": 4467,
+      "type": "Sprite",
+      "byte_size": 648,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase",
+      "candidate": true
+    },
+    {
+      "path_id": 4498,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase1",
+      "candidate": true
+    },
+    {
+      "path_id": 4500,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade1",
+      "candidate": true
+    },
+    {
+      "path_id": 4536,
+      "type": "Sprite",
+      "byte_size": 584,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade",
+      "candidate": true
+    },
+    {
+      "path_id": 4610,
+      "type": "Sprite",
+      "byte_size": 2468,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade2",
+      "candidate": true
+    },
+    {
+      "path_id": 4688,
+      "type": "Sprite",
+      "byte_size": 2288,
+      "embedded_type_tree": false,
+      "name": "SkinColorBase1",
+      "candidate": true
+    },
+    {
+      "path_id": 4738,
+      "type": "Sprite",
+      "byte_size": 1500,
+      "embedded_type_tree": false,
+      "name": "SkinColorShade2",
+      "candidate": true
+    },
+    {
+      "path_id": 5093,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 5122,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 5170,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 5296,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 5362,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 5666,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 5687,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 5943,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 6171,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 6747,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 6848,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 6859,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 6862,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 7006,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 7334,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 7535,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 7539,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 7756,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 8155,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 8402,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 8538,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 8660,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 8665,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Face",
+      "candidate": true
+    },
+    {
+      "path_id": 8753,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 9066,
+      "type": "GameObject",
+      "byte_size": 63,
+      "embedded_type_tree": false,
+      "name": "BattleCharacterPedestals",
+      "candidate": true
+    },
+    {
+      "path_id": 9071,
+      "type": "GameObject",
+      "byte_size": 31,
+      "embedded_type_tree": false,
+      "name": "Hair",
+      "candidate": true
+    },
+    {
+      "path_id": 18568,
+      "type": "SpriteAtlas",
+      "byte_size": 360,
+      "embedded_type_tree": false,
+      "name": "ScoundrelMaskFaceExtra",
+      "candidate": true
+    },
+    {
+      "path_id": 18776,
+      "type": "MonoBehaviour",
+      "byte_size": 108,
+      "embedded_type_tree": false,
+      "name": "Beard00",
+      "script_pointer": {
+        "file_id": 1,
+        "path_id": 2862
+      },
+      "script": null,
+      "custom_fields_status": "blocked_missing_embedded_type_tree",
+      "candidate": true,
+      "custom_parse_probe": "failed"
+    },
+    {
+      "path_id": 18779,
+      "type": "MonoBehaviour",
+      "byte_size": 168,
+      "embedded_type_tree": false,
+      "name": "GlassesOfTrueSeeingFaceExtra",
+      "script_pointer": {
+        "file_id": 1,
+        "path_id": 2957
+      },
+      "script": null,
+      "custom_fields_status": "blocked_missing_embedded_type_tree",
+      "candidate": true,
+      "custom_parse_probe": "failed"
+    }
+  ],
+  "edges": [
+    {
+      "source_path_id": 5122,
+      "field": "m_Component[0].component",
+      "file_id": 0,
+      "path_id": 10950,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": "Hair",
+      "target_name": null
+    },
+    {
+      "source_path_id": 5170,
+      "field": "m_Component[0].component",
+      "file_id": 0,
+      "path_id": 12313,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": "BattleCharacterPedestals",
+      "target_name": null
+    },
+    {
+      "source_path_id": 5170,
+      "field": "m_Component[1].component",
+      "file_id": 0,
+      "path_id": 17524,
+      "status": "local",
+      "target_type": "SpriteRenderer",
+      "external_path": null,
+      "source_name": "BattleCharacterPedestals",
+      "target_name": null
+    },
+    {
+      "source_path_id": 9620,
+      "field": "m_GameObject",
+      "file_id": 0,
+      "path_id": 5556,
+      "status": "local",
+      "target_type": "GameObject",
+      "external_path": null,
+      "source_name": null,
+      "target_name": "Head"
+    },
+    {
+      "source_path_id": 9620,
+      "field": "m_Children[0]",
+      "file_id": 0,
+      "path_id": 9470,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 9620,
+      "field": "m_Children[1]",
+      "file_id": 0,
+      "path_id": 10950,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 9620,
+      "field": "m_Children[2]",
+      "file_id": 0,
+      "path_id": 10813,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 9620,
+      "field": "m_Father",
+      "file_id": 0,
+      "path_id": 11668,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 10950,
+      "field": "m_GameObject",
+      "file_id": 0,
+      "path_id": 5122,
+      "status": "local",
+      "target_type": "GameObject",
+      "external_path": null,
+      "source_name": null,
+      "target_name": "Hair"
+    },
+    {
+      "source_path_id": 10950,
+      "field": "m_Father",
+      "file_id": 0,
+      "path_id": 9620,
+      "status": "local",
+      "target_type": "Transform",
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 17524,
+      "field": "m_GameObject",
+      "file_id": 0,
+      "path_id": 5170,
+      "status": "local",
+      "target_type": "GameObject",
+      "external_path": null,
+      "source_name": null,
+      "target_name": "BattleCharacterPedestals"
+    },
+    {
+      "source_path_id": 17524,
+      "field": "m_Materials[0]",
+      "file_id": 0,
+      "path_id": 134,
+      "status": "local",
+      "target_type": "Material",
+      "external_path": null,
+      "source_name": null,
+      "target_name": "Shader Graphs_Dissolve"
+    },
+    {
+      "source_path_id": 17524,
+      "field": "m_StaticBatchRoot",
+      "file_id": 0,
+      "path_id": 0,
+      "status": "null",
+      "target_type": null,
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 17524,
+      "field": "m_ProbeAnchor",
+      "file_id": 0,
+      "path_id": 0,
+      "status": "null",
+      "target_type": null,
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 17524,
+      "field": "m_LightProbeVolumeOverride",
+      "file_id": 0,
+      "path_id": 0,
+      "status": "null",
+      "target_type": null,
+      "external_path": null,
+      "source_name": null,
+      "target_name": null
+    },
+    {
+      "source_path_id": 17524,
+      "field": "m_Sprite",
+      "file_id": 0,
+      "path_id": 2646,
+      "status": "local",
+      "target_type": "Sprite",
+      "external_path": null,
+      "source_name": null,
+      "target_name": "BattleCharacterPedestals"
+    },
+    {
+      "source_path_id": 18776,
+      "field": "m_Script",
+      "file_id": 1,
+      "path_id": 2862,
+      "status": "external_not_loaded",
+      "target_type": null,
+      "external_path": "globalgamemanagers.assets",
+      "source_name": "Beard00",
+      "target_name": null
+    },
+    {
+      "source_path_id": 18776,
+      "field": "m_GameObject",
+      "file_id": 0,
+      "path_id": 0,
+      "status": "null",
+      "target_type": null,
+      "external_path": null,
+      "source_name": "Beard00",
+      "target_name": null
+    }
+  ]
+}

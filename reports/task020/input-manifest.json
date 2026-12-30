@@ -1,0 +1,20 @@
+[
+  {
+    "sprite": 1308,
+    "source": "artifacts\\task019\\inputs\\1308_input.png",
+    "sha256": "050581818aeccca4b28bc5bf8785a05d1d2f6eb17f9992310dd3fcae8851ca3a",
+    "status": "accepted static draft"
+  },
+  {
+    "sprite": 1488,
+    "source": "artifacts\\task019\\inputs\\1488_input.png",
+    "sha256": "a447c4c0aee4b95449d3a7aa5e4613416003e19be66a595e60dd7f0080e9786f",
+    "status": "accepted static draft"
+  },
+  {
+    "sprite": 1098,
+    "source": "artifacts\\task019\\dynamic-repaint-v2\\1098_input.png",
+    "sha256": "b637d148256b0a863eaad657031ad553b8ba72e0409dc9ced13f76567be8389d",
+    "status": "provisional integration candidate; mask-edge seams remain"
+  }
+]

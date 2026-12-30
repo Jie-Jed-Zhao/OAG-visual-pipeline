@@ -21,6 +21,6 @@
 
 存档摘要与阶段 A 部署后不同。恢复前后按文件名、大小、修改时间和内容 SHA-256 汇总，均为 `9a0491ee16a865f5e770ead091bfb708d0897b17cd2b3f625df995e9d531e2fc`。未写入或回滚存档。五组意图、完成记录及底层替换日志均已核对。
 
-[阶段 A 部署、演练与 18 项测试](../reports/task049/summary.json) · [恢复清单](../artifacts/task049/restore-abf819b32f174ea68d060084cba5eba9/operation.json) · [独立回读](../artifacts/task049/restore-abf819b32f174ea68d060084cba5eba9/readback.json) · [阶段 B 完整哈希与日志索引](../reports/task049/stage-b.json)
+阶段 A 部署、演练与 18 项测试（仅本地） · 恢复清单（仅本地） · 独立回读（仅本地） · [阶段 B 完整哈希与日志索引](../reports/task049/stage-b.json)
 
 工程证据支持后续检查点评审，评审应明确保留 MB09 必修项。本次未修改美术、创建 CP015、启动 Task050 或提交 Git。无需再次操作安装目录。

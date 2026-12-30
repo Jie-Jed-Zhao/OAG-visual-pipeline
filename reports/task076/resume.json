@@ -1,0 +1,506 @@
+{
+ "task": "076",
+ "baseline": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "parent": "66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c",
+ "history": [
+  [
+   "2026-12-27T19:30:20",
+   "six-file inputs, class and renderer check"
+  ],
+  [
+   "2026-12-27T19:30:56",
+   "source and parts maps"
+  ],
+  [
+   "2026-12-27T19:31:38",
+   "prospective whitelist 202"
+  ],
+  [
+   "2026-12-27T19:32:12",
+   "prospective whitelist 204"
+  ],
+  [
+   "2026-12-27T19:34:12",
+   "static 04M,04F,25M,25F"
+  ],
+  [
+   "2026-12-27T19:34:41",
+   "static 04F,25M,25F"
+  ],
+  [
+   "2026-12-27T19:37:00",
+   "static 05M,05F,16M,16F,18M,18F,19M,19F"
+  ],
+  [
+   "2026-12-27T19:37:46",
+   "static 16M,16F,18M,18F,19M,19F"
+  ],
+  [
+   "2026-12-27T19:40:12",
+   "static 08M,08F,17M,17F,21M,21F"
+  ],
+  [
+   "2026-12-27T19:41:03",
+   "static 08M,08F,17M,17F,21M,21F"
+  ],
+  [
+   "2026-12-27T19:41:35",
+   "static 17M,21M,21F"
+  ],
+  [
+   "2026-12-27T19:43:30",
+   "static 23M,23F,26M,26F,27M,27F"
+  ],
+  [
+   "2026-12-27T19:44:09",
+   "static 23F,26M,26F,27M,27F"
+  ],
+  [
+   "2026-12-27T19:44:35",
+   "static 19M,19F,27M,27F"
+  ],
+  [
+   "2026-12-27T19:46:06",
+   "combat adaptation"
+  ],
+  [
+   "2026-12-27T19:46:42",
+   "patch R:189"
+  ],
+  [
+   "2026-12-27T19:46:43",
+   "patch R:212"
+  ],
+  [
+   "2026-12-27T19:46:44",
+   "patch R:220"
+  ],
+  [
+   "2026-12-27T19:46:45",
+   "patch R:223"
+  ],
+  [
+   "2026-12-27T19:46:45",
+   "patch R:226"
+  ],
+  [
+   "2026-12-27T19:46:46",
+   "patch R:229"
+  ],
+  [
+   "2026-12-27T19:46:47",
+   "patch R:232"
+  ],
+  [
+   "2026-12-27T19:46:48",
+   "patch R:234"
+  ],
+  [
+   "2026-12-27T19:46:49",
+   "patch R:236"
+  ],
+  [
+   "2026-12-27T19:46:50",
+   "patch R:238"
+  ],
+  [
+   "2026-12-27T19:46:51",
+   "patch R:240"
+  ],
+  [
+   "2026-12-27T19:46:52",
+   "patch R:242"
+  ],
+  [
+   "2026-12-27T19:46:53",
+   "patch R:244"
+  ],
+  [
+   "2026-12-27T19:46:54",
+   "patch R:245"
+  ],
+  [
+   "2026-12-27T19:46:55",
+   "patch R:246"
+  ],
+  [
+   "2026-12-27T19:46:56",
+   "patch R:247"
+  ],
+  [
+   "2026-12-27T19:46:57",
+   "patch R:248"
+  ],
+  [
+   "2026-12-27T19:46:58",
+   "patch R:249"
+  ],
+  [
+   "2026-12-27T19:46:59",
+   "patch R:250"
+  ],
+  [
+   "2026-12-27T19:46:59",
+   "patch R:251"
+  ],
+  [
+   "2026-12-27T19:47:01",
+   "patch R:252"
+  ],
+  [
+   "2026-12-27T19:47:03",
+   "patch R:253"
+  ],
+  [
+   "2026-12-27T19:47:09",
+   "patch S1:58"
+  ],
+  [
+   "2026-12-27T19:47:09",
+   "patch S1:77"
+  ],
+  [
+   "2026-12-27T19:47:11",
+   "patch S1:85"
+  ],
+  [
+   "2026-12-27T19:47:19",
+   "single cumulative candidate"
+  ],
+  [
+   "2026-12-27T19:47:19",
+   "build recorded"
+  ],
+  [
+   "2026-12-27T19:48:03",
+   "reverse and mip bounds"
+  ],
+  [
+   "2026-12-27T19:48:16",
+   "six files, actual allowlist, controls"
+  ],
+  [
+   "2026-12-27T19:48:17",
+   "readback, weapon & historical controls"
+  ],
+  [
+   "2026-12-27T19:50:40",
+   "static readback"
+  ],
+  [
+   "2026-12-27T19:51:14",
+   "pose comparison"
+  ],
+  [
+   "2026-12-27T19:55:27",
+   "skin masks, P0, attachment and weapon evidence"
+  ],
+  [
+   "2026-12-27T19:58:19",
+   "indexed 132 review images"
+  ],
+  [
+   "2026-12-27T19:58:33",
+   "indexed 132 review images"
+  ]
+ ],
+ "work": {
+  "static": "24",
+  "battle": "20 changed + 4 retained",
+  "weapon": "24 rows incl 1 hypothetical",
+  "integration": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+  "verification": "OFFLINE_VERIFIED",
+  "review": "INTERNAL_ART_REVIEWED"
+ },
+ "isolated": [],
+ "runtime": "RUNTIME_NOT_TESTED",
+ "art": "PENDING_HUMAN",
+ "paths": [
+  "artifacts\\task076\\art",
+  "artifacts\\task076\\patch",
+  "artifacts\\task076\\package",
+  "artifacts\\task076\\review",
+  "reports\\task076\\ledger.json",
+  "reports\\task076\\plan.json"
+ ],
+ "incomplete": [],
+ "next": null,
+ "command": null,
+ "plan": "d528d19be7fac219c7780f4750f3b1dae393b2202218e0c3241860db20104fb8",
+ "artHashes": {
+  "artifacts\\task076\\art\\R_1510.png": "4fe7ab2919c802c0325944dc9f91e78b0d8a257b67f6d7356ff2901ceda21af3",
+  "artifacts\\task076\\art\\R_1528.png": "ba4845ecca206e53ebfbb00f1441234a96fc2d63c8489eb7d44617487bce8cdf",
+  "artifacts\\task076\\art\\R_1540.png": "9f49f5737228af100b79492a6bf3bc4dfb37df510a24332f5849458c80e1f3bd",
+  "artifacts\\task076\\art\\R_1545.png": "9655bed2d36fcae40c4b912ba54b0fb46ea0f58b36af02501a774b3c12e584c5",
+  "artifacts\\task076\\art\\R_1567.png": "3cfe7556fdfad536c14a39f7c7d20e10d737b94362324a74e21cf62fcd935856",
+  "artifacts\\task076\\art\\R_1571.png": "00f492919a789e6926bc3e179d63fa62f7df77375c8043ac154b4b3c3219cf1f",
+  "artifacts\\task076\\art\\R_1585.png": "27272fe1ed00b134272a5668cf879a769674c5812c30b2ce7f803591585dcf0c",
+  "artifacts\\task076\\art\\R_1611.png": "b47ff022669b2421224ea4299c4d90fbbadd583b8a24c026313dad4b1cfe43e1",
+  "artifacts\\task076\\art\\R_1619.png": "5e52cd9656453b89f482b5d9e38eca287dd8ce6d1de1dcc3e98994280b153a60",
+  "artifacts\\task076\\art\\R_1633.png": "365459d41853935bfa96a7fc0675d3ede2db66396f502a5f69d5dcff3b4e967a",
+  "artifacts\\task076\\art\\R_1641.png": "42224fc62ee87c5622f4afeabe977198d8bad0e8c5dda1ee1009dcb7bd4c8faa",
+  "artifacts\\task076\\art\\R_1659.png": "8799dbdfd227108d104e6de9973672430424b3d75b2edb13c39e29da1201c37d",
+  "artifacts\\task076\\art\\R_1678.png": "ea53094d982c85673cef680c1ea8e11a1beb15b7b51708413f9b9cfc9226b5f1",
+  "artifacts\\task076\\art\\R_1679.png": "4e4fab903f0a4f0422a25d0846d8242da1b3c9830751749aa68f7642c711f5eb",
+  "artifacts\\task076\\art\\R_1697.png": "6626572c32405f7087056a20af3bc3c427a185209325592bde85587d74de573f",
+  "artifacts\\task076\\art\\R_1717.png": "4005abaa7ace63f69d0eacbcb24465bc431e9f781a46a9616eb3049cdeb20a91",
+  "artifacts\\task076\\art\\R_1728.png": "5b33e5708730142ccc47d65eccac50c40ea22bde94934bf7752a2f227ccd44b6",
+  "artifacts\\task076\\art\\R_1741.png": "13038323b1be09fd81f40f834778db8082179b3671c38a2253e24b5313b3fefb",
+  "artifacts\\task076\\art\\R_1771.png": "d36918b3413d7be4718b04a33ded995c6979c202b44e26068dd3e97cf354bae8",
+  "artifacts\\task076\\art\\R_1781.png": "8e2f733986919ecd955aa9ed5538ede88eb49889acdee9e9779c9f6ac93a63c8",
+  "artifacts\\task076\\art\\R_1798.png": "85c3e1ee3e07ab413d8d2b2c7d14415621407e8d7f749584b9410fca7b56d483",
+  "artifacts\\task076\\art\\R_1806.png": "e28c5e02cef99fb964206af40f2bbcb65a7564c38d9bc04d938306f733f477de",
+  "artifacts\\task076\\art\\R_1819.png": "1fc91030065ca2b14c85f9b4e83f0c205e446c36bbd6a78f18746674f3299307",
+  "artifacts\\task076\\art\\R_1824.png": "afd056d4a2ab509671afee75e32e388b1a536db5dc4cead6b3ded539579f3ba6",
+  "artifacts\\task076\\art\\R_1858.png": "e589449e96e440b0fc522e417cdb14b92532620aefe3502a5c279b887df861aa",
+  "artifacts\\task076\\art\\R_1860.png": "c2e159f52e376cf528149c78aa4b6b4b7b9b01131bb7f698020ea784020f368a",
+  "artifacts\\task076\\art\\R_1868.png": "7891c56b1997ef5a2e99f147b19eec433a52ad4cafddbbaad08623b787ca7f60",
+  "artifacts\\task076\\art\\R_1885.png": "83aa5417d0b21400f6046d03973f603f79b4818c137362c79d21d0e7214b2c8e",
+  "artifacts\\task076\\art\\R_1888.png": "12b47d65e5dbc5d19af7043e1c3e4af888523e019b60df11540f0ba92f43fff8",
+  "artifacts\\task076\\art\\R_1900.png": "2bd59a1b4503c30533f7bc4b97ac87e9fadc1e373803253acd80edbbecf34fe8",
+  "artifacts\\task076\\art\\R_1911.png": "fc57710288c185d511ebca9f22a1ec8230e437b049ce6c34daaf609563b5740f",
+  "artifacts\\task076\\art\\R_1966.png": "f397593717f9f06a757daa077abffdde290defda9096bd5612ff3397f293c70b",
+  "artifacts\\task076\\art\\R_1983.png": "b15b3d4e99b7d036fff06e077c3d4cee47266edac9c136df69ce4899f43d2bb8",
+  "artifacts\\task076\\art\\R_2000.png": "af37efb58d53fdb2e19874600778f5259181e28a37653af1e0b1135217b8d685",
+  "artifacts\\task076\\art\\R_2012.png": "8ced80b48e991c97d2b732aa278bd4f117a2ede26d295d940acc868d869bf588",
+  "artifacts\\task076\\art\\R_2018.png": "d5d3df35387903a2d4a227679864b51a22a054007e983c59266906b9e2184f16",
+  "artifacts\\task076\\art\\R_2034.png": "32c83f7eea643e566ea15d725e91de57f01988f3fc42ccec6fd7a9fb182e7ba5",
+  "artifacts\\task076\\art\\R_2084.png": "28e3904d6a75b318b08f034e571b66d7693dba67427c07a174283af5237e2d49",
+  "artifacts\\task076\\art\\R_2087.png": "e7347f222430f85700a432cde443c3828976c442a85b6c5368df1ba6aa00dd91",
+  "artifacts\\task076\\art\\R_2117.png": "6c1216005cd45efd1fb76dd5400221d70f7cd51ba2366cb83fa94c1c9410dd3f",
+  "artifacts\\task076\\art\\R_2155.png": "9d32417be77a0af2659dd35d0119d26fdf4e3114d852a1d5617d00f1e53c90b3",
+  "artifacts\\task076\\art\\R_2157.png": "42c384fd8d744938d7b57561a42231cbac7f6568571a3afd822ef5a6cf119c52",
+  "artifacts\\task076\\art\\R_2170.png": "53af04195b001dee1514dca008eb98b4780a198fc257430c0a10e5b512e865a4",
+  "artifacts\\task076\\art\\R_2180.png": "bd62d9d42920d2c10abed7af13eef49c8a9c0ddce988744fd201cde0172257f3",
+  "artifacts\\task076\\art\\R_2192.png": "2eef8c3f7230c563f647aa35271c8832e5553972a388061a4fff1014022d23c3",
+  "artifacts\\task076\\art\\R_2234.png": "ffba2b6bef27675500e9e53ee5e84873096fdb53933e60f3d2d31fcafac103da",
+  "artifacts\\task076\\art\\R_2236.png": "bb921d1376fe66188a21990b1d9deb2319c9f166b1a7b6fc78ed30e50c052659",
+  "artifacts\\task076\\art\\R_2249.png": "d48d5421be0359e7970919189beecfd124c313beda13ed3dba25eb63853770af",
+  "artifacts\\task076\\art\\R_2270.png": "5fd3dd52fc7076022dfa02cf922201f5e3c5a277128d22deb1324fdd7338049c",
+  "artifacts\\task076\\art\\R_2275.png": "741120f9232b72a61e72d5c75cf1674626bec739ad6fa970084155ec42eade56",
+  "artifacts\\task076\\art\\R_2285.png": "d528752b83356b9911bade3555ad918c274843b7ff361bf034c9448e574df725",
+  "artifacts\\task076\\art\\R_2286.png": "5f9bfbc0d78c9fcfc72645b9162779346c23ae440efd983ccf1b57b1ff561a0c",
+  "artifacts\\task076\\art\\R_2301.png": "18d11e53d81a67e8fea9e273effd9a039d0a289bec9b7992ae4bf7ebc342644c",
+  "artifacts\\task076\\art\\R_2306.png": "7ebc81ff94739c7ab5d393f70256051c0127bfecb0f270602f563b43c72d11b7",
+  "artifacts\\task076\\art\\R_2346.png": "5e44bff464e053da3ff68a08e521d38f6c1a5a8c7dea541a40a0e3777eb2def8",
+  "artifacts\\task076\\art\\R_2373.png": "314b16b1dcdf4b102e8996457bf8723905e42607dbe16cf897e2c79b7d4f2544",
+  "artifacts\\task076\\art\\R_2386.png": "2aceb47601a5ddae92b4b6cdfea3169871ed1b7a638dd24e78843624877745b2",
+  "artifacts\\task076\\art\\R_2402.png": "d076c9eb234f6e777a239005571f782943850b4e087991d3fc038d0efcc55632",
+  "artifacts\\task076\\art\\R_2430.png": "6d1c88128fcb03c57f7ebeacdb7b8c4c0f9eaaa72827c35c92e7dc8a74c7f1e8",
+  "artifacts\\task076\\art\\R_2435.png": "04eeda7312acd20752c9ccf44f98fdb290eac225f0e0dc4648ba3cd2366483e6",
+  "artifacts\\task076\\art\\R_2439.png": "4ead63d1191e067c2c18be18f8a3f62164ae458ef753630cc1198683c24e5efc",
+  "artifacts\\task076\\art\\R_2465.png": "6635b0a4aa13ced22b5ebf6080fea68ffab943b046d74e3c8d9f08b27f669c27",
+  "artifacts\\task076\\art\\R_2471.png": "cf5a29214066e5d187759e078d5dc70e8245694606c44062aa63cca1aa00a2ac",
+  "artifacts\\task076\\art\\R_2472.png": "9708a11e1401389599592748a9272832c112c7efe2f942684a0786ebe8fbf74c",
+  "artifacts\\task076\\art\\R_2475.png": "58e875a0287d8b541db4db6849a851adc785a5010ca006751d71ae82e881d66f",
+  "artifacts\\task076\\art\\R_2482.png": "8a222dc527fb65203f793b32eb6e242cc90eff000ce9f0f75aa52035826423c1",
+  "artifacts\\task076\\art\\R_2495.png": "27e0dc8031d7832a0c400d6385e00e98f07aec84b3759cccc09a06b0627d05df",
+  "artifacts\\task076\\art\\R_2497.png": "3302c599d100806d40fdefc74ac8f40c88cf34617a02868a626f542d3cdb0a59",
+  "artifacts\\task076\\art\\R_2501.png": "817e07cd3813ed199354fc8191ab08db54ec5599d70016214b0fc72a04e80eac",
+  "artifacts\\task076\\art\\R_2505.png": "9debf57a339712ccd428d1b7be2d1cc30af6eeeca3ada47295b7fe1f85264fd5",
+  "artifacts\\task076\\art\\R_2510.png": "ee7008c58e5686103c40b588cc13c8134e611aa2597969a1c80691e47c8ddcc2",
+  "artifacts\\task076\\art\\R_2525.png": "fa8520bee7fe0343ec1f8935e16f36a81c7e1d5b50dcd2b27041873dd8254368",
+  "artifacts\\task076\\art\\R_2588.png": "b4db95f18e5bf4a49fc2d6d7cd21885cf197696d957c3aaf10241d2ff7acd032",
+  "artifacts\\task076\\art\\R_2591.png": "ada2d44d84be76ad50c6d059456171782d5b9d88c4d05269094cb1c55cae56e9",
+  "artifacts\\task076\\art\\R_2732.png": "f159f8b49544cfade67facb1b0db024945e6c280eea28a764c70f73cb1e241de",
+  "artifacts\\task076\\art\\R_2808.png": "c56a44b4198133a4523892322028ac14a39cee657668d9d98cd9c2ea81ae5ab4",
+  "artifacts\\task076\\art\\R_2859.png": "dc0a590275ef28a4db601954b4b0848e8d3ac18ed3b6492d1e476327c62ba83f",
+  "artifacts\\task076\\art\\R_2868.png": "e5d4bdfcba2a40ecf73def39d38f7645836693a68d2700bf118452ffbc05b9df",
+  "artifacts\\task076\\art\\R_2924.png": "958a9655b4f9631bc5b9cb128bee2335541596698d5a31f28360e38bedca5037",
+  "artifacts\\task076\\art\\R_2957.png": "92f94825e157e472e93f7a64e39c9c1ee4d72a9187108522c31b17319f020df4",
+  "artifacts\\task076\\art\\R_2970.png": "8d08978cb10176bc9a59dcd451c16f1f13abd5b2ee053e8b4c18d7380d346e16",
+  "artifacts\\task076\\art\\R_2982.png": "938baaae907091e96685543ad7850481cf9959df641dfad49afbc5125c1a158c",
+  "artifacts\\task076\\art\\R_3178.png": "7fda21be7299d8e541314490aed62b1695865b586e2e835170b6aacaa8160053",
+  "artifacts\\task076\\art\\R_3216.png": "1b5cc1614142a1db594721780f22b3208565c63e5bd7b66683f52cd7417fc3b9",
+  "artifacts\\task076\\art\\R_3222.png": "ed3c35a4cae37fe228cc66ee7e50d85b3d7b915aa393c0d87ade48564f51df22",
+  "artifacts\\task076\\art\\R_3269.png": "acea011fed26de9d4f9869145f81aba208e47c68cbf257cb9594fadc6394cb6b",
+  "artifacts\\task076\\art\\R_3270.png": "8047edabc6b9a4c35245f0c80fe0016fb6f59a7e5179ae5f0cc90dc187b2663e",
+  "artifacts\\task076\\art\\R_3295.png": "01a1d57c0584b82ee77cddd298885c328b7ff19ea45edd660addb975a5b7d38c",
+  "artifacts\\task076\\art\\R_3474.png": "19ff2d09d6f3680b9ea37b89070ed65e27c336116d7d3142d75f54bf34e5ed1e",
+  "artifacts\\task076\\art\\R_3523.png": "6a01d8ef3e50e4cc954316b53e7422ff4766c9da08d92bba2e8ae052ccc1e7ca",
+  "artifacts\\task076\\art\\R_3558.png": "b7e5678a2e47bd327750faeac934f473c6a18f78eff0a84548d504c4ccf9a970",
+  "artifacts\\task076\\art\\R_3573.png": "a45870dec5c4b1b93e2d5dcae24bff134fc846eff1d216b613b7daaf95295f01",
+  "artifacts\\task076\\art\\R_3584.png": "3ba48c7dbd03a70e51938cf97880da2f01e18a0f1fc9f912dedd928c43898dff",
+  "artifacts\\task076\\art\\R_3676.png": "fef977a5c1179bfe52cc6305b0ff9252a76c64684de4128d73bd020859b2272a",
+  "artifacts\\task076\\art\\R_3744.png": "ea67f5b603782b5cb692bef5af10cd367d0304700afab7940c7ada0d80e0cd88",
+  "artifacts\\task076\\art\\R_3747.png": "c84d5e20d2889ef887b598ff4b4d03e7a4ad5b90a9e82576222ea550f954e536",
+  "artifacts\\task076\\art\\R_3771.png": "41a4cab98c93ee672341244225bd594d45ed2fed853019c136262c44d4a68fe1",
+  "artifacts\\task076\\art\\R_3772.png": "b6225ae80539ef1bb7e105fc3bcac0581318dd72ad4c2bc3d1708271d103058e",
+  "artifacts\\task076\\art\\R_3773.png": "e0777d87d3bedc6ae899087ac6df802e1dfe759cc4739b4b9fed36986b103fa3",
+  "artifacts\\task076\\art\\R_3807.png": "cf0157bc59648a43070f3856394c70db2a96ddef7803518235e78d36ca381c46",
+  "artifacts\\task076\\art\\R_3815.png": "8b43f19cd5e16de8dbd5ad30b0848bcd36964a14031805c80cedbd4abf6b05ee",
+  "artifacts\\task076\\art\\R_3823.png": "a142f85bcd7e8fa0bdee16191a15ec1c562676d5edd932904dd50f4bf12dd2ea",
+  "artifacts\\task076\\art\\R_3826.png": "115213861f147852d99a0df610cbeba1dff202013051701484008df9a9b1c0b7",
+  "artifacts\\task076\\art\\R_3833.png": "89e786264f0744662fb5493b37b977451e27d0f222baccbb4cfaf8ea64a85844",
+  "artifacts\\task076\\art\\R_3842.png": "eb33ee0ca7aa06eb7553d7ae11063a0c7568ee957d95213327105c0006bc5ee2",
+  "artifacts\\task076\\art\\R_3843.png": "26a70723a349f263a7c75f4d548b2e7e6281061459f20e77e47e5e8d2602b210",
+  "artifacts\\task076\\art\\R_3857.png": "30c16b1517f96b1328fd24a04b0a9af8bca904b946e123974510282e3b91fcb1",
+  "artifacts\\task076\\art\\R_3874.png": "f2c000499794983887352d69ec3abf0b7b224bc6480c96315b6d27b588b1db8a",
+  "artifacts\\task076\\art\\R_3883.png": "d5ab4b766160b96c5398d79391f08f08ba5d4d4bf079542224d48d4daffc4309",
+  "artifacts\\task076\\art\\R_3937.png": "5fa51b98f083de0d014e08d3b8c6afbfcf44b215248b94b45ddd99ffd63be1d7",
+  "artifacts\\task076\\art\\R_3941.png": "ea910ddc7023a1dc7c30c485487d3f81563051d8831bc73417b709eb17802ad3",
+  "artifacts\\task076\\art\\R_3956.png": "d7a165d1177257c9266c1e887e61df221b2ad78377a71268f7ecea87a38ef40e",
+  "artifacts\\task076\\art\\R_3959.png": "741623b46dc2ed51052df3be5525dcd444e6b5d4e025c9ee8a9468e4fff7ec48",
+  "artifacts\\task076\\art\\R_3964.png": "4df62f1f971c55c031677de192a63eb9af6cfbffc73b63f5daac51614005a22e",
+  "artifacts\\task076\\art\\R_3977.png": "5041c613a99047a550caa21359c2b1cd7d685e730889a46001a32c1d06109a82",
+  "artifacts\\task076\\art\\R_4001.png": "cdaabb63e4d2735820a03bc6a72cf29219e1184d70c259c351f2b1c25844b473",
+  "artifacts\\task076\\art\\R_4006.png": "5186a5e996de94f8287cc99d211d6ec36946de4386fcc028c99e47689ab47cc6",
+  "artifacts\\task076\\art\\R_4026.png": "bd49e39d74465087e109315e50860a5330d6f71cfecd8138f1561e34ce3f0412",
+  "artifacts\\task076\\art\\R_4050.png": "74b1f36a20acd39a5f206f99b4da090ccd78afc98465ce7689b84f2f9c5175c3",
+  "artifacts\\task076\\art\\R_4053.png": "4cd9561740f83f8957c55cc52bd4d452aca63e44c394736059cba0f7f9fd75b2",
+  "artifacts\\task076\\art\\R_4056.png": "cc61a5c55fe785a28a278ae69b13aee9c444ed33f5566afacf70d485b312faf3",
+  "artifacts\\task076\\art\\R_4059.png": "6a27dc8c177980fdbc8e763c517d1636b6492a46de39591fbb03fb4c0ae9f093",
+  "artifacts\\task076\\art\\R_4063.png": "939a61d73c2438e4e42337f16c9ac32ee090d1b6555408cbdeb446ed78bc6743",
+  "artifacts\\task076\\art\\R_4099.png": "a7ce924e83545eee2f17466753b8bf1212bb8f9b6bd0f1f97a66ce88cada6499",
+  "artifacts\\task076\\art\\R_4110.png": "f1e4816caf6e1e4e0b4767cc9d8ae835aebd9142f6df8295374ee81dc5e69b99",
+  "artifacts\\task076\\art\\R_4111.png": "5603ab8f98262ce2e2ba24d01bdee840e8f1db71e2e8a48bf71e5eae68063ce6",
+  "artifacts\\task076\\art\\R_4119.png": "28ef91768ed69d8cac2a3ca1d0b1a202494791a09b624b6077ac2cc8aa4219fb",
+  "artifacts\\task076\\art\\R_4120.png": "641e25f5fa0ed6c66d21e1027e13da6c1b73106f9eeef4a737d05d0e19bef1b9",
+  "artifacts\\task076\\art\\R_4124.png": "ac5e052ac9726f7c5e144281e5509a1b058c9f27831b93adfe4a61d0a9e52386",
+  "artifacts\\task076\\art\\R_4139.png": "789d8db02d24b96f9520b431d927c2b3a30a0c302f48874cb370173b2fce7ee4",
+  "artifacts\\task076\\art\\R_4144.png": "9f6a536679482be75592285129e2eb89fbe5dd793a84c57193f6cda9c1bccb74",
+  "artifacts\\task076\\art\\R_4156.png": "d1dc3c805ffec22d19b1bf8e112a1c576c7593dd268d1a20deddbae2ad3f3dfb",
+  "artifacts\\task076\\art\\R_4158.png": "12367c76293d416722429a8f1286b5f6464b9ff2d49b7a84a3525df6063b7d00",
+  "artifacts\\task076\\art\\R_4164.png": "7a5cc92c0e69c2a75ced87e46186c7b39e86b7879c5692ba6eba49f09adac592",
+  "artifacts\\task076\\art\\R_4170.png": "9cd1d41a0a385fb97df616a01cd080a2612201f1a0d73facaeb88e39c317d1c8",
+  "artifacts\\task076\\art\\R_4192.png": "dbb7bdfe6102f40b966e3f718a007988a19388dd23d7059955cee6c8f9b5eeed",
+  "artifacts\\task076\\art\\R_4225.png": "da22685ba8d7c2d0280f0f2d727412655d9b249a7b5dfcdf9ece18b095fbb3d7",
+  "artifacts\\task076\\art\\R_4228.png": "667effea4eacc11fba5adc829c96a382ff49daf206cbf74cb83f4764583223bf",
+  "artifacts\\task076\\art\\R_4232.png": "e8b206596ccce007b4f59d84395b288c4cbf325ce37fe330fff7db69d05225c2",
+  "artifacts\\task076\\art\\R_4267.png": "41243b87ed91ba2242b323d251c4f7fc07d2fb9402570c5ec8ce52ebcf87565a",
+  "artifacts\\task076\\art\\R_4272.png": "30e2bd3c492e43d14fa88faac231d11f116135e18d8cf36f9551f0c0a3f23c11",
+  "artifacts\\task076\\art\\R_4277.png": "6fe73950312a0e5cc01bebfaf45b8bf32369eb8e9ca94ea4d85fedfe9de9bdb2",
+  "artifacts\\task076\\art\\R_4296.png": "1f2e633b40d085fc43c0486ea78215ce012d42b4f1a5e827929ea2f4b0d3ac82",
+  "artifacts\\task076\\art\\R_4314.png": "c8d143ff4b580c752a11c876be84ec3b9dd1f7fa536e9c9cd58444e06ef84d88",
+  "artifacts\\task076\\art\\R_4315.png": "03bb9e2bf0bc410d15549ebf08e94ce40cf123057e02355f385822b046fee852",
+  "artifacts\\task076\\art\\R_4324.png": "71546d6b8527b0827dd3d7f7c951fdc6820be5d5ea18456d231038ca64f70802",
+  "artifacts\\task076\\art\\R_4339.png": "f82751d6a5daa43b970ee7be7313913e3c3e723e88fd9d0e0327cd2cdbe04261",
+  "artifacts\\task076\\art\\R_4344.png": "1c48416b51842bca4a7569f929aa29f2ac9c2ea6975e2d8187b99767f39444f3",
+  "artifacts\\task076\\art\\R_4361.png": "ae158a508aec73e2fd67db49271dc70a400dbc87f9e84a0ceac6a54959d2e22d",
+  "artifacts\\task076\\art\\R_4364.png": "5200206bdfff86380b41810ed970a3ad781f44913930e91118af745f64d053b5",
+  "artifacts\\task076\\art\\R_4376.png": "96dc5b54548b5ed4e92a4aab2cd6967695e81131c33b9307b9628d3f2e4e2ccb",
+  "artifacts\\task076\\art\\R_4386.png": "78e739c49c63106a9ec0f7a8179b22baf89ff4a20793987e3be4b3bd3dddac0c",
+  "artifacts\\task076\\art\\R_4392.png": "dd13438d3eb85132fba3d8e3d72dd202bd78ddfc703e686c1901477b167e2045",
+  "artifacts\\task076\\art\\R_4395.png": "37b12b3eec20c0fd0cf4891fd01b9c8b7b7bcf489d63dd271538b497958935be",
+  "artifacts\\task076\\art\\R_4398.png": "f120805693860b6fd18862f74063e38672c04a74f3d6db121e516ef2c6c6332d",
+  "artifacts\\task076\\art\\R_4403.png": "b86c1b6bccc42f36e89bab602e593b12869ddfe191e8ce304974c924a90b8e5c",
+  "artifacts\\task076\\art\\R_4430.png": "06e5eff2c5f627d774696932eeec4533ae0db8e223cd173ed7a3d8d05122b2db",
+  "artifacts\\task076\\art\\R_4433.png": "6821cb1c5004b046c0d444014a6b9569a682c6f182fd1260b7bdfeccee91576b",
+  "artifacts\\task076\\art\\R_4439.png": "1c31935bc9be48e0ac964daa29ceba71b181c7f11012782f37181055e0e4f929",
+  "artifacts\\task076\\art\\R_4452.png": "81cfa20212fa62c4d7854a8bfe9dcd2c7d483b49724b09e5ad902634251c8a55",
+  "artifacts\\task076\\art\\R_4453.png": "a57e3fb87e89ef4ad03c8e6ede6e406f7fa843ccf3e109aa65c9791aa21170e8",
+  "artifacts\\task076\\art\\R_4455.png": "b3b1521f3233fd0419768a10fa15e687eb2b9eadd4f4404f9008d7cd5cc015ce",
+  "artifacts\\task076\\art\\R_4456.png": "99420096cc1b5b7b2cfecd281807f16244bb93755b2bc93c7c6c4039c4b75695",
+  "artifacts\\task076\\art\\R_4480.png": "516c44e503e96ce6ef0fa9cecb78bd4e0464712570129728cf44aede87574ffb",
+  "artifacts\\task076\\art\\R_4502.png": "5d641bf69fd08c29d205960b3cd48cf25117191101473e72229497a1ed1cdda0",
+  "artifacts\\task076\\art\\R_4528.png": "156713292efba9f2865aaed2a06509f99454c98bfee290a56077bf8b1a34bd58",
+  "artifacts\\task076\\art\\R_4545.png": "92f4d99ac134408046d4dbf55a0a66be5b953da8633931636386c8a2b66b4eff",
+  "artifacts\\task076\\art\\R_4549.png": "385ca2117a9387218f03e3f739f36c297d108ab8b567ae76b923871a8643d168",
+  "artifacts\\task076\\art\\R_4550.png": "54bf209928d315e211f34e150c47171b813fe94e820f3b943e24823bb4dc947d",
+  "artifacts\\task076\\art\\R_4554.png": "976be3acdeb63086370c478136f9fa88d493cbfe404171d0fa018cfca2e0f90d",
+  "artifacts\\task076\\art\\R_4560.png": "1f8bfe8d9e0f943a921e5710db8fb0e7718ca246e343be1a9a40456d2dac1c07",
+  "artifacts\\task076\\art\\R_4564.png": "edb96022a8a7f66be9f48ae883086825fe385d3064b5021f2682915aafc4f3bf",
+  "artifacts\\task076\\art\\R_4570.png": "6fe73950312a0e5cc01bebfaf45b8bf32369eb8e9ca94ea4d85fedfe9de9bdb2",
+  "artifacts\\task076\\art\\R_4579.png": "30cb6fb9a3131e7ced79b3471d16e697a22a20faec6323887cf6123fd599dd3e",
+  "artifacts\\task076\\art\\R_4622.png": "63e97994ba556fe2764b3e524432d02d865657fc016b729a62f14ca9b806dfa7",
+  "artifacts\\task076\\art\\R_4623.png": "67269771b77d3196b15383e108cc8cc10397861d527342ac17be5fb5df525889",
+  "artifacts\\task076\\art\\R_4644.png": "77ca61abf550898651192351dbac2c29d8a6d1aca272e42060b00cad806ffcff",
+  "artifacts\\task076\\art\\R_4645.png": "0b040c9852308132d9cd8bf1d4121fd57c7ff7149205d4e5b55d05d15bbf5ef5",
+  "artifacts\\task076\\art\\R_4655.png": "0a191b9045348e294af10eb3c25ef8a796c559cf4dc53c384b24db95d01ce347",
+  "artifacts\\task076\\art\\R_4675.png": "31086c85fa097c95106c307f62b232b98a143bd495bab85588148024fb2552bc",
+  "artifacts\\task076\\art\\R_4691.png": "93d45dd32daa999457bd186dee9190e5fad6c44c7d74a9d1cf00e70638eae297",
+  "artifacts\\task076\\art\\R_4697.png": "2e29e1cd9b6c86c842334868e2459b669ac4a790097d54a66769c4cdfb94703d",
+  "artifacts\\task076\\art\\R_4698.png": "f26689f91d271fff1e674158f491b0068b8634217c3935099b1e3a23b3de4cca",
+  "artifacts\\task076\\art\\R_4699.png": "47c4b97e70daf083a1c358d899a85fb94755e5df6ff0db05f3c74cac8c3eef7d",
+  "artifacts\\task076\\art\\R_4717.png": "db6a54b849acadac9e35fd61b936a45b090f1a4cc23220374eb77c44a167359f",
+  "artifacts\\task076\\art\\R_4718.png": "a4a7af3edfae161206a796aa01799277c6dce20086e67a24ea7e072bf122243d",
+  "artifacts\\task076\\art\\R_4734.png": "dc7dbdc7a158103cc3a13361a0cd9c56c34cae28bbd9e3280714299f58a88090",
+  "artifacts\\task076\\art\\R_4750.png": "47587e79773f0077f80c23c9328fd845e8c6d659961c7cc1add926904e4c2614",
+  "artifacts\\task076\\art\\S1_1357.png": "c0dcf3c54a6179dde23618db930f85bd5da8f1d18488f0776b3405b969805290",
+  "artifacts\\task076\\art\\S1_1438.png": "19f6e6337900eb48a6a9741f6fa1b79819e0ad19d70ab39182faa98cd7aa5c81",
+  "artifacts\\task076\\art\\S1_1440.png": "959b3dfdb78b00929b36a7cd7850f65a62fd55bf01be9e7ae4eafe7a7f9aae24",
+  "artifacts\\task076\\art\\S1_1474.png": "cf1b18dac685b52e4bc513ac4a1666def5cd0b2bc64a61b87678a72d534c8dd9",
+  "artifacts\\task076\\art\\S1_1520.png": "ee4bce84f8f1781cfa6e15e6ee8356cb85277a2e3181faa1b8e5e72206e29239",
+  "artifacts\\task076\\art\\S1_1647.png": "34fab35bdc77f53cdbb0227862eea5af46aea3a472ad0a7d97baf853c240a504",
+  "artifacts\\task076\\art\\S1_2057.png": "f09847b04644687952c1d9546d21f107b93fb3aad83f4a7b9c1c8d13d2bd7ab1",
+  "artifacts\\task076\\art\\S1_2070.png": "f74053b6d06fcd6c1b2b71d2d42a8c4616b2dce56b929cce66041082afb5301a",
+  "artifacts\\task076\\art\\S1_2097.png": "3765444ba11225b3a19ad993aad710e4a394a6999b56d1e00a2d528deda59e20",
+  "artifacts\\task076\\art\\S1_2539.png": "dd8791fb947c5378f3478bcb0329e74fbf56a653cf9f04cd0b1bd7f6e34d7d47",
+  "artifacts\\task076\\art\\S1_2550.png": "5a3ec54c7771338af43794dafeff4e17dae8b193d53b469a75ec8cc947484d98",
+  "artifacts\\task076\\art\\S1_2573.png": "7f9ea242f1486449862be4f7c12db39259d2a134e0cdba9eb458060e744bce9a",
+  "artifacts\\task076\\art\\S1_2575.png": "7b5fad2acd38dd524201f3f308a6b55ef5f71f7c7007804dbd81fdfd7fa2f369",
+  "artifacts\\task076\\art\\S1_2624.png": "1b6e99c507ea9428456e9c8e34a39d5a61ba3735096dbd3665ae5b00149566ee",
+  "artifacts\\task076\\art\\S1_2627.png": "e8f995c50b6c54b8e4e379bc111a5cef9ca58c5d598523f4eb18766680f6c8b4",
+  "artifacts\\task076\\art\\S1_2690.png": "e29b0a7525395d585b6879185c4f8a5cd942e52cee310de2517cd19895584f77"
+ },
+ "patches": [
+  "R:189",
+  "R:212",
+  "R:220",
+  "R:223",
+  "R:226",
+  "R:229",
+  "R:232",
+  "R:234",
+  "R:236",
+  "R:238",
+  "R:240",
+  "R:242",
+  "R:244",
+  "R:245",
+  "R:246",
+  "R:247",
+  "R:248",
+  "R:249",
+  "R:250",
+  "R:251",
+  "R:252",
+  "R:253",
+  "S1:58",
+  "S1:77",
+  "S1:85"
+ ],
+ "candidate": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "validation": "OFFLINE_VERIFIED",
+ "completedBatches": [
+  "A",
+  "B",
+  "C1",
+  "C2"
+ ],
+ "latestIntegration": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "latestVerified": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "status": "COMPLETE",
+ "evidence": {
+  "reports\\task076\\audit.json": "132ace1674249ebb663d50711d6e413fb6ee449ec22555313c962545e638980c",
+  "reports\\task076\\build.json": "fcd1796e8959fc62a562969c1e5b22f607646ff585872502f3e9cdb21a3e2195",
+  "reports\\task076\\comparison.json": "c0c408fed5e5cdb7d2153f07fb3eaa3c9276694d2eb8f362fc463fa324d8f19b",
+  "reports\\task076\\controls.json": "21747e98001feefcb9e4f98780c5cb04ac302db8161a71ef9e40cf9f48b6bf67",
+  "reports\\task076\\exceptions.json": "e7226189654cb905c91aca8969020e98460653f2003fabc10edac97cdde97468",
+  "reports\\task076\\fingerprints.json": "70fd753982134e4a3ca101bcfacc66d030f97f8ca453fd572bb98bcfef766c6f",
+  "reports\\task076\\input.json": "bee363537f380240c400e0c0f91758fc6429bc4818489ee89ab3fa223a0d8c71",
+  "reports\\task076\\ledger.json": "1d3782577d7c3296841066e7215edef62962a0dcc8823664ebb55814db3afb2c",
+  "reports\\task076\\parts.json": "5b9f194ede8bc1f355fca50171d80b24b9a5ea68aaa0ad06a67ea0a8e885dfce",
+  "reports\\task076\\plan.json": "d528d19be7fac219c7780f4750f3b1dae393b2202218e0c3241860db20104fb8",
+  "reports\\task076\\poses.json": "e8b28b0b7a109199572186a83dad901fe313e1965530ddd44ace1fbecea72cfe",
+  "reports\\task076\\references.json": "1c8c9e30d4d060e913a927ed1335bc08ab4d0297b60cdcd506edcd474d7e6b64",
+  "reports\\task076\\reverse.json": "5ad5805453665e270e1aa8a70334b3cae42751e654bc5421e5ccbc1a0da9a148",
+  "reports\\task076\\review.json": "c07a14d31921ceacd3c0597d370bfc32938de9be14fe67225445c4104ef53b2e",
+  "reports\\task076\\segments.json": "e979f21c5990aba7c7962b6fcb0d1f597d1d66cd3687d207a29bf0b0839107c3",
+  "reports\\task076\\skin.json": "f78a50662f7a81041fa33c6e58601c53f181ed1f35106652ab312c98a8d1e3c0",
+  "reports\\task076\\weapons.json": "4cb5ce991c0adc1cbcb63d3489089309ed555116020578caffbf5619b4bacfeb",
+  "reports\\task076\\weights.json": "8e9514acae36e4b7c5f4ef99ad06d3ae126d2a264a19731d931ac833d45579e4",
+  "scripts\\task076.py": "63b2e2ca014d92cbd645f2ebf1cc7a4da823f361f4febd4790b44e39e633c4b4",
+  "scripts\\task076_art.py": "dae9c7f00c588df7a6d574aa0732b2c66e4d2b8afa9f5bd4420e2f2f057afe3a",
+  "scripts\\task076_replay.py": "955d3f7fba99d98ac02b592670c1c85abab95e874c4248719642835f5eb12c95",
+  "scripts\\task076_review.py": "46f9c432fad44865a733ddc4860e735f21d3fbd3e44dc76f1c898d498d742064",
+  "scripts\\task076_weapons.py": "5723afd45991d54e2cb6cf76250f8c6a0f8fb9c873534ee06fb7280ac4b57254",
+  "scripts\\task075.py": "0c65eaae363d84ab28bede0f72346f3a831af9707f8ec122bf5cc4cf12fd495e",
+  "scripts\\task073.py": "5cb85091b97d8e2277999350f4ca569e8bf3677988e5da00ab78601ddee00401",
+  "scripts\\task026.py": "34eaf28834ab4feb50617624f41de9c8633e27d562f91a43b4b1531dd85c498f",
+  "scripts\\task024_assemble.py": "73013baee77333dc369a2b90da2f3c4c24e98540e32661ec863c31159d35d1b8",
+  "scripts\\task032_base.py": "aeff64a783d0927b9b958bccbd6da6bb2010545a3f4c599bd33df11e09b54459"
+ },
+ "recheck": ".venv\\Scripts\\python.exe -B -X utf8 scripts\\task076_replay.py",
+ "recovery": "Reuse art + patch and ledger. Only if output lost, run task076.py integrate, verify, views, poses, weapons, controls, index separately. Select Task075 six files to roll back offline."
+}

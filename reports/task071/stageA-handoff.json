@@ -1,0 +1,41 @@
+{
+ "utc": "2026-12-26T13:06:52.869739+00:00",
+ "pending": [
+  "Human targeted runtime validation",
+  "Stage B only after game exit and explicit authorization"
+ ],
+ "run": "deploy-176382a96ec041fc99a4dcfe53b297e4",
+ "identity": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "operation": {
+  "0-done.json": "a898a259a4bf549c398a31dc31aaafd69c692a5b5fbd25d6c910d3abfdd852bb",
+  "0-intent.json": "5c41d97005fac0cfb3103ad890bfe5b649efcae161b138bce79dada00a086cea",
+  "1-done.json": "11445cb0cf96c80e281d8204ddc44cafa84d708ed473bd8ce4c39dbe544154a5",
+  "1-intent.json": "360175a1f6e7ce6aa35840403e981d3ffb41e67ba3694e8c3b6dd2360890541e",
+  "2-done.json": "03fd3224985972964da13edc2ae512834236345565abe2531091b9871abc3aa8",
+  "2-intent.json": "253834111c2fc4d9efce6ba19ad642f92956d13a83b7ddca0463b743e9632482",
+  "3-done.json": "59c3b98641a6d9139cf2f6b8bcf4c519b6c0a366bc13b6e14b843d47f0316244",
+  "3-intent.json": "f84a7d0594f273a25b01ae2b5e9ca03f620d1040db15a19ebf6c11b96a9e8568",
+  "4-done.json": "29feadd1837593ea159386a0de3b7b80facc75be988a02cb0897c60cdfe9298e",
+  "4-intent.json": "17bcdcce424ff28b350d3ec2959f1f40f114b30d7bc180789a56905fa3fce9d2",
+  "5-done.json": "5190c3b34fbd7a585b1e5768b504fa87e3d667d5151beed3c88bfed12473dddd",
+  "5-intent.json": "9c849303cac723663dfde33527e8577ef6e2c1455eff9219a33e6683233830b8",
+  "complete.json": "45078b59d066ad98f8410dd57d8a40281c9fbc506eb218e64d8cda766ba62469",
+  "operation.json": "6bde052de934d3060383a44e0c84ae446af1000da6e30a48581cfd2baa2c8434",
+  "preflight.json": "9a5b767c988a19992bce21d2af8f57042c5516bf4bdbb7a499b5efc596eb1cc9",
+  "readback.json": "667686c64c456b23dd3086928cecb662286678f4f17c94570f5b1927fbd44564",
+  "resources.assets.resS.stage.json": "0d15fde684c1903f62293fa4f2d00074364a3f292a4bd46cea81930d5dd21b3d",
+  "resources.assets.stage.json": "1b8075db1f0043a3221850f1d3da2f1043c6439631151b8f8d1846c8aaf467ce",
+  "result.json": "23da60560f25089b60d6dccfa7e6365d6a614553cd28a68d6f5fd422d38e049c",
+  "sharedassets1.assets.resS.stage.json": "cf02e34a5c8e08347789612a0a5a056cc7ebe23b43c45586166487264ab9850c",
+  "sharedassets1.assets.stage.json": "9053cbaaa643c3ef6c674a13b83165edd6bd5785683a9c41fb1bb51603fdcd47",
+  "sharedassets2.assets.resS.stage.json": "5495bb17ddda9d14b3990609a555a22b895c50ad5add7784a79614b68bf71e44",
+  "sharedassets2.assets.stage.json": "f533ca98f4a297a00bd2ddec5b1f58dd121649938ea123f80f92c7f30968f09d",
+  "start.json": "c19d05c2ad22eca0e3497a06dc42526f24e62abb7b3ef67c59c329d0a85de651"
+ },
+ "scripts": {
+  "task071_assets.py": "9629241b5ac3439b8a350ddf5a84b51aa870c682190417ca0857b79924a2a3dc",
+  "task071_base.py": "55fc4e4ea8602a904b614a4e0b578638cc1db3b1bc2c0fe6c58bffc940ff159a",
+  "task071_install.py": "0a2ff6dd3845c68ddeef3e105bdd588378c032f3c7e0c018e7257053f6661205",
+  "task071_swap.py": "f986a0db8f938d6119a74864452140fab7b5fa5fc7bbc83a3eb3daaadfe89498"
+ }
+}

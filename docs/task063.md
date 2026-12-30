@@ -2,7 +2,7 @@
 
 2026-12-26。人工接受 Task062 的 FH13、MH19、FH30、FH32 B、高光、接合、FH36 近侧减量与下颌负形。本次生产只涉及 FH36，已离线核验，待人工验收。法师只做诊断和试稿。正式 CP016 54/98 不变，离线覆盖 91/98，男发 27/27、女发 29/29，七款胡须未动。
 
-[候选包](../artifacts/task063/package/) · [摘要及五文件 SHA-256](../reports/task063/summary.json) · [覆盖](../reports/task063/coverage.json) · [续跑日志](../reports/task063/resume.jsonl)
+候选包（仅本地） · [摘要及五文件 SHA-256](../reports/task063/summary.json) · [覆盖](../reports/task063/coverage.json) · 续跑日志（仅本地）
 
 ## FH36 生产
 
@@ -26,7 +26,7 @@ A 为现有装备。建议 B，在 1300 画布上远侧局部向外约 18 像素
 
 ## 工程边界
 
-[白名单](../artifacts/task063/allow.json) · [构建](../artifacts/task063/build.json) · [审计](../artifacts/task063/audit.json) · [采样](../reports/task063/mips.json) · [恢复](../artifacts/task063/recovery.json) · [回归](../reports/task063/regression.txt)
+[白名单](../artifacts/task063/allow.json) · [构建](../artifacts/task063/build.json) · [审计](../artifacts/task063/audit.json) · [采样](../reports/task063/mips.json) · 恢复（仅本地） · [回归](../reports/task063/regression.txt)
 
 Task062 最终五文件是直接父包。唯一变化文件 sharedassets2.assets.resS 的 SHA-256 为 10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6。S2:1384、S2:2190 直接引用均只命中 S2:7522，图集占用无重叠。S2:81 修改 2411 个 BC3 块，mip 0–4 邻项保护区零变化，5 及更低分辨率保持父包字节。几何、UV、轴心不变。独立审计 2612 个指纹，恰好两项改变。340 个战斗对照、法师、FH32 B 及其余发型不变。回归 18/18。隔离逆差分 063 → 062 → 059 → 058 r3 → 055 → CP016 各 5/5。
 

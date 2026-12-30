@@ -1,0 +1,119 @@
+{
+  "checkpoint": "CP005",
+  "parent": "827aa64ec5669c222f9ba8be037a98033ec88cab",
+  "stage": "precommit_review",
+  "exact_path_count": 20,
+  "tracked_modifications": [
+    "docs/current-state.md"
+  ],
+  "new_files_count": 19,
+  "indexed_before_review": [],
+  "selected_content": [
+    {
+      "path": "artifacts/task017/A-prime-evidence.json",
+      "bytes": 621,
+      "sha256": "c3ad94b0b27fb5c35f1e2f7976ccf385078d93a25c4d93066e556d2899447364"
+    },
+    {
+      "path": "artifacts/task017/A-prime.png",
+      "bytes": 876385,
+      "sha256": "4ec1a6ed50344ee6929e97b294a58593203916fcfcce04522621b03a071ec72c"
+    },
+    {
+      "path": "docs/checkpoint-005.md",
+      "bytes": 2216,
+      "sha256": "d68668944c0dac9fd10cf750f1bb8f92385a324d882df6f2c5063216b373e50c"
+    },
+    {
+      "path": "docs/current-state.md",
+      "bytes": 15870,
+      "sha256": "4d04c1dbc308eaa29fa94935c138204d954ccc6311a20b58cea291610804d5e7"
+    },
+    {
+      "path": "docs/m2-native-component-poc.md",
+      "bytes": 2808,
+      "sha256": "c3f6bb8ed167383a5a52e183ce530553bc77681aa048ec9126688d6562270b8c"
+    },
+    {
+      "path": "reports/checkpoint005/files.txt",
+      "bytes": 621,
+      "sha256": "48a3ac69e1e2170612a140958365344df16474097746982acb65d04b4aa3a832"
+    },
+    {
+      "path": "reports/task017/README.md",
+      "bytes": 2676,
+      "sha256": "73a2c4d59bbc7deaede9278f005739407bcd8aaa3907a3c7065fd17466b91882"
+    },
+    {
+      "path": "reports/task017/closure-evidence.json",
+      "bytes": 2060,
+      "sha256": "0e8b0ba617578c88a6ce03dcf6817c138bcf1550733aebb1f87bbb7df56e2cad"
+    },
+    {
+      "path": "scripts/task013_containers.py",
+      "bytes": 5460,
+      "sha256": "ed00dd0ef909254d498813af451b21c70c9f13c904255e63e54abd59c37e2803"
+    },
+    {
+      "path": "scripts/task013_metadata.ps1",
+      "bytes": 7003,
+      "sha256": "cbf33582873077a02effd20e7c8fd45270065592940f894563537c3c4a1b3a99"
+    },
+    {
+      "path": "scripts/task013_resources.py",
+      "bytes": 5374,
+      "sha256": "2db61d58aa200e1da6c44216dd7a76771e86b263503deca77defa124c502f105"
+    },
+    {
+      "path": "scripts/task013_sample.py",
+      "bytes": 2968,
+      "sha256": "0c6474d71bb996e5af8356ceca15e92c1f72f8b59f3c6ae2431e7b95179cd948"
+    },
+    {
+      "path": "scripts/task014_beard_poc.py",
+      "bytes": 9723,
+      "sha256": "9d5ff75c626214f4256944afbfc2ad6aad269785fb4c5b626265bc23ed1207e4"
+    },
+    {
+      "path": "scripts/task014_verify.py",
+      "bytes": 2894,
+      "sha256": "95696ed9140c7e770d06b6feb4f98256fe8c68e5f48dbc4592b7dc37c039a7f1"
+    },
+    {
+      "path": "scripts/task015_integrate.py",
+      "bytes": 11683,
+      "sha256": "8f9b3dfbaa29c69642eb8211dfd52fd1190a2ffca7013a77ef596f1f76eaba81"
+    },
+    {
+      "path": "scripts/task015_rollback_copy.py",
+      "bytes": 2439,
+      "sha256": "00622c69bf9efc3b6857768a72e75631f5a00c8eb95655000c086b9b13c9d090"
+    },
+    {
+      "path": "scripts/task016_analyze.py",
+      "bytes": 6986,
+      "sha256": "97e7594a562ea4a6fdfee2b7bb372f5cc94079f730106a53305ce4d174f2972c"
+    },
+    {
+      "path": "scripts/task016_candidate.py",
+      "bytes": 7457,
+      "sha256": "e4cc098c9b61495605d60d697c8134243640d1d4923c50efbb53f4613346b38a"
+    },
+    {
+      "path": "scripts/task016_rollback_copy.py",
+      "bytes": 2480,
+      "sha256": "9de7c9440409ac2ece62890f3acce92b3a5d2bbef927f3108df7e51e8a5a8fec"
+    }
+  ],
+  "self_hash_excluded": "validation.json cannot contain its own hash",
+  "selected_total_bytes_excluding_this_record": 967724,
+  "python_ast_passed": true,
+  "json_parse_passed": true,
+  "local_markdown_links_checked": 42,
+  "known_account_and_secret_pattern_scan": "PASS; selected text contains no known local Steam account ID or private key material",
+  "manual_scope_review": "Only self-authored scripts/docs, sanitized derived evidence, user runtime screenshot; no asset stream, patch raw bytes, IL dumps, saves, registry exports or cloud cache",
+  "task017": "CLOSED — PASS; A-prime archived and final integrity verified",
+  "limits": "No production scripts or historical experiments rerun; screenshot review qualitative; raw A/B remain in chat",
+  "staged_scope_review": "Exact 20 paths; staged blobs match reviewed working files after Git line-ending normalization",
+  "whitespace_review": "git diff --cached --check reports only a pre-existing blank line at EOF in scripts/task013_metadata.ps1:94; preserved historical script unchanged. No other whitespace errors."
+}

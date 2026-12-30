@@ -1,0 +1,63 @@
+{
+  "status": "offline only",
+  "candidate_sha256": "413fd865352e1a5ed5609e10a89b5e7a3224c90e1ba65854c9d99b1097e057d6",
+  "rollback_sha256": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "companion_sha256": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "changed_bytes": 457,
+  "metrics": [
+    {
+      "texture": 119,
+      "mip": 0,
+      "changed_blocks": {
+        "1896": 50
+      },
+      "guards": 3
+    },
+    {
+      "texture": 119,
+      "mip": 1,
+      "changed_blocks": {
+        "1896": 6
+      },
+      "guards": 3
+    },
+    {
+      "texture": 119,
+      "mip": 2,
+      "changed_blocks": {
+        "1896": 0
+      },
+      "guards": 3
+    },
+    {
+      "texture": 56,
+      "mip": 0,
+      "changed_blocks": {
+        "2364": 1,
+        "968": 3
+      },
+      "guards": 108
+    },
+    {
+      "texture": 56,
+      "mip": 1,
+      "changed_blocks": {
+        "2364": 0,
+        "968": 0
+      },
+      "guards": 108
+    },
+    {
+      "texture": 56,
+      "mip": 2,
+      "changed_blocks": {
+        "2364": 0,
+        "968": 0
+      },
+      "guards": 108
+    }
+  ],
+  "alpha_preserved": true,
+  "independent_reload": true,
+  "scope": "Face01 male iris and eligible eye states only"
+}

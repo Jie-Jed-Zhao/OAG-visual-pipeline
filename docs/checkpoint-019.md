@@ -32,7 +32,7 @@
 | 05 | 艾兰 | 10944 → 10726 → 2313 → 816 |
 | 06 | 艾莉莎 · B | 9040 → 10724 → 1562 → 400 |
 
-[离线总览](../artifacts/task082/review/overview.png)与[三列对照](../artifacts/task082/review/index.html)仅留本机。Human 已接受五人六图。Stage A 的 `RUNTIME_NOT_TESTED` 是部署完成时的状态。[后续 Human 反馈](../reports/task083/runtime-acceptance.json)确认代表性实机效果优于原版，立绘偏糊，接受现状，暂不返工。清晰度根因未证实。没有逐人、逐界面、逐职业和状态的实机清单。达瑞尔与弥砂莎另有 AA 对应资源，运行时优先级未知。历史职业预览观察不能证明专像切换或全部战斗路径。
+[离线总览](../artifacts/task082/review/overview.png)与[三列对照](../artifacts/task082/review/index.md)仅留本机。Human 已接受五人六图。Stage A 的 `RUNTIME_NOT_TESTED` 是部署完成时的状态。[后续 Human 反馈](../reports/task083/runtime-acceptance.json)确认代表性实机效果优于原版，立绘偏糊，接受现状，暂不返工。清晰度根因未证实。没有逐人、逐界面、逐职业和状态的实机清单。达瑞尔与弥砂莎另有 AA 对应资源，运行时优先级未知。历史职业预览观察不能证明专像切换或全部战斗路径。
 
 ## 恢复与复核
 
@@ -43,7 +43,7 @@
 | 082 → 081 | `artifacts/task082/undo.zlib` · 140,700 | `dcdcd42fffc63b70f9d00eeca0c7704006949d67d94efa60065dce8d7af185ff` |
 | 081 → 076 | `artifacts/task081/undo.zlib` · 24,057 | `1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444` |
 
-**原版恢复**使用 `artifacts/task069/original/resources.assets` 及 `artifacts/task029/installation/original/` 中其余五件。仅在本机保留 [恢复清单](../artifacts/task083/recovery.json)、[Stage B 汇总](../reports/task083/stageB.json)、[批次交接](task083.md)及两批原始日志。`artifacts/task083/` 下的 `deploy-83b952095480430890e72497fbd7f4c2` 已由 `restore-5c2efe039efe4e5884f0c154de5441d7` 结清。旧 Task083 工具绑定 CP018、原工单及单次批次，禁止重放，不能直接当作一键安装器。
+**原版恢复**使用 `artifacts/task069/original/resources.assets` 及 `artifacts/task029/installation/original/` 中其余五件。仅在本机保留 恢复清单（仅本地）、[Stage B 汇总](../reports/task083/stageB.json)、[批次交接](task083.md)及两批原始日志。`artifacts/task083/` 下的 `deploy-83b952095480430890e72497fbd7f4c2` 已由 `restore-5c2efe039efe4e5884f0c154de5441d7` 结清。旧 Task083 工具绑定 CP018、原工单及单次批次，禁止重放，不能直接当作一键安装器。
 
 **本地依赖**　原工程根、项目 `.venv` 中已有的 Python 3.12、UnityPy、Pillow、texture2ddecoder，以及 Git。保留 076、081、082 的完整包，两级差分与白名单，选稿、包内回读 PNG、078 清单及 083 私有记录和历史脚本。详见[冻结证据](../reports/checkpoint019/evidence.json)中的 `localSHA256`、`verified.production` 和 `verified.task083`。带个人路径的入口、部署记录、大型索引和美术材料不入库。单独克隆 Git 无法重建生产包或原版备份。
 

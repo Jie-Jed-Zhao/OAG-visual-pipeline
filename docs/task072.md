@@ -19,8 +19,8 @@ HEAD 与父提交分别为 4b5db0ad1220ae4af887658cdf03bdf9f61d731d、fddfb31818
 ## 2　如何复核
 
 - [脚本](../scripts/task072_inventory.py) 只复用 023 的元数据函数、职业锚点及分桶代码。R 为 resources，Sn 为 sharedassetsn。对象键为容器和 PathID。六个容器共 85,927 个对象，14,548 个行为对象按 globalgamemanagers 的 MonoScript 映射。用当前包重新遍历，不依据历史清单缺项推断未改。
-- [Phase A](../reports/task072/inventory.json) 中 classes 的 offset 指向连续两根、FaceExtra、男四槽、女四槽和两图标。每类唯一锚点，S2:8021 +11864 数组独立核对职业集合。27 个名称、27 对根、54 个不同主图与根的组合。当前类行、树、管理器与 023 一致，043 分组、训练师、条件链一致。未新增 CharacterClass。角色模板、物品和单独附件不增加职业数。
-- [Phase B](../reports/task072/consumers.json) 从 roots 的 ids 查 renderers，再由 Sprite 查 sprites 的图集、纹理、大小、顶点及指纹。neighbors 是同纹理未纳入目标的 Sprite，非变更证据。复用 024 的 BC3 解码、网格三角形掩膜与坐标翻转，对 2,672 项比较 A/CP 的 mip0 RGBA，另 241 项按同一纹理完整流相等核验。2,913 个目标中 159 项像素不同，只有 R:3001 的 Sprite 序列化内容不同。没有做低级 mip、动画或部署回归。
+- Phase A（仅本地） 中 classes 的 offset 指向连续两根、FaceExtra、男四槽、女四槽和两图标。每类唯一锚点，S2:8021 +11864 数组独立核对职业集合。27 个名称、27 对根、54 个不同主图与根的组合。当前类行、树、管理器与 023 一致，043 分组、训练师、条件链一致。未新增 CharacterClass。角色模板、物品和单独附件不增加职业数。
+- Phase B（仅本地） 从 roots 的 ids 查 renderers，再由 Sprite 查 sprites 的图集、纹理、大小、顶点及指纹。neighbors 是同纹理未纳入目标的 Sprite，非变更证据。复用 024 的 BC3 解码、网格三角形掩膜与坐标翻转，对 2,672 项比较 A/CP 的 mip0 RGBA，另 241 项按同一纹理完整流相等核验。2,913 个目标中 159 项像素不同，只有 R:3001 的 Sprite 序列化内容不同。没有做低级 mip、动画或部署回归。
 - 所列类槽、根、主副手零件、目标纹理均解析。relations 与 alignedCandidates 中偏移为字节，后者是从 +32 起按四字节对齐扫描的候选，可能误命中整数、漏掉间接键或未映射类型。不能将每条命中都当成字段。例如 R:19653 +204 的 R:3500 与 +196 的图标指针重叠。共 57 个类似 +8 候选保留在 otherCandidates，排除计数。只把带结构或多源支持的边用于结论。
 - [Phase C](../reports/task072/production-units.json) 以根为键，poses 为组内去重身体数、实改数。跨组复用时不可直接累加。所有集合按对象键去重。槽位和根层面无未解析必需引用，运行时回退、可选资格、专属路径及非标准武器语义仍未知。
 
@@ -99,7 +99,7 @@ S2:11439 的 +508、+520、+472、+484 经 Image +88 分别落到 R:2868、3523�
 
 ## 7　有限特殊角色调查
 
-[逐偏移证据](../reports/task072/special-characters.json)。S2:8021 +44 数组列出五个固定 Character，均有 SpriteScriptableObject 链。Misasa、Selene、Elan 只作机制对照。15 个 Character 中也有测试和招募对象，不能一律当剧情角色。
+逐偏移证据（仅本地）。S2:8021 +44 数组列出五个固定 Character，均有 SpriteScriptableObject 链。Misasa、Selene、Elan 只作机制对照。15 个 Character 中也有测试和招募对象，不能一律当剧情角色。
 
 |人名证据|候选路径|能解释及不能确定的事项|
 |---|---|---|

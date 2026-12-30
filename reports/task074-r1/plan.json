@@ -1,0 +1,121 @@
+{
+ "parent": {
+  "sharedassets1.assets.resS": "8b3c674298684428ed33a8b1c2d4a684e80219b517755e29f32951407f3ae911",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "resources.assets.resS": "fbee6387cde03f5aa83c6c06592fc1c26a2890d57eebb7bc44793f06de554c57",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "identity": "0233c48e07509868ba56f613e55847e122de87d06e19b1f96710e4cbb9bc5d50",
+ "allow": [
+  "R:3656"
+ ],
+ "targets": {
+  "R:3656": {
+   "consumer": {
+    "S1:44492": [
+     "CharacterClass",
+     "Saint",
+     [
+      [
+       464,
+       "R:3202"
+      ],
+      [
+       488,
+       "R:3638"
+      ],
+      [
+       500,
+       "R:3082"
+      ],
+      [
+       512,
+       "R:3656"
+      ],
+      [
+       536,
+       "R:2718"
+      ],
+      [
+       548,
+       "R:2948"
+      ],
+      [
+       560,
+       "R:3225"
+      ],
+      [
+       572,
+       "R:3157"
+      ]
+     ]
+    ]
+   },
+   "meta": {
+    "file": "R",
+    "name": "Saintess_Portrait_Female",
+    "texture": 240,
+    "atlas": 18559,
+    "size": [
+     1300,
+     1300
+    ],
+    "translation": [
+     942,
+     1079
+    ],
+    "bbox": [
+     81,
+     450,
+     910,
+     1300
+    ]
+   },
+   "vertices": 167,
+   "pixels": "c4cf7eb20ea4522958d30024383cfce699aecfdb5fd57f34295f181e5dca408d",
+   "texture": "R:240",
+   "neighbors": [
+    "R:1514",
+    "R:1875",
+    "R:1952",
+    "R:2059",
+    "R:2420",
+    "R:2509",
+    "R:2959",
+    "R:3120",
+    "R:3137",
+    "R:3180",
+    "R:3584",
+    "R:3762",
+    "R:3823",
+    "R:3840",
+    "R:4050",
+    "R:4298",
+    "R:4333",
+    "R:4367",
+    "R:4485",
+    "R:4718",
+    "R:4743",
+    "R:4750",
+    "R:3478"
+   ],
+   "mesh": [
+    78,
+    448,
+    912,
+    1300
+   ]
+  }
+ },
+ "chosen": "C",
+ "meshHash": "0163db878c2a3a0d87a820f667caa94da121fb70497146e6e4b7d61e7fcb5b89",
+ "mips": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

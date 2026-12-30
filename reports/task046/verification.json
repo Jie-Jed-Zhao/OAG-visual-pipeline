@@ -1,0 +1,72 @@
+{
+  "task": "046",
+  "baseline": "CP013 3abb11f",
+  "state": "C",
+  "start": "2026-12-22T02:21:45.284348+00:00",
+  "end": "2026-12-22T02:24:23.798303+00:00",
+  "identicalExceptUTC": true,
+  "common": {
+    "installed": {
+      "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+      "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+      "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+      "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+      "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+    },
+    "backup": {
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6"
+    },
+    "companion": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+    "history": {
+      "43": "e3b84fd6ed4edf656dca4c87018629206aafe4463bb9bca43efb8e485fb5ef52",
+      "44": "601dca75f2b81f88d9726be57ba5bed7285dd8122f7a7a99b6288a479f5494fe",
+      "CP013": "88bbc173b1701cb6f3fc9bc94ee42a343980d2747eb87cff857642a1c99741f4"
+    },
+    "candidate": {
+      "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+      "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+      "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+      "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+      "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+    },
+    "undo": "1e9560dd8a08980afcb643e0941862f7dcde90da4acaa54d0ce0ded4a209ca27",
+    "task028Files": 97,
+    "task028SHA256": "7d2aedd820e956ddfe5f0fcc538c014f1a841f0d4854ac7f50f6d0db115c9f1f",
+    "task045Evidence": 27,
+    "task045Summary": "c3f0d08ad701752768b6b18cb7f1b20310b28c88c9464af31ddb7eb099909ebb",
+    "cp013QA": 6,
+    "cp013Images": 5
+  },
+  "summaryMatchesArchivedJSON": true,
+  "batchCanonicalSHA256": "119ddc31966dfee946d2a8266904d02e23cccf67f9f7cfcab92c367ba5d00c1b",
+  "tests": [
+    "test_bad_integrity_and_log_failure (test_task042.Recovery.test_bad_integrity_and_log_failure) ... ok",
+    "test_changed_candidate_and_build (test_task042.Recovery.test_changed_candidate_and_build) ... ok",
+    "test_copy_failure_with_persistent_log_loss (test_task042.Recovery.test_copy_failure_with_persistent_log_loss) ... ok",
+    "test_diagnostic_import (test_task042.Recovery.test_diagnostic_import) ... ok",
+    "test_evidence (test_task042.Recovery.test_evidence) ... ok",
+    "test_failed_restore_is_not_success (test_task042.Recovery.test_failed_restore_is_not_success) ... ok",
+    "test_log_loss (test_task042.Recovery.test_log_loss) ... ok",
+    "test_normal (test_task042.Recovery.test_normal) ... ok",
+    "test_post_replace_mismatch (test_task042.Recovery.test_post_replace_mismatch) ... ok",
+    "test_retry (test_task042.Recovery.test_retry) ... ok",
+    "test_rollback_binding (test_task042.Recovery.test_rollback_binding) ... ok",
+    "test_unknown (test_task042.Recovery.test_unknown) ... ok",
+    "test_bound_record_change (test_task046.Deployment.test_bound_record_change) ... ok",
+    "test_index_substitution (test_task046.Deployment.test_index_substitution) ... ok",
+    "test_missing_or_changed_evidence (test_task046.Deployment.test_missing_or_changed_evidence) ... ok",
+    "test_original (test_task046.Deployment.test_original) ... ok",
+    "test_repeat_checks_and_failed_attempts (test_task046.Deployment.test_repeat_checks_and_failed_attempts) ... ok",
+    "test_import_and_default (test_task046.Probe.test_import_and_default) ... ok",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 18 tests in 7.748s",
+    "",
+    "OK"
+  ],
+  "source": "Human / Task046 scoped runtime acceptance, see docs/task046.md"
+}

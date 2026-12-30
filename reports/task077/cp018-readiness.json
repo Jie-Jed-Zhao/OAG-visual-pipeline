@@ -1,0 +1,91 @@
+{
+ "utc": "2026-12-27T08:03:15.974054+00:00",
+ "assessment": "READY_FOR_HUMAN_DECISION",
+ "scope": "Task077 M3-4 P1 integrated appearance",
+ "official": "CP017",
+ "commit": "4b5db0ad1220ae4af887658cdf03bdf9f61d731d",
+ "baseline": "1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11",
+ "checkpointCreated": false,
+ "checkpointAuthorized": false,
+ "proposedPackage": "artifacts/task076/package",
+ "identity": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444",
+ "fullPackage": {
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+  "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+  "sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+  "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+  "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4"
+ },
+ "productionParent": "66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c",
+ "currentInstallation": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+ "independentBackup": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+ "saveIntegrity": "STAGE_B_UNCHANGED",
+ "installationOperationsPending": [],
+ "offline": {
+  "humanAccepted": true,
+  "generalStatic": "98/98",
+  "maleAlternateBald": "separate",
+  "classSexStatic": 54,
+  "classSexBattle": 54,
+  "attachmentGroups": [
+   "NinjaMask",
+   "DragonKnightHelmet",
+   "TowerKnightHelmet",
+   "WitchHat"
+  ],
+  "protectedAttachmentSprites": 11,
+  "correctedStatic": 24,
+  "correctedBattleSets": 20,
+  "changedSprites": 204,
+  "verifiedResumeEvidence": 28,
+  "verifiedPlanDependencies": 18
+ },
+ "weapons": {
+  "decision": "Retain existing independent weapon resources",
+  "equipmentObjects": 89,
+  "kits": 75,
+  "independentSprites": 162,
+  "defaults": 13,
+  "changed": [],
+  "specialCheck": "R:2900 object and R:545 stream"
+ },
+ "runtime": {
+  "source": "Human",
+  "verdict": "PASS",
+  "representative": true,
+  "exhaustive": false,
+  "evidence": "reports/task077/runtime-acceptance.json"
+ },
+ "limits": [
+  "No exhaustive claim for all class, equipment, animation or occlusion combinations.",
+  "Target class preview does not establish every promoted state or special attack path.",
+  "P2 special assets outside this P1 assessment."
+ ],
+ "recommendation": "No blocking issue found within the accepted scope. CP018 requires separate Human authorization.",
+ "sha256": {
+  "reports/task077/stageA.json": "eed8b19876fc366adb67c7e3ae1c3a4891efb23a55495aea2dfc194e105b5a7e",
+  "reports/task077/handoff.json": "f14e81003d6fc5ab19163922a39dec22c8b23d7bb646758d24f7d2e21e9dba81",
+  "reports/task077/evidence.json": "ff3f66142bfc5c07c1210eb6fae90d34cec6b949405e267be171349f8d99a2b1",
+  "reports/task077/rehearsal.json": "d98de501483c790b348676aa813c95146e017dba9d6839943a16623a4d01c96d",
+  "reports/task077/runtime-acceptance.json": "b52d655cccbfca09d378d006628cb2d44575e57a3bdab5224d9ee3d86e98e7bb",
+  "reports/task077/stageA-preservation.json": "377787c804075f20ef1f97bbd089306cc87b56d1d5d63870f25fa9e3ee18c275",
+  "reports/task077/stageB.json": "3e47efe984acb643159681332e91ecf156574f086425634ae001901570a9eaa0",
+  "artifacts/task077/recovery.json": "74b966a20c6c8182a8e06edc15500914c284d19db130917e240544c011e33247",
+  "artifacts/task077/deploy-4346543626a5483d9b83141ab75212c4/readback.json": "1b620dd8c852a57edb8ce3535af495e60d30e2368a8b4c654d9beda9e49297ed",
+  "artifacts/task077/restore-bc5350c05d2544a58cf6e3ba29d89f45/readback.json": "5ba6bbf95626ada106f65c2e0d5b841953f4bfcbfcc3c14273967da32ef2e34a",
+  "artifacts/task077/restore-bc5350c05d2544a58cf6e3ba29d89f45/result.json": "df1471c0b6bd89436df86728d2e6e1bd332547882b07ab565dbafc1d327b0807",
+  "reports/checkpoint017/evidence.json": "0139d83a386eafd39b3fda7a58b6c649dc2b24093a21030beb3cf729934e4137",
+  "reports/task072/inventory.json": "e4b898710f14c7091836510e9940b657f2fcf1a50cf5c570f987fe131c034a4d",
+  "reports/task075/ledger.json": "f1660b7ecd87cb42ea4f8701dd1b409da9ce72934bf15338cb4174db036baee5",
+  "reports/task076/ledger.json": "1d3782577d7c3296841066e7215edef62962a0dcc8823664ebb55814db3afb2c",
+  "reports/task076/build.json": "fcd1796e8959fc62a562969c1e5b22f607646ff585872502f3e9cdb21a3e2195",
+  "reports/task076/audit.json": "132ace1674249ebb663d50711d6e413fb6ee449ec22555313c962545e638980c",
+  "reports/task076/plan.json": "d528d19be7fac219c7780f4750f3b1dae393b2202218e0c3241860db20104fb8",
+  "reports/task076/replay.json": "b194f3ad4c27f01efefac2470ddd61efe4021b9c9816a0c02da1c4f2a7e0e014",
+  "reports/task076/reverse.json": "5ad5805453665e270e1aa8a70334b3cae42751e654bc5421e5ccbc1a0da9a148",
+  "reports/task076/resume.json": "6935dd9b91a291b7ad28a62f72d29002c37171031f71f952ad5e66fb7c0638e8",
+  "reports/task076/weapons.json": "4cb5ce991c0adc1cbcb63d3489089309ed555116020578caffbf5619b4bacfeb",
+  "reports/task076/fingerprints.json": "70fd753982134e4a3ca101bcfacc66d030f97f8ca453fd572bb98bcfef766c6f"
+ }
+}

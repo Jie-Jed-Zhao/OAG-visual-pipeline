@@ -1,0 +1,122 @@
+{
+ "parent": {
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c"
+ },
+ "candidate": {
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f"
+ },
+ "requiredCompanion": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+ "fullPackage": {
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25"
+ },
+ "package": "artifacts/task064/package",
+ "official": "CP016",
+ "humanSelection": "063 Mage B, not C",
+ "pendingHuman": [
+  "FH36 A-D",
+  "Mage B production"
+ ],
+ "humanAccepted": false,
+ "gameVerified": false,
+ "deployed": false,
+ "checkpoint": false,
+ "status": "offline verified",
+ "changes": {
+  "R:3001": [
+   "Mage",
+   "garment",
+   "063 B only"
+  ]
+ },
+ "totals": {
+  "MH": "27/27",
+  "FH": "29/29",
+  "hair": "56/56",
+  "general": "91/98"
+ },
+ "fingerprints": 2693,
+ "extended": 81,
+ "battleControls": 340,
+ "changedBattle": 0,
+ "mageProduction": true,
+ "hairProduction": false,
+ "reverse": [
+  "063",
+  "062",
+  "059",
+  "058 r3",
+  "055",
+  "CP016"
+ ],
+ "companionRestored": true,
+ "regression": 18,
+ "protected": true,
+ "externalCostUSD": 0,
+ "review": {
+  "artifacts/task064/review/01.png": "57073e5377e49b6741c70d3dc148fbadd7876908cd22816f7d1c581fb840fed5",
+  "artifacts/task064/review/02.png": "03d8706b476a1f5726b1b21058f086c5ec0006b0798b124d484f7649bbc756d0",
+  "artifacts/task064/review/03.png": "fbc9e960bfb00bc709efffcf3b86bfd272760e2d340b099f2f64a368caa01d4a",
+  "artifacts/task064/review/04.png": "a01aa728a74f2678ea4a32961476fdf1cc85b9157c98ef22e3af1e657314dcb9",
+  "artifacts/task064/review/05.png": "4a608d9a1e547d0b8f4640af791c3f13fb0c452d9ba47a413e40dbaf1117c4e6",
+  "artifacts/task064/review/06.png": "6a5c6c746d3eba4acab0d58d078f18f529ed6b94a2f152516954fd4e0ecf9599",
+  "artifacts/task064/review/07.png": "520b887056774bcd6f303f783a97eb98990d0596fa8f1f3b4bf52c56b9f5a1e9"
+ },
+ "SHA256": {
+  "artifacts/task064/review/01.png": "57073e5377e49b6741c70d3dc148fbadd7876908cd22816f7d1c581fb840fed5",
+  "artifacts/task064/review/02.png": "03d8706b476a1f5726b1b21058f086c5ec0006b0798b124d484f7649bbc756d0",
+  "artifacts/task064/review/03.png": "fbc9e960bfb00bc709efffcf3b86bfd272760e2d340b099f2f64a368caa01d4a",
+  "artifacts/task064/review/04.png": "a01aa728a74f2678ea4a32961476fdf1cc85b9157c98ef22e3af1e657314dcb9",
+  "artifacts/task064/review/05.png": "4a608d9a1e547d0b8f4640af791c3f13fb0c452d9ba47a413e40dbaf1117c4e6",
+  "artifacts/task064/review/06.png": "6a5c6c746d3eba4acab0d58d078f18f529ed6b94a2f152516954fd4e0ecf9599",
+  "artifacts/task064/review/07.png": "520b887056774bcd6f303f783a97eb98990d0596fa8f1f3b4bf52c56b9f5a1e9",
+  "artifacts/task064/hair/BF.png": "5b271557fe25dd2f4a84dcb432626210c63ba0fa628a2657e314da6a54f87694",
+  "artifacts/task064/hair/BH.png": "0053831f852f427662fe94b48bb83989748e9ce019f135ba1bdd14aebc56c936",
+  "artifacts/task064/hair/BS.png": "02be4e243e409cc41bef4d10ee21d35cdaa35601f07773d47688824944212f44",
+  "artifacts/task064/hair/CF.png": "3f05eaf694064618eb517462793036a7b7f37c496f2d2e3bf5f4c3c18e5a565d",
+  "artifacts/task064/hair/CH.png": "db4e000a69766a6a8aabbce157fda703ed6bcc418ef16b5a2829cd4e7a7fe11b",
+  "artifacts/task064/hair/CS.png": "e55d533497ba81ae1f196297c2307a3d16e16fe9a121dcdf38c2e92ef85f5b50",
+  "artifacts/task064/hair/DF.png": "2dfa422d9e91893703fa20288c95b19c81db578d27fb48262a00682864132d30",
+  "artifacts/task064/hair/DH.png": "fc8889d686ba2573908482191c3630d4db80814777f6f03b99a6e4583733aa30",
+  "artifacts/task064/hair/DS.png": "5405b38cd9e1a0b14ccd77828cbb97e9b32fdc630cb9c722676146c4aeb5880f",
+  "artifacts/task064/allow.json": "fd29533f829623c3b7fb06193b94204f194a056f4b5afed6852c7a9cd4f81d2c",
+  "artifacts/task064/audit.json": "9086545e88164019f925e1ebe4e429f42a83c54d0d2ca88a01be1601980a25a4",
+  "artifacts/task064/build.json": "e54a845c80ab4790e4353b9136497214a18ba84ffc988828984f46c5911f520c",
+  "artifacts/task064/recovery.json": "3b8053311a02f0c2ba4d00257e8b56563493f80c85ef439429a47602ed3b6d30",
+  "artifacts/task064/resources.assets.resS.undo": "acbd15cd5f59df92c109b36286162a32a39a44e2fc0ddeaf5e581846cc43a2d8",
+  "artifacts/task064/resources.assets.undo": "bcbec4975aab614d816b03004b002bcabaf7ebcdafeef493254164b6677462a2",
+  "artifacts/task064/control.png": "c93def5c34d1651dca0355b7077c03834f341d76c7a0a2dfc071885a340c5ac8",
+  "artifacts/task064/native.png": "81766edc6d90a57d2e3bb97d12b75f34541a66fd0d4784cada2090d67a67ca9c",
+  "artifacts/task064/R_3001.png": "657938d9750fbc9bfb094b69ef2246c676aac87b8c36b4ff924c7bc39ab6d1b2",
+  "reports/task064/after.json": "5b40175ce7d12dd3ac95026c2524772c0945eb60c6eeb3025c97b6b905223896",
+  "reports/task064/before.json": "2ef5f87f922daadaedeb6fecae1585da094c168689d607db4b1db5c9950a985d",
+  "reports/task064/coverage.json": "2a68b029d095984fb6b7604e948c0252ae2f6b57d09bcbb1b9c1542d86cccac6",
+  "reports/task064/dependencies.json": "186962ae1fa06ec0cfd0943a931bfb8bd4469e2cdb620eec1dfd0c86c2f112df",
+  "reports/task064/errors.json": "d318713ac2f636910f8b9051e20c870ea1c25a1e87fa16c5041ab39b9f5850fa",
+  "reports/task064/fidelity.json": "953ce91302b058a67cd4cf3a66fcbaeddead756a7c01d37198df5733cabd2377",
+  "reports/task064/hair.json": "8cdaa00c64922133ff3f2db431daf2067860f5d3669340fad5ba8f926a51661f",
+  "reports/task064/mips.json": "9f6f194c1db57dd5e733c3d91405bb704fb8d2a50ba0a741dfca9c4d4861bb53",
+  "reports/task064/review.json": "855acf51cde13f2be05f5685a1f9dd4e24f2897441dd1507070fa98a94deae57",
+  "reports/task064/regression.txt": "4beabfb2839f5a4b2653b4a8e6240bf81f1fa14b7247bd27f63c09f70048390f",
+  "scripts/task064_audit.py": "3553c42b87ab9b74093cfc027594c7efc93988cd256524da07f851e92109838a",
+  "scripts/task064_base.py": "4dc20ea325e10ab05a47771e403968924d58281c75ca1e5492a0e1e4674e7035",
+  "scripts/task064_build.py": "6bb73d6c61e861b32e4fa6a97ecfedaf7a66125a40df6848cc5b27c57c69d5f6",
+  "scripts/task064_finish.py": "788cac620324451ee3ed4684f00862205bc801ecb19d720c61f60c7d28080e3f",
+  "scripts/task064_hair.py": "90ccf5c5b8add3a0c61471f621de924244d935c0bc8d246018ecd100b3a178d7",
+  "scripts/task064_mips.py": "82667de2be30b48424b770d68e2cceee7edb9428de936c4f3ab6dd8841084e10",
+  "scripts/task064_plan.py": "ed58f0433dbce0597cb10beb619712cf9e5a0e6d5eed312d3900def4dc51aa73",
+  "scripts/task064_review.py": "650add98b1ccf482e26ac0b4bf7289a2ead8c2f7d6307d99609d1fd44afcaa57"
+ }
+}

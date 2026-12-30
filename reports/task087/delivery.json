@@ -1,0 +1,83 @@
+{
+  "run": "r01",
+  "head": "6e4481f0d74635638265f34dcdb8cf472c88c1f9",
+  "sourceHashes": {
+    "main.cpp": "0fff076fd2fd52218688515ecfe7687f2ccca67c144dd357fcd435a4901a0f33",
+    "layout.hpp": "43025833bdcf809470bb835f22f644dd083e967e0f6e7bdeabc80459a6290768",
+    "journal.hpp": "6ffee0353125f54b681d13a19998e8fe520a415268cbf9a3926b840c13853ef2",
+    "pack.hpp": "8ab6347ad73d3d06bafb4ae100fdf5ae2fb9c0044c011edc229ab8e947d5bcb5",
+    "resolver.cpp": "40abf956927c3b7c4ff63bda2b8f1eb5d89ee592c2b3164861aef6814277d3e6",
+    "cases.py": "da11f84970f0ce6b95d22c62a33d2b1e0e137fd4f974b2dee32ee27034af378d",
+    "build.py": "b1a0450974eda9dd986e66f03682b74c52142e3d6a44962def48e559f4a601bc",
+    "verify.py": "d5f417354f8651536eaa418829f261130058c2d3574f8fe0f584bfa6ceec5478",
+    "README-ZH.txt": "2725109d2bcec57f024a38dca97abc27f03454625293176887d6ca3cc4995fbb",
+    "deliver.py": "7dc7b7b60cd01271cd299d6cd486b3aeeae2ec780db923ec62427697bb7ca0a1"
+  },
+  "tests": {
+    "small": "a168edf813e70ed72151d4fde5a204ea2d4680c2e02daed6077a07d579174f10",
+    "full": "3978311897aba33c6e61ff51dc48c52d2f76b16848066a4e360faf7b89bf8f9b"
+  },
+  "inventory": {
+    "sha256": {
+      "A.pack": "b2ea3dd3c6b5b7b1fc7fd702d1b8fcbe9b7b584e26bd65c37dadc12d233a99d1",
+      "Install.exe": "dab07f71c5990da6862ff713953026376504af71feb18d46f4e69551e9cb08fb",
+      "README-ZH.txt": "6412e213d33ee362275ebc78ce2d129763147fd9207aef12acbcf4e523aa57e5",
+      "T.pack": "6eaa17fd7a8cdc3edc30a8a28d32fe723781218f39e91d7b4bb8fdd140ec3dc9",
+      "Uninstall.exe": "76542f39c01485893d012613a77766e65c3ff1028ab34f9fb2953aeaa4029849"
+    },
+    "sizes": {
+      "A.pack": 2125725460,
+      "Install.exe": 267776,
+      "README-ZH.txt": 2057,
+      "T.pack": 2125725460,
+      "Uninstall.exe": 267776
+    },
+    "ids": {
+      "A.pack": [
+        11863759483262613814,
+        281474976767721,
+        2125725460,
+        1798422209946020200
+      ],
+      "Install.exe": [
+        11863759483262613814,
+        281474976767718,
+        267776,
+        1798422204136243300
+      ],
+      "README-ZH.txt": [
+        11863759483262613814,
+        281474976767720,
+        2057,
+        1798422204168207700
+      ],
+      "T.pack": [
+        11863759483262613814,
+        281474976767722,
+        2125725460,
+        1798422215852078000
+      ],
+      "Uninstall.exe": [
+        11863759483262613814,
+        281474976767719,
+        267776,
+        1798422204155980000
+      ]
+    },
+    "aggregate": {
+      "A": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+      "T": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e"
+    }
+  },
+  "totalBytes": 4251988529,
+  "realInstallation": "NOT_RUN",
+  "finalExecutions": 0,
+  "status": "PORTABLE_READY",
+  "path": "__WORK_VOLUME__\\OAG-Portable",
+  "directoryID": [
+    11863759483262613814,
+    844424930189050
+  ],
+  "finalFilesReopened": 5,
+  "inputsReverified": true
+}

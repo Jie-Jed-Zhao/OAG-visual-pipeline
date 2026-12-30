@@ -59,6 +59,6 @@
 
 以项目虚拟环境加 -B 运行 scripts/task056_*.py，顺序为 base、study ABCD、pilot、study E、plates、verify、summary。已完成组按摘要复核跳过。每层从 CP016 用原笔法复现 055 画稿，逐字节对照留存图。将实验与复现画稿的 RGB 差加到解码后的 055 对应层，越界限幅，MH03 前发差值对齐上移 8 像素，沿用序列化 alpha。这样各组共享原压缩残差。未模拟重新编码，替换仅在内存中进行。
 
-[90 张样本](../artifacts/task056/samples/) · [40 张实验图层](../artifacts/task056/layers/) · [样本哈希、指标与余量](../reports/task056/experiment.json) · [摘要及审阅图哈希](../reports/task056/summary.json) · [恢复记录](../artifacts/task056/resume.md)。
+90 张样本（仅本地） · 40 张实验图层（仅本地） · [样本哈希、指标与余量](../reports/task056/experiment.json) · [摘要及审阅图哈希](../reports/task056/summary.json) · [恢复记录](../artifacts/task056/resume.md)。
 
 新西兰夏令时 20:22:09 建档，20:22:34 核准基线，20:23:25 开始 A–D，20:24:15 完成 E，20:25:36 完成样本验证，20:26:04 完成基线复核。Gemini 无请求、无未决、费用 0 美元，人工阻塞 0。未生产正式包、部署、读档、改战斗或提交。未建 CP017，未开始 Task057。

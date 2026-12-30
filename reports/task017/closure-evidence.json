@@ -1,0 +1,38 @@
+{
+  "status": "CLOSED — PASS",
+  "basis": "A/B/A-prime visual observations plus deployment/restoration and final read-only byte checks",
+  "final_check_time_utc": "2026-12-08T06:04:21.876145+00:00",
+  "original_installation_sha256": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "companion_assets_sha256": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "portrait_result": "PASS",
+  "battle_editor_preview_result": "PASS",
+  "restored_visual_result": "PASS",
+  "save_files_checked": 4,
+  "all_save_files_byte_identical_to_predeployment": true,
+  "cloud_cache_byte_identical": true,
+  "save111_cloud_cache_hash_match": true,
+  "new_save_domain_files": 0,
+  "changed_non_save_categories": [
+    "Unity player logs",
+    "Steam appmanifest",
+    "Two Unity player session registry values"
+  ],
+  "direct_save_edit_or_restore": false,
+  "diagnostic_patch_installed": false,
+  "A_prime_sha256": "4ec1a6ed50344ee6929e97b294a58593203916fcfcce04522621b03a071ec72c",
+  "private_audit_records": "Retained locally; excluded from checkpoint (save paths/hashes, account identifiers, logs, settings backups)",
+  "source_evidence_hashes": {
+    "final-integrity.json": "8a20db4306369f3a1513836c1c77353a83aeb093739189e01a029d166f6642dc",
+    "post-observation.json": "9bcd9dff52737f14801fc59b1fb0717dc305103f5afee97bbe7975eaa1831b78",
+    "human-observation-b.json": "a8b0f44cd3275a57dbab3faf080bcfb504a5dca4eeaaa8bc6fb44b085d5715bc",
+    "deploy-bd6362eb556c49ed8f0bd4f3658d46c8.json": "5d31357dd8f547e153786d385391658b1613f6e5db1fcd94a825fe3030ab1fce",
+    "restore-01bd1dd8fa034b4e970aeecf594d59d7.json": "a7a43f125a23737b8d4926408d8d5b1de24570a76cd7b01ce87650b415f95d98"
+  },
+  "limitations": [
+    "Actual combat untested",
+    "Exact saved resource ID not independently decoded",
+    "Qualitative screenshots; no aligned pixel diff",
+    "Runtime shader/LOD and cross-resolution behavior not generalized",
+    "A/B original attachments remain in chat; A-prime archived locally"
+  ]
+}

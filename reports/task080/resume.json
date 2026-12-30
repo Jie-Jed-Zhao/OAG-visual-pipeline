@@ -1,0 +1,140 @@
+{
+  "task": "Task080",
+  "head": "3b1787b7365a70cb5a320069c6beac8d20441baa",
+  "baseline": "CP018",
+  "target": "S2:9040 → S2:10724 → S2:1562 → S2:400",
+  "inputs": {
+    "AGENTS.md": "92786f2b717906fc103bb86820471dd3e1166e7178d8eda26e67dfe6dcc2d63f",
+    "docs/current-state.md": "cbcc6289d17307bbca4d69bc38d8bac01802ac694d830720946f3cdfa083a78a",
+    "docs/task079.md": "bd88e8457f1de795a58ffa1aa7d9d35a6466822904f6de9e1e8ae75c1173af5d",
+    "reports/task079/art.json": "87ee6d35ea4972daf1e31543ef2aa78fbfb8f642d96dfb2023cb38964cfa70b3",
+    "reports/task079/review.json": "7d633c54ff4fcf2e478612b6bc68cdc85b21dc6d1cdde6b3192fa2e8ecce299b",
+    "reports/task079/resume.json": "84836103d25d688dcb50ad1373762e0ca257937f9e14c34bce0dc0a8fc034350",
+    "scripts/task079_art.py": "5b526a1f9f10a6dc6f8ec01ff4ee0cd8aee7135795a9ab05a1b0ec300df0ceb3",
+    "scripts/task079_review.py": "dc149c2bf05a8e94bccd3a3f7759aefc1a1daac8150e7e0534d70728ae9418f1",
+    "artifacts/task079/selected.png": "7e919d7f2c7a66aed10aafa1437eeec03eceba59f87aa4743fee0ccb94aa97ea",
+    "artifacts/task079/source.png": "75815ab54484dabb851e49374be25654b57f882d87cb9d6463bc2537f0720fda",
+    "artifacts/task079/review/reloaded.png": "69413025140f35e9944c25143addb793432ff1027e1563da415d074e752931cd",
+    "artifacts/task078/review/img/pose_9040.png": "86823d0d3fac96fcf46c52c7979244b5cc785d7dc674ffa0988b5e31e369b34b",
+    "artifacts/task079/review/style-mage.png": "1b7f99476f90da147468d0e2cc6f1ef426b6a34b6b9c3dfe258cf4fded1dec0a",
+    "artifacts/task079/review/style-bishop.png": "2b3cb9a55b59754f5af1dd072cef1f328cdda695fc64beae0c56a0e09b7d2aab"
+  },
+  "outputs": {
+    "artifacts/task080/B.png": "4abb197ad48ae9b412f2d9d729d2a6facf3d438aa3af670b11ccea0ab061c195",
+    "artifacts/task080/C.png": "6bd02bf2b863af45ac6890582b871bbc88208fe3f8d33b999fd8a6ae7932142c",
+    "scripts/task080_art.py": "5c33ab94a7b2e5aed93a5c77980fe9908b4fbeddc81ddc1aafd6493ca18032c1",
+    "scripts/task080_review.py": "602d3c55f702c9e1b6c4f52a352ae90c5ba6a84144879f034ea15d88240c48ae",
+    "artifacts/task080/review/daily.png": "53fbb3a4dbab415a3177cdde5f54a16bff455b1e8ed14cbbd5cd359ccbcfad09",
+    "artifacts/task080/review/faces.png": "d201ed9b4f8617d205f342cad0296814bb6f5ed07a8eff6a3ec779b33a6b4247",
+    "artifacts/task080/review/small.png": "59660f3f6ea3a1dbb1d2fa09c95f70ea09d988a7fb708a233a2155369158f532",
+    "artifacts/task080/review/identity.png": "62418eafdbe88b1d6025d2754adda9b689c42e57f8838c7601031dda9e290f9b",
+    "artifacts/task080/review/style.png": "29a96fb9ea560cd915b8b181c9fd93cfeab8da160cc01b282217fe8c76f816ca",
+    "artifacts/task080/review/compression.png": "df184037d5ff052c532fbbbc6cd930739684fbebfdcb503d41c08c6032379a74",
+    "artifacts/task080/review/index.html": "75e452f61bb3b79dc3cd0e28ecacf877acd9aee289c26d58df71e17a27b138fe",
+    "reports/task080/review.json": "9eb75ab5dd7a4868d6c40bef5804650258ed91abd89744fb08406a7da0c41416",
+    "docs/task080.md": "d4a2f714da6ef0f16901eb475f899bbe823d7d044198fec1fb5db80ba6a594b3",
+    "scripts/task080_study.py": "237e1a14ac687239ae0c3d0bdc6496856189ccca8580bb9b91e6dad8ffed58ad"
+  },
+  "completed": [
+    "inputs",
+    "B",
+    "C",
+    "review",
+    "finish"
+  ],
+  "remaining": [],
+  "checks": {
+    "inputs": {
+      "hashMatch": true,
+      "sizes": {
+        "A": [
+          1024,
+          1024
+        ],
+        "original": [
+          1024,
+          1024
+        ],
+        "reloaded": [
+          1024,
+          1024
+        ],
+        "pose": [
+          310,
+          400
+        ],
+        "mage": [
+          512,
+          512
+        ],
+        "bishop": [
+          512,
+          512
+        ]
+      },
+      "alphaEqual": true
+    },
+    "B": {
+      "rgbBox": [
+        363,
+        352,
+        558,
+        533
+      ],
+      "pixels": 20639,
+      "alphaDifference": 0,
+      "hiddenRGBDifference": 0,
+      "handDifference": 0,
+      "artScript": "144b88aab3f88659c534aff3875975052b6e66d3a8761434cca870e48d8f4cfd"
+    },
+    "C": {
+      "rgbBox": [
+        331,
+        269,
+        596,
+        620
+      ],
+      "pixels": 60353,
+      "alphaDifference": 0,
+      "hiddenRGBDifference": 0,
+      "handDifference": 0,
+      "artScript": "5c33ab94a7b2e5aed93a5c77980fe9908b4fbeddc81ddc1aafd6493ca18032c1"
+    },
+    "review": {
+      "links": 9,
+      "images": 6,
+      "labels": true,
+      "alphaIdentical": true
+    },
+    "finish": {
+      "docLinks": 15,
+      "handoff": true
+    }
+  },
+  "startedUTC": "2026-12-27T10:31:16+00:00",
+  "timesUTC": {
+    "inputs": "2026-12-27T10:32:50.126663+00:00",
+    "B": "2026-12-27T10:35:18.536449+00:00",
+    "C": "2026-12-27T10:39:52.110276+00:00",
+    "review": "2026-12-27T10:41:26.978241+00:00",
+    "finish": "2026-12-27T10:42:19.613243+00:00"
+  },
+  "elapsedSeconds": 664,
+  "validation": "ART_STUDY_READY",
+  "outstanding": [
+    "HUMAN_SELECTION_PENDING",
+    "PACKAGE_NOT_BUILT",
+    "RUNTIME_NOT_TESTED"
+  ],
+  "externalCost": 0,
+  "check": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task080_study.py check",
+  "next": "本轮结束，仅交接审图。",
+  "commands": {
+    "inputs": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task080_study.py inputs",
+    "B": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task080_study.py B",
+    "C": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task080_study.py C",
+    "review": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task080_study.py review",
+    "finish": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task080_study.py finish"
+  },
+  "reuse": "task080_art.py 在 Task079 原分层上局部重绘。task080_review.py 统一裁切和采样。只读核验后仅续首个未完成阶段。已有不同内容时停止。"
+}

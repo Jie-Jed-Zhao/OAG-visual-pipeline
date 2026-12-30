@@ -1,0 +1,18 @@
+{
+  "time_utc": "2026-12-09T10:17:47.705653+00:00",
+  "target": "__GAME_VOLUME__\\Steam\\steamapps\\common\\Our Adventurer Guild\\Our Adventuring Guild_Data\\sharedassets2.assets.resS",
+  "companion": "__GAME_VOLUME__\\Steam\\steamapps\\common\\Our Adventurer Guild\\Our Adventuring Guild_Data\\sharedassets2.assets",
+  "candidate": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task020\\runs\\candidate-v2\\package\\sharedassets2.assets.resS",
+  "backup": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task020\\install-backup\\sharedassets2.assets.resS",
+  "original_sha256": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+  "candidate_sha256": "68bf128c27fa9335e10922082f9d1137ced6ca0d874d5551ceb1d0e4613b499f",
+  "companion_sha256": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+  "bytes": 451186736,
+  "free_bytes": {
+    "__GAME_VOLUME__/": 262934589440,
+    "__WORK_VOLUME__/": 519809671168
+  },
+  "installation_written": false,
+  "save_files_touched": false,
+  "source_and_backup_verified": true
+}

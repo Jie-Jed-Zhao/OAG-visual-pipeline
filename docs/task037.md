@@ -28,9 +28,9 @@ M 男，F 女。组件 H 发型、F 五官、B 胡须。编号来自资源引用
 
 ## 工程边界与恢复
 
-直接使用 [Task036 五文件包](../artifacts/task036/package)。[批次](../artifacts/task037/batch.json)核对 CP012 父哈希和新包。仅 sharedassets2.assets 及配套纹理流相对 CP012 有变化。引用 [Task036 重载](../artifacts/task036/check.json)和[回归](../artifacts/task036/audit.json)，九件保留图与 26 张战斗图匹配 Task035，八件返工。静态换色与动作分支是离线证据，实际动画、界面序号和共享角色显示待 Human 确认。
+直接使用 Task036 五文件包（仅本地）。[批次](../artifacts/task037/batch.json)核对 CP012 父哈希和新包。仅 sharedassets2.assets 及配套纹理流相对 CP012 有变化。引用 [Task036 重载](../artifacts/task036/check.json)和[回归](../artifacts/task036/audit.json)，九件保留图与 26 张战斗图匹配 Task035，八件返工。静态换色与动作分支是离线证据，实际动画、界面序号和共享角色显示待 Human 确认。
 
-[本轮清单](../artifacts/task037/installation/recovery.json)与[演练及落盘日志](../artifacts/task037/installation/)使用 Task029 原版备份。模拟三项替换后中断和五项完整替换，两次均恢复原版。底层日志沿用 deploy29、restore29，按目录和目标路径区分演练与安装。Task036 undo 仅回到 CP012，不能用于恢复实际安装。
+本轮清单（仅本地）与演练及落盘日志（仅本地）使用 Task029 原版备份。模拟三项替换后中断和五项完整替换，两次均恢复原版。底层日志沿用 deploy29、restore29，按目录和目标路径区分演练与安装。Task036 undo 仅回到 CP012，不能用于恢复实际安装。
 
 现场结束后关闭游戏，从项目根目录执行以下恢复命令。需能完整枚举进程并写入目标安装目录。若发现未知哈希，停止替换并核对清单。
 

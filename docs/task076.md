@@ -2,7 +2,7 @@
 
 **离线交付完成　·　OFFLINE_VERIFIED　·　INTERNAL_ART_REVIEWED　·　待 Human 美术验收　·　RUNTIME_NOT_TESTED**
 
-[四图审阅入口](../artifacts/task076/review/index.html)　[推荐六件包](../artifacts/task076/package/)　[逐套台账](../reports/task076/ledger.json)　[例外](../reports/task076/exceptions.json)　[恢复记录](../reports/task076/resume.json)
+[四图审阅入口](../artifacts/task076/review/index.md)　推荐六件包（仅本地）　[逐套台账](../reports/task076/ledger.json)　[例外](../reports/task076/exceptions.json)　[恢复记录](../reports/task076/resume.json)
 
 ## Human 最短路线
 
@@ -63,7 +63,7 @@
 
 ## 验证、例外与恢复
 
-[输入](../reports/task076/input.json)　[前置白名单](../reports/task076/plan.json)　[引用](../reports/task076/references.json)　[构建](../reports/task076/build.json)　[指纹](../reports/task076/fingerprints.json)　[审计](../reports/task076/audit.json)　[逆差分](../reports/task076/reverse.json)　[正反重放](../reports/task076/replay.json)
+[输入](../reports/task076/input.json)　[前置白名单](../reports/task076/plan.json)　引用（仅本地）　[构建](../reports/task076/build.json)　指纹（仅本地）　[审计](../reports/task076/audit.json)　[逆差分](../reports/task076/reverse.json)　[正反重放](../reports/task076/replay.json)
 
 - 正式 CP017 提交 `4b5db0ad1220ae4af887658cdf03bdf9f61d731d`。核验 070、074-R1、075、安装与独立恢复源。直接父包仅用 075，身份 `66349412f7cffe03e53d13ebbabd6f6121ee0d1256f8e97d112f41897a134c1c`。六件身份是按文件名排序、紧凑 JSON 编码的文件 SHA-256 表再取 SHA-256。
 - **076 六件身份** `1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444`。只变 resources.assets.resS 和 sharedassets1.assets.resS。三个序列化文件及 sharedassets2.assets.resS 原样。保留 Mage B、全部网格、枢轴、骨骼与装备引用。安装和 029/069 原版恢复源均为 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。

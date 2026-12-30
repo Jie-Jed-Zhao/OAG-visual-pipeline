@@ -1,6 +1,6 @@
 # Task065 · 通用胡须生产与覆盖收口
 
-2026-12-26。基于 Task064 完整六文件的[独立候选](../artifacts/task065/package/)，内部离线通过，等待人工审图。男脸、女脸各 14/14，男发 27/27、女发 29/29、男须 14/14，按有静态图的性别槽共 98/98。MB00 无须未计，跨性别共享层按逻辑槽统计。[覆盖清单](../reports/task065/coverage.json)。正式 CP016 仍为 54/98，HEAD fddfb318183a0ac4dcbad9d7975c30fa378f8c66。未部署、运行游戏、访问存档、提交或创建检查点。
+2026-12-26。基于 Task064 完整六文件的独立候选（仅本地），内部离线通过，等待人工审图。男脸、女脸各 14/14，男发 27/27、女发 29/29、男须 14/14，按有静态图的性别槽共 98/98。MB00 无须未计，跨性别共享层按逻辑槽统计。[覆盖清单](../reports/task065/coverage.json)。正式 CP016 仍为 54/98，HEAD fddfb318183a0ac4dcbad9d7975c30fa378f8c66。未部署、运行游戏、访问存档、提交或创建检查点。
 
 ## 人工审图
 
@@ -36,7 +36,7 @@ S2:7012 图集，S2:101 纹理 512×1024 BC3。MB05、06、11、12 原网格外�
 
 **WARNING** mip 0–4 邻项保护区解码差为零。受保护块保留旧采样，mip 2 局部 alpha 最大偏差 255，mip 4 区域平均偏差 10.58/255，mip 5 起未改。远距可能露旧边缘。既有 MH04 远距问题仍待复核。未验证实机缩放、动画和动态遮挡。
 
-[逆恢复](../artifacts/task065/recovery.json)以候选字节逐文件逆推。065 → 064 为 6/6，064 → 063 独立撤回配套网格 8 处并匹配原始 resources.assets，历史 064 → 063 → 062 → 059 → 058 r3 → 055 → CP016 各 5/5。保留各包 undo。安装恢复只用原版 A。核验[前](../reports/task065/before.json)和[后](../reports/task065/after.json)的 CP016、064、安装 A、独立备份、原配套文件一致。
+逆恢复（仅本地）以候选字节逐文件逆推。065 → 064 为 6/6，064 → 063 独立撤回配套网格 8 处并匹配原始 resources.assets，历史 064 → 063 → 062 → 059 → 058 r3 → 055 → CP016 各 5/5。保留各包 undo。安装恢复只用原版 A。核验[前](../reports/task065/before.json)和[后](../reports/task065/after.json)的 CP016、064、安装 A、独立备份、原配套文件一致。
 
 ## HINT · FH36 FINAL REFINEMENT
 
@@ -44,4 +44,4 @@ S2:7012 图集，S2:101 纹理 512×1024 BC3。MB05、06、11、12 原网格外�
 
 ## 续接
 
-本地 NZDT 14:50:54 至 15:02:35 约 12 分钟至证据汇总。人工执行干预 0，外部服务 0 次、0 美元。未测配额。[增量记录](../reports/task065/resume.jsonl)。根目录运行 `.venv\Scripts\python.exe -B scripts/task065_base.py` 只读验证上游与增量哈希，再核 summary 的 SHA256 与 fullPackage。回读使用 task065_base.load6。已有成品无需重建。空输出目录的脚本次序为 base.py start inspect、map、art firstFinal save、art restFinal save、plan、build、audit、recovery、mips、review、test、controls、finish，均使用 scripts/task065_ 前缀和 .py 后缀。接下来仅人工离线审图。
+本地 NZDT 14:50:54 至 15:02:35 约 12 分钟至证据汇总。人工执行干预 0，外部服务 0 次、0 美元。未测配额。增量记录（仅本地）。根目录运行 `.venv\Scripts\python.exe -B scripts/task065_base.py` 只读验证上游与增量哈希，再核 summary 的 SHA256 与 fullPackage。回读使用 task065_base.load6。已有成品无需重建。空输出目录的脚本次序为 base.py start inspect、map、art firstFinal save、art restFinal save、plan、build、audit、recovery、mips、review、test、controls、finish，均使用 scripts/task065_ 前缀和 .py 后缀。接下来仅人工离线审图。

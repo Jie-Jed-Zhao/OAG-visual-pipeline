@@ -16,8 +16,8 @@
 
 ## 工程证据
 
-[六文件候选](../artifacts/task070/package/)身份 1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11。直接父包 068 身份 c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6。[完整 SHA-256 清单](../reports/task070/summary.json)。仅 sharedassets1.assets 与其 resS 改变，保留 Mage B 配对。S1:59 为 2048 × 1024 BC3，图集 43872 共九槽。三层原紧网格外分别 7、12、42 个非零像素，三张网格各调整至原槽矩形，轴点与 UV 未移。17469 块变化。[构建](../artifacts/task070/build.json)和[独立审计](../artifacts/task070/audit.json)确认原 2693 项已含光头，增加专项引用与三层检查，仅许可三项变化，340 战斗对照不变。四组普通发组装逐像素一致。[mip](../reports/task070/mips.json) 0–4 邻项保护区不变，4 级局部平均 alpha 偏差 2.49/255，5 起沿用原始字节。实机缩小采样、肤色与动态装备遮挡待验证。
+六文件候选（仅本地）身份 1ec6590dd09e54bbe95fcefcde60693c61de9485ae39b92fe0f1c0370277dd11。直接父包 068 身份 c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6。[完整 SHA-256 清单](../reports/task070/summary.json)。仅 sharedassets1.assets 与其 resS 改变，保留 Mage B 配对。S1:59 为 2048 × 1024 BC3，图集 43872 共九槽。三层原紧网格外分别 7、12、42 个非零像素，三张网格各调整至原槽矩形，轴点与 UV 未移。17469 块变化。[构建](../artifacts/task070/build.json)和[独立审计](../artifacts/task070/audit.json)确认原 2693 项已含光头，增加专项引用与三层检查，仅许可三项变化，340 战斗对照不变。四组普通发组装逐像素一致。[mip](../reports/task070/mips.json) 0–4 邻项保护区不变，4 级局部平均 alpha 偏差 2.49/255，5 起沿用原始字节。实机缩小采样、肤色与动态装备遮挡待验证。
 
-[回归](../reports/task070/regression.txt) 18/18。[逆恢复](../artifacts/task070/recovery.json) 070 → 068 → 067 r3 → 065 → 064 各 6/6，064 至 063 单独还原原始配套，五文件链经 063、062、059、058 r3、055 至 CP016 均通过。执行前后原版 A 与独立备份通过。未再次部署。
+[回归](../reports/task070/regression.txt) 18/18。逆恢复（仅本地） 070 → 068 → 067 r3 → 065 → 064 各 6/6，064 至 063 单独还原原始配套，五文件链经 063、062、059、058 r3、055 至 CP016 均通过。执行前后原版 A 与独立备份通过。未再次部署。
 
-[进度](../reports/task070/resume.jsonl)。现有产物仅用 .venv/Scripts/python.exe -B scripts/task070_base.py 核验。原画在 artifacts/task070/native。独立空输出目录重建顺序为 task070_ 前缀的 base start、probe、art save、plan、build、audit、recovery、mips、review、test、finish。
+进度（仅本地）。现有产物仅用 .venv/Scripts/python.exe -B scripts/task070_base.py 核验。原画在 artifacts/task070/native。独立空输出目录重建顺序为 task070_ 前缀的 base start、probe、art save、plan、build、audit、recovery、mips、review、test、finish。

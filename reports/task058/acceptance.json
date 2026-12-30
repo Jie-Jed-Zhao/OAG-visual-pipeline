@@ -1,0 +1,68 @@
+{
+  "recorded": "2026-12-25T03:54:10.980816+13:00",
+  "source": "Human @Task058",
+  "status": "accepted offline",
+  "official": "CP016",
+  "commit": "fddfb318183a0ac4dcbad9d7975c30fa378f8c66",
+  "paths": {
+    "CP016": "artifacts/task052/r2/package",
+    "candidate": "artifacts/task058/r3/package"
+  },
+  "SHA256": {
+    "CP016": {
+      "sharedassets1.assets.resS": "1eac68cf2eeff3acc0ce480d20619b2780b9ffef9209fc3de19da023303db300",
+      "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+      "sharedassets2.assets.resS": "d645bc9048efc3619a97ce922fee8525fcd8724281ccc2f9250e136f9e76ada7",
+      "sharedassets1.assets": "5dbbf62079d11eb05c612aca4fd76e555ba41e4c76905be6acfef9ff2497e85d",
+      "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+    },
+    "candidate": {
+      "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+      "sharedassets2.assets.resS": "a48df34ea243af7f057f605e1f8cbaf97bc067d57c0772543ab284fa5b1d6ac8",
+      "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9",
+      "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+      "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+    }
+  },
+  "accepted": [
+    "MH03 Task057 C",
+    "MH04 Task057 E",
+    "calibrated cold-white",
+    "all prior accepted results retained"
+  ],
+  "materialDefault": "Task056 C",
+  "structure": "Task057/058 per style, retain distinct silhouettes, no blanket thinning",
+  "remainingHair": {
+    "MH": [
+      "MH10",
+      "MH14",
+      "MH18",
+      "MH19",
+      "MH20",
+      "MH28",
+      "MH31",
+      "MH33",
+      "MH37",
+      "MH38",
+      "MH39",
+      "MH45",
+      "MH46",
+      "MH47"
+    ],
+    "FH": [
+      "FH11",
+      "FH13",
+      "FH16",
+      "FH17",
+      "FH22",
+      "FH25",
+      "FH27",
+      "FH30",
+      "FH36",
+      "FH41",
+      "FH42",
+      "FH43"
+    ]
+  },
+  "open": "MH04 mip 5+ in-game sampling unverified"
+}

@@ -1,0 +1,29 @@
+{
+ "candidate": {
+  "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets2.assets": "e7e06b88310dbbab4dd18c3bb42e506d3439cfe43d9b65c023343863da0eeeed",
+  "sharedassets2.assets.resS": "10c4a33f133aef3521d96c5e37f74e552dcad598327c69b9bb08cf9adcda17a6",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f"
+ },
+ "companion": {
+  "before": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+  "candidate": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+  "restored": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+  "undo": "bcbec4975aab614d816b03004b002bcabaf7ebcdafeef493254164b6677462a2",
+  "ranges": 8
+ },
+ "bounds": [
+  681,
+  687,
+  813,
+  840
+ ],
+ "localMAE": [
+  0.9797509225092251,
+  0.814529520295203,
+  0.9682964329643297,
+  0.06356088560885609
+ ],
+ "meshOverflow": 0
+}

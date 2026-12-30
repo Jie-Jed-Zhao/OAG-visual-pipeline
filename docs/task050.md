@@ -2,7 +2,7 @@
 
 2026-12-24 NZDT · M3-3 · **READY FOR HUMAN ART REVIEW**
 
-选用 [r1 离线五文件包](../artifacts/task050/package/)。[证据索引及完整 SHA-256](../reports/task050/summary.json) · [覆盖](../reports/task050/coverage.json) · [续作记录](../artifacts/task050/resume.md)。未部署、未启动游戏、未提交、未冻结。人工尚未验收本轮 13 项。
+选用 r1 离线五文件包（仅本地）。证据索引及完整 SHA-256（仅本地） · [覆盖](../reports/task050/coverage.json) · [续作记录](../artifacts/task050/resume.md)。未部署、未启动游戏、未提交、未冻结。人工尚未验收本轮 13 项。
 
 ## 审阅顺序
 

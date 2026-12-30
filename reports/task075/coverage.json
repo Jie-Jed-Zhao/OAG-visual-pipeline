@@ -1,0 +1,1741 @@
+{
+ "01M": {
+  "poses": {
+   "Armor_01_Idle": [
+    17,
+    17,
+    0
+   ],
+   "Armor_01_Hit": [
+    2,
+    2,
+    0
+   ],
+   "Armor_01_Attack": [
+    1,
+    1,
+    0
+   ],
+   "Armor_01_Casting_1": [
+    2,
+    2,
+    0
+   ],
+   "Armor_01_Hostile_Casting": [
+    1,
+    1,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "01F": {
+  "poses": {
+   "Armor_01_Idle": [
+    20,
+    20,
+    0
+   ],
+   "Armor_01_Hit": [
+    2,
+    2,
+    0
+   ],
+   "Armor_01_Attack": [
+    1,
+    1,
+    0
+   ],
+   "Armor_01_Casting_1": [
+    2,
+    2,
+    0
+   ],
+   "Armor_01_Hostile_Casting": [
+    1,
+    1,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "02M": {
+  "poses": {
+   "ArcaneKnight_Male_Idle": [
+    21,
+    21,
+    0
+   ],
+   "ArcaneKnight_Male_Hit": [
+    4,
+    4,
+    0
+   ],
+   "ArcaneKnight_Male_Attack": [
+    4,
+    4,
+    0
+   ],
+   "ArcaneKnight_Male_HostileCasting": [
+    3,
+    3,
+    0
+   ],
+   "ArcaneKnight_Male_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "02F": {
+  "poses": {
+   "ArcaneKnight_Female_Idle": [
+    26,
+    18,
+    8
+   ],
+   "ArcaneKnight_Female_Hit": [
+    5,
+    3,
+    2
+   ],
+   "ArcaneKnight_Female_Attack": [
+    9,
+    3,
+    6
+   ],
+   "ArcaneKnight_Female_HostileCasting": [
+    7,
+    3,
+    4
+   ],
+   "ArcaneKnight_Female_FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "03M": {
+  "poses": {
+   "Bard_Class_Male_Idle": [
+    28,
+    22,
+    6
+   ],
+   "Bard_Class_Male_Hit": [
+    7,
+    3,
+    4
+   ],
+   "Bard_Class_Male_Attack": [
+    7,
+    3,
+    4
+   ],
+   "Bard_Class_Male_HostileCasting": [
+    4,
+    2,
+    2
+   ],
+   "Bard_Class_Male_FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "03F": {
+  "poses": {
+   "Bard_Class_Female_Idle": [
+    26,
+    20,
+    6
+   ],
+   "Bard_Class_Female_Hit": [
+    7,
+    3,
+    4
+   ],
+   "Bard_Class_Female_Attack": [
+    6,
+    2,
+    4
+   ],
+   "Bard_Class_Female_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "Bard_Class_Female_FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "04M": {
+  "poses": {
+   "MonkClass_Male_Idle": [
+    26,
+    14,
+    12
+   ],
+   "MonkClass_Male_Hit": [
+    6,
+    2,
+    4
+   ],
+   "MonkClass_Male_Jump": [
+    3,
+    1,
+    2
+   ],
+   "MonkClass_Male_Attack": [
+    3,
+    1,
+    2
+   ],
+   "MonkClass_Male_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "MonkClass_Male_FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "04F": {
+  "poses": {
+   "MonkClass_Female_Idle": [
+    31,
+    17,
+    14
+   ],
+   "MonkClass_Female_Hit": [
+    6,
+    2,
+    4
+   ],
+   "MonkClass_Female_Jump": [
+    3,
+    1,
+    2
+   ],
+   "MonkClass_Female_Attack": [
+    6,
+    2,
+    4
+   ],
+   "MonkClass_Female_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "MonkClass_Female_FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "05M": {
+  "poses": {
+   "Idle": [
+    25,
+    19,
+    6
+   ],
+   "Hit": [
+    6,
+    2,
+    4
+   ],
+   "Attack": [
+    4,
+    2,
+    2
+   ],
+   "HostileCasting": [
+    6,
+    2,
+    4
+   ],
+   "FriendlyCasting": [
+    9,
+    3,
+    6
+   ]
+  },
+  "zeroWeightFallback": [
+   [
+    "Idle",
+    "S1:43180",
+    5
+   ]
+  ]
+ },
+ "05F": {
+  "poses": {
+   "Idle": [
+    26,
+    20,
+    6
+   ],
+   "Hit": [
+    6,
+    2,
+    4
+   ],
+   "Attack": [
+    4,
+    2,
+    2
+   ],
+   "HostileCasting": [
+    6,
+    2,
+    4
+   ],
+   "FriendlyCasting": [
+    9,
+    3,
+    6
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "06M": {
+  "poses": {
+   "Idle": [
+    17,
+    17,
+    0
+   ],
+   "Hit": [
+    3,
+    3,
+    0
+   ],
+   "Attack": [
+    4,
+    4,
+    0
+   ],
+   "HostileCasting": [
+    1,
+    1,
+    0
+   ],
+   "FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "06F": {
+  "poses": {
+   "Idle": [
+    17,
+    15,
+    2
+   ],
+   "Hit": [
+    5,
+    3,
+    2
+   ],
+   "Attack": [
+    4,
+    2,
+    2
+   ],
+   "HostileCasting": [
+    4,
+    2,
+    2
+   ],
+   "FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "07M": {
+  "poses": {
+   "Idle": [
+    19,
+    17,
+    2
+   ],
+   "Hit": [
+    4,
+    2,
+    2
+   ],
+   "Attack": [
+    4,
+    2,
+    2
+   ],
+   "HostileCasting": [
+    4,
+    2,
+    2
+   ],
+   "FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "07F": {
+  "poses": {
+   "Idle": [
+    17,
+    15,
+    2
+   ],
+   "Hit": [
+    4,
+    2,
+    2
+   ],
+   "Attack": [
+    4,
+    2,
+    2
+   ],
+   "HostileCasting": [
+    4,
+    2,
+    2
+   ],
+   "FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "08M": {
+  "poses": {
+   "Idle": [
+    23,
+    21,
+    2
+   ],
+   "Hit": [
+    5,
+    3,
+    2
+   ],
+   "Attack": [
+    2,
+    2,
+    0
+   ],
+   "HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "08F": {
+  "poses": {
+   "Idle": [
+    24,
+    22,
+    2
+   ],
+   "Hit": [
+    4,
+    2,
+    2
+   ],
+   "Attack": [
+    2,
+    2,
+    0
+   ],
+   "HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "09M": {
+  "poses": {
+   "Archer_Armor_01_Male": [
+    18,
+    0,
+    0
+   ],
+   "Archer_Armor_01_Male_Hit": [
+    1,
+    0,
+    0
+   ],
+   "Archer_Armor_01_Male_Attack": [
+    3,
+    0,
+    0
+   ],
+   "Archer_Armor_01_Male_Casting1": [
+    18,
+    0,
+    0
+   ],
+   "Archer_Armor_01_Male_AttackAlt": [
+    1,
+    0,
+    0
+   ],
+   "Archer_Armor_01_Male_Hostile_Casting": [
+    1,
+    0,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "09F": {
+  "poses": {
+   "Archer_Armor_01": [
+    26,
+    15,
+    11
+   ],
+   "Archer_Armor_01_Hit": [
+    3,
+    1,
+    2
+   ],
+   "Archer_Armor_01_Attack": [
+    5,
+    3,
+    2
+   ],
+   "Archer_Armor_01_Casting1": [
+    26,
+    15,
+    11
+   ],
+   "Archer_Armor_01_QuestMap": [
+    12,
+    12,
+    0
+   ],
+   "Archer_Armor_01_AttackAlt": [
+    1,
+    1,
+    0
+   ],
+   "Archer_Armor_01_Hostile_Casting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "10M": {
+  "poses": {
+   "Armor_03_Idle": [
+    21,
+    17,
+    4
+   ],
+   "Armor_03_Hit": [
+    5,
+    2,
+    3
+   ],
+   "Armor_03_Strike": [
+    3,
+    1,
+    2
+   ],
+   "Armor_03_Casting1": [
+    21,
+    17,
+    4
+   ],
+   "Armor_03_Hostile_Casting": [
+    6,
+    2,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "10F": {
+  "poses": {
+   "Armor_03_Idle": [
+    25,
+    0,
+    6
+   ],
+   "Armor_03_Hit": [
+    6,
+    0,
+    4
+   ],
+   "Armor_03_Strike": [
+    3,
+    0,
+    2
+   ],
+   "Armor_03_Casting1": [
+    25,
+    0,
+    6
+   ],
+   "Armor_03_HostileCasting": [
+    7,
+    0,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "11M": {
+  "poses": {
+   "PriestMaleIdle": [
+    20,
+    14,
+    6
+   ],
+   "PriestMaleHit": [
+    6,
+    2,
+    4
+   ],
+   "PriestMaleAttack": [
+    3,
+    1,
+    2
+   ],
+   "PriestMaleHostileCasting": [
+    6,
+    2,
+    4
+   ],
+   "PriestMaleFriendlyCasting": [
+    6,
+    2,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "11F": {
+  "poses": {
+   "PriestFemaleIdle": [
+    19,
+    13,
+    6
+   ],
+   "PriestFemaleHit": [
+    6,
+    2,
+    4
+   ],
+   "PriestFemaleAttack": [
+    3,
+    1,
+    2
+   ],
+   "PriestFemaleHostileCasting": [
+    6,
+    2,
+    4
+   ],
+   "PriestFemaleFriendlyCasting": [
+    6,
+    2,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "12M": {
+  "poses": {
+   "Armor_04_Idle": [
+    16,
+    16,
+    0
+   ],
+   "Armor_04_Hit": [
+    3,
+    3,
+    0
+   ],
+   "Armor_04_Attack": [
+    1,
+    1,
+    0
+   ],
+   "Armor_04_Casting1": [
+    16,
+    16,
+    0
+   ],
+   "Armor_04_Hostile_Casting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "12F": {
+  "poses": {
+   "Armor_04_Idle": [
+    26,
+    0,
+    10
+   ],
+   "Armor_04_Hit": [
+    5,
+    0,
+    2
+   ],
+   "Armor_04_Attack": [
+    3,
+    0,
+    2
+   ],
+   "Armor_04_Casting1": [
+    26,
+    0,
+    10
+   ],
+   "Armor_04_Hostile_Casting": [
+    4,
+    0,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "13M": {
+  "poses": {
+   "Armor_05_Idle": [
+    16,
+    0,
+    0
+   ],
+   "Armor_05_Hit": [
+    1,
+    0,
+    0
+   ],
+   "Armor_05_Attack": [
+    1,
+    0,
+    0
+   ],
+   "Armor_05_Casting1": [
+    16,
+    0,
+    0
+   ],
+   "Armor_05_Hostile_Casting": [
+    1,
+    0,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "13F": {
+  "poses": {
+   "Armor_05_Idle": [
+    17,
+    17,
+    0
+   ],
+   "Armor_05_Hit": [
+    1,
+    1,
+    0
+   ],
+   "Armor_05_Attack": [
+    1,
+    1,
+    0
+   ],
+   "Armor_05_Casting1": [
+    17,
+    17,
+    0
+   ],
+   "Armor_05_Hostile_Casting": [
+    1,
+    1,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "14M": {
+  "poses": {
+   "AssasinClass_Male_Idle": [
+    22,
+    20,
+    2
+   ],
+   "AssasinClass_Male_Hit": [
+    4,
+    4,
+    0
+   ],
+   "AssasinClass_Male_Attack": [
+    3,
+    3,
+    0
+   ],
+   "AssasinClass_Male_HostileCasting": [
+    5,
+    3,
+    2
+   ],
+   "AssasinClass_Male_FriendlyCasting": [
+    4,
+    4,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "14F": {
+  "poses": {
+   "AssasinClass_Female_Idle": [
+    19,
+    17,
+    2
+   ],
+   "AssasinClass_Female_Hit": [
+    4,
+    4,
+    0
+   ],
+   "AssasinClass_Female_Attack": [
+    4,
+    4,
+    0
+   ],
+   "AssasinClass_Female_HostileCasting": [
+    5,
+    3,
+    2
+   ],
+   "AssasinClass_Female_FriendlyCasting": [
+    4,
+    4,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "15M": {
+  "poses": {
+   "BishopMale_Idle": [
+    21,
+    19,
+    2
+   ],
+   "BishopMale_Hit": [
+    6,
+    2,
+    4
+   ],
+   "BishopMale_Attack": [
+    3,
+    1,
+    2
+   ],
+   "BishopMale_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "BishopMale_FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "15F": {
+  "poses": {
+   "BishopFemale_Idle": [
+    17,
+    15,
+    2
+   ],
+   "BishopFemale_Hit": [
+    6,
+    2,
+    4
+   ],
+   "BishopFemale_Attack": [
+    4,
+    2,
+    2
+   ],
+   "BishopFemale_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "BishopFemale_FriendlyCasting": [
+    3,
+    1,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "16M": {
+  "poses": {
+   "Guardian_Class_Male_Idle": [
+    12,
+    12,
+    0
+   ],
+   "Guardian_Class_Male_Hit": [
+    2,
+    2,
+    0
+   ],
+   "Guardian_Class_Male_Attack": [
+    3,
+    3,
+    0
+   ],
+   "Guardian_Class_Male_HostileCasting": [
+    3,
+    3,
+    0
+   ],
+   "Guardian_Class_Male_FriendlyCasting": [
+    3,
+    3,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "16F": {
+  "poses": {
+   "Guardian_Class_Female_Idle": [
+    9,
+    9,
+    0
+   ],
+   "Guardian_Class_Female_Hit": [
+    2,
+    2,
+    0
+   ],
+   "Guardian_Class_Female_Attack": [
+    3,
+    3,
+    0
+   ],
+   "Guardian_Class_Female_HostileCasting": [
+    3,
+    3,
+    0
+   ],
+   "Guardian_Class_Female_FriendlyCasting": [
+    3,
+    3,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "17M": {
+  "poses": {
+   "HighMage_Class_01_Male_Idle": [
+    22,
+    22,
+    0
+   ],
+   "HighMage_Class_01_Male_Hit": [
+    3,
+    3,
+    0
+   ],
+   "HighMage_Class_01_Male_Attack": [
+    1,
+    1,
+    0
+   ],
+   "HighMage_Class_01_Male_HostileCasting": [
+    2,
+    2,
+    0
+   ],
+   "HighMage_Class_01_Male_FriendlyCasting": [
+    3,
+    3,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "17F": {
+  "poses": {
+   "HighMage_Class_01_Female_Idle": [
+    21,
+    18,
+    3
+   ],
+   "HighMage_Class_01_Female_Hit": [
+    5,
+    3,
+    2
+   ],
+   "HighMage_Class_01_Female_Attack": [
+    3,
+    1,
+    2
+   ],
+   "HighMage_Class_01_Female_HostileCasting": [
+    4,
+    2,
+    2
+   ],
+   "HighMage_Class_01_Female_FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "18M": {
+  "poses": {
+   "KnightClass_Male_Idle": [
+    18,
+    18,
+    0
+   ],
+   "KnightClass_Male_Hit": [
+    3,
+    3,
+    0
+   ],
+   "KnightClass_Male_Attack": [
+    3,
+    3,
+    0
+   ],
+   "KnightClass_Male_HostileCasting": [
+    2,
+    2,
+    0
+   ],
+   "KnightClass_Male_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "18F": {
+  "poses": {
+   "KnightClass_Female_Idle": [
+    18,
+    18,
+    0
+   ],
+   "KnightClass_Female_Hit": [
+    3,
+    3,
+    0
+   ],
+   "KnightClass_Female_Attack": [
+    3,
+    3,
+    0
+   ],
+   "KnightClass_Female_HostileCasting": [
+    2,
+    2,
+    0
+   ],
+   "KnightClass_Female_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "19M": {
+  "poses": {
+   "Paladin_Class_Male_Idle": [
+    14,
+    14,
+    0
+   ],
+   "Paladin_Class_Male_Hit": [
+    2,
+    2,
+    0
+   ],
+   "Paladin_Class_Male_Attack": [
+    2,
+    2,
+    0
+   ],
+   "Paladin_Class_Male_HostileCasting": [
+    1,
+    1,
+    0
+   ],
+   "Paladin_Class_Male_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "19F": {
+  "poses": {
+   "Paladin_Class_Female_Idle": [
+    11,
+    11,
+    0
+   ],
+   "Paladin_Class_Female_Hit": [
+    2,
+    2,
+    0
+   ],
+   "Paladin_Class_Female_Attack": [
+    2,
+    2,
+    0
+   ],
+   "Paladin_Class_Female_HostileCasting": [
+    1,
+    1,
+    0
+   ],
+   "Paladin_Class_Female_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "20M": {
+  "poses": {
+   "Ranger_Class_01_Male_Idle": [
+    34,
+    20,
+    14
+   ],
+   "Ranger_Class_01_Male_Hit": [
+    7,
+    3,
+    4
+   ],
+   "Ranger_Class_01_Male_Attack": [
+    7,
+    3,
+    4
+   ],
+   "Ranger_Class_01_Male_Custom1": [
+    3,
+    3,
+    0
+   ],
+   "Ranger_Class_01_Male_HostileCasting": [
+    5,
+    3,
+    2
+   ],
+   "Ranger_Class_01_Male_FriendlyCasting": [
+    7,
+    3,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "20F": {
+  "poses": {
+   "Ranger_Class_01_Female_Idle": [
+    37,
+    20,
+    17
+   ],
+   "Ranger_Class_01_Female_Hit": [
+    6,
+    3,
+    3
+   ],
+   "Ranger_Class_01_Female_Attack": [
+    10,
+    4,
+    6
+   ],
+   "Ranger_Class_01_Female_Custom01": [
+    4,
+    4,
+    0
+   ],
+   "Ranger_Class_01_Female_HostileCasting": [
+    8,
+    4,
+    4
+   ],
+   "Ranger_Class_01_Female_FriendlyCasting": [
+    7,
+    3,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "21M": {
+  "poses": {
+   "BeastmasterClassMale_Idle": [
+    29,
+    25,
+    4
+   ],
+   "BeastmasterClassMale_Hit": [
+    8,
+    4,
+    4
+   ],
+   "BeastmasterClassMale_Attack": [
+    6,
+    4,
+    2
+   ],
+   "BeastmasterClassMale_HostileCasting": [
+    5,
+    3,
+    2
+   ],
+   "BeastmasterClassMale_FriendlyCasting": [
+    8,
+    4,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "21F": {
+  "poses": {
+   "BeastmasterClassFemale_Idle": [
+    27,
+    23,
+    4
+   ],
+   "BeastmasterClassFemale_Hit": [
+    8,
+    4,
+    4
+   ],
+   "BeastmasterClassFemale_Attack": [
+    6,
+    4,
+    2
+   ],
+   "BeastmasterClassFemale_HostileCasting": [
+    5,
+    3,
+    2
+   ],
+   "BeastmasterClassFemale_FriendlyCasting": [
+    8,
+    4,
+    4
+   ]
+  },
+  "zeroWeightFallback": [
+   [
+    "BeastmasterClassFemale_Idle",
+    "S1:42713",
+    23
+   ]
+  ]
+ },
+ "22M": {
+  "poses": {
+   "DragonKnightMale_Idle": [
+    21,
+    21,
+    0
+   ],
+   "DragonKnightMale_DragonFury_Idle": [
+    21,
+    21,
+    0
+   ],
+   "DragonKnightMale_Hit": [
+    4,
+    4,
+    0
+   ],
+   "DragonKnightMale_Attack": [
+    3,
+    3,
+    0
+   ],
+   "DragonKnightMale_Custom": [
+    3,
+    3,
+    0
+   ],
+   "DragonKnightMale_DragonFury_Hit": [
+    1,
+    1,
+    0
+   ],
+   "DragonKnightMale_FriendlyCasting": [
+    4,
+    4,
+    0
+   ],
+   "DragonKnightMale_DragonFury_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": [
+   [
+    "DragonKnightMale_DragonFury_Idle",
+    "S1:40943",
+    5
+   ]
+  ]
+ },
+ "22F": {
+  "poses": {
+   "DragonKnightFemale_Idle": [
+    24,
+    23,
+    1
+   ],
+   "DragonKnightFemale_DragonFury_Idle": [
+    23,
+    23,
+    0
+   ],
+   "DragonKnightFemale_Hit": [
+    4,
+    3,
+    1
+   ],
+   "DragonKnightFemale_Attack": [
+    5,
+    3,
+    2
+   ],
+   "DragonKnightFemale_Custom": [
+    5,
+    3,
+    2
+   ],
+   "DragonKnightFemale_DragonFury_Hit": [
+    1,
+    1,
+    0
+   ],
+   "DragonKnightFemale_FriendlyCasting": [
+    4,
+    3,
+    1
+   ],
+   "DragonKnightFemale_DragonFury_FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "23M": {
+  "poses": {
+   "ReaperClass_Male_Idle": [
+    25,
+    19,
+    6
+   ],
+   "ReaperClass_Male_Hit": [
+    7,
+    3,
+    4
+   ],
+   "ReaperClass_Male_Attack": [
+    9,
+    5,
+    4
+   ],
+   "ReaperClass_Male_Custom1": [
+    4,
+    2,
+    2
+   ],
+   "ReaperClass_Male_HostileCasting": [
+    8,
+    4,
+    4
+   ],
+   "ReaperClass_Male_FriendlyCasting": [
+    7,
+    3,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "23F": {
+  "poses": {
+   "ReaperClass_Female_Idle": [
+    29,
+    19,
+    10
+   ],
+   "ReaperClass_Female_Hit": [
+    7,
+    3,
+    4
+   ],
+   "ReaperClass_Female_Attack": [
+    10,
+    5,
+    5
+   ],
+   "ReaperClass_Female_Custom1": [
+    4,
+    2,
+    2
+   ],
+   "ReaperClass_Female_HostileCasting": [
+    6,
+    2,
+    4
+   ],
+   "ReaperClass_Female_FriendlyCasting": [
+    7,
+    3,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "24M": {
+  "poses": {
+   "SaintMale_Idle": [
+    20,
+    14,
+    6
+   ],
+   "SaintMale_Hit": [
+    7,
+    3,
+    4
+   ],
+   "SaintMale_Attack": [
+    4,
+    2,
+    2
+   ],
+   "SaintMale_HostileCasting": [
+    7,
+    3,
+    4
+   ],
+   "SaintMale_FriendlyCasting": [
+    7,
+    3,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "24F": {
+  "poses": {
+   "SaintessFemale_Idle": [
+    22,
+    16,
+    6
+   ],
+   "SaintessFemale_Hit": [
+    7,
+    3,
+    4
+   ],
+   "SaintessFemale_Attack": [
+    4,
+    2,
+    2
+   ],
+   "SaintessFemale_HostileCasting": [
+    7,
+    3,
+    4
+   ],
+   "SaintessFemale_FriendlyCasting": [
+    7,
+    3,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "25M": {
+  "poses": {
+   "SwordmasterMale_Idle": [
+    31,
+    27,
+    4
+   ],
+   "SwordmasterMale_Hit": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterMale_Jump": [
+    4,
+    2,
+    2
+   ],
+   "SwordmasterMale_Attack": [
+    4,
+    2,
+    2
+   ],
+   "SwordmasterMale_Custom01": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterMale_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterMale_FriendlyCasting": [
+    6,
+    2,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "25F": {
+  "poses": {
+   "SwordmasterFemale_Idle": [
+    25,
+    17,
+    8
+   ],
+   "SwordmasterFemale_Hit": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterFemale_Jump": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterFemale_Attack": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterFemale_Custom1": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterFemale_HostileCasting": [
+    3,
+    1,
+    2
+   ],
+   "SwordmasterFemale_FriendlyCasting": [
+    6,
+    2,
+    4
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "26M": {
+  "poses": {
+   "Idle": [
+    17,
+    17,
+    0
+   ],
+   "Hit": [
+    4,
+    4,
+    0
+   ],
+   "Attack": [
+    3,
+    3,
+    0
+   ],
+   "HostileCasting": [
+    2,
+    2,
+    0
+   ],
+   "FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "26F": {
+  "poses": {
+   "Idle": [
+    14,
+    14,
+    0
+   ],
+   "Hit": [
+    3,
+    3,
+    0
+   ],
+   "Attack": [
+    3,
+    3,
+    0
+   ],
+   "HostileCasting": [
+    2,
+    2,
+    0
+   ],
+   "FriendlyCasting": [
+    2,
+    2,
+    0
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "27M": {
+  "poses": {
+   "DemonicWitchMale_Idle": [
+    18,
+    16,
+    2
+   ],
+   "DemonicWitchMale_Hit": [
+    4,
+    2,
+    2
+   ],
+   "DemonicWitchMale_Attack": [
+    3,
+    1,
+    2
+   ],
+   "DemonicWitchMale_HostileCasting": [
+    4,
+    2,
+    2
+   ],
+   "DemonicWitchMale_FriendlyCasting": [
+    4,
+    2,
+    2
+   ]
+  },
+  "zeroWeightFallback": []
+ },
+ "27F": {
+  "poses": {
+   "DemonicWitchFemale_Idle": [
+    25,
+    17,
+    8
+   ],
+   "DemonicWitchFemale_Hit": [
+    6,
+    2,
+    4
+   ],
+   "DemonicWitchFemale_Attack": [
+    3,
+    1,
+    2
+   ],
+   "DemonicWitchFemale_HostileCasting": [
+    6,
+    2,
+    4
+   ],
+   "DemonicWitchFemale_FriendlyCasting": [
+    6,
+    2,
+    4
+   ]
+  },
+  "zeroWeightFallback": [
+   [
+    "DemonicWitchFemale_Idle",
+    "S1:41704",
+    17
+   ]
+  ]
+ }
+}

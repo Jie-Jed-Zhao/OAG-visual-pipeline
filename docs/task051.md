@@ -43,7 +43,7 @@ S2:11439 是头部记录。女头依次用 S1:2385 基色、S1:2101 阴影、S1:
 
 ## 复用与边界
 
-保留 [12 张局部图层](../artifacts/task051/tiles/)和 78 张完整装配图。文件名由条件加 shade 或 line 组成，原点为 (598,546)，替换对应矩形后按原顺序合成。scripts/task051_base.py 核验基线并探查，study.py、design.py、render.py、check.py 均带 task051_ 前缀，分别用于试位、9 倍采样绘制、分组装配及复核。根目录用 .venv\Scripts\python.exe -B scripts/task051_check.py 复查。复用前查看 resume.md，不重跑已完成调查。
+保留 12 张局部图层（仅本地）和 78 张完整装配图。文件名由条件加 shade 或 line 组成，原点为 (598,546)，替换对应矩形后按原顺序合成。scripts/task051_base.py 核验基线并探查，study.py、design.py、render.py、check.py 均带 task051_ 前缀，分别用于试位、9 倍采样绘制、分组装配及复核。根目录用 .venv\Scripts\python.exe -B scripts/task051_check.py 复查。复用前查看 resume.md，不重跑已完成调查。
 
 **CAVEAT** 内存替换未重新编码 BC3、生成 mip、验证序列化或实机 UI。固定亮点和 B1 的细线在压缩后可能变化。常规尺度为代理尺寸。未制作生产包、未部署、未启动游戏、未改历史资源或 Git 历史。
 

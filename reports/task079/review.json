@@ -1,0 +1,122 @@
+{
+ "assignment": {
+  "box1024": [
+   204.79999999999998,
+   192.0,
+   618.7574468085106,
+   692.3636363636364
+  ],
+  "limits": "仅取 S2 任务分派小像的预制 RectTransform 边界，假定整图拉伸覆盖 Image，忽略运行时缩放和动态切图。未取得 L2 编队及详情窗口的实际几何，不将其当成游戏截图。",
+  "size": [
+   38,
+   43
+  ]
+ },
+ "background": "#495f77",
+ "candidate": "a07fa44fb915fdd21ed4ae03ca1af7b54731f54abea031a08afc026ab19b5c5d",
+ "check": "HTMLParser local links, all image decodes, matched mesh RGBA, no browser or game",
+ "cropsTopDown": {
+  "braids": [
+   326,
+   453,
+   568,
+   692
+  ],
+  "circle": [
+   234,
+   194,
+   646,
+   606
+  ],
+  "detail": [
+   102,
+   190,
+   702,
+   1024
+  ],
+  "face": [
+   274,
+   217,
+   612,
+   548
+  ],
+  "hand": [
+   368,
+   636,
+   561,
+   824
+  ]
+ },
+ "imageSizes": {
+  "../../task078/review/img/pose_9040.png": [
+   310,
+   400
+  ],
+  "assignment.png": [
+   88,
+   43
+  ],
+  "braids.png": [
+   496,
+   239
+  ],
+  "circle.png": [
+   204,
+   96
+  ],
+  "detail.png": [
+   1212,
+   834
+  ],
+  "face.png": [
+   688,
+   331
+  ],
+  "hand.png": [
+   398,
+   188
+  ],
+  "mips.png": [
+   740,
+   1020
+  ],
+  "portrait.png": [
+   300,
+   417
+  ],
+  "reloaded.png": [
+   1024,
+   1024
+  ],
+  "style-bishop.png": [
+   512,
+   512
+  ],
+  "style-mage.png": [
+   512,
+   512
+  ]
+ },
+ "index": "40068ce82a6318920dfa076a5b42f56fc625dea20f2436ba11819b98b7baf60c",
+ "inputs": [
+  "1fea7357b9a8b008aa424bfa214e68f7cbacdeb40c9e2678c7398e18542ac270",
+  "812f23f4090919e3014c38f06c9c0b82f7be2d3be38e03dcb582abeffc412906"
+ ],
+ "linksSHA256": {
+  "../../../reports/task079/verification.json": "eb293f367a75e81c728c8c69fb423c255606a5047c385af08673278e7687f0a0",
+  "../../task078/review/img/pose_9040.png": "86823d0d3fac96fcf46c52c7979244b5cc785d7dc674ffa0988b5e31e369b34b",
+  "../source.png": "75815ab54484dabb851e49374be25654b57f882d87cb9d6463bc2537f0720fda",
+  "assignment.png": "21ad8982127bd105a1c1cf61f6b38af1de495df774e7de0052868f27c84ca0bd",
+  "braids.png": "625f47efcf523048559e5dce269d874a5f36f20bdf78e1089b28f9f3bc731b61",
+  "circle.png": "f1ddf01851342cfd560be43691a7a56b36e6325b073eed7d8bebf2d3e75cd0b9",
+  "detail.png": "64e5619c9e7f252f799584f99a5eaa6a4a5ea092f52f0bc6638081af4f9ad68d",
+  "face.png": "8765a05c2e81859a65ee17f8e6847e8597cd84a912071f51ed71232a4924ceb9",
+  "hand.png": "b4c7b386f648d29ba88c3cd603f6c33153193475b0cb179a30fea5bdb43c617c",
+  "mips.png": "5799216c07e456e9f8b1b40d6137dbd32566740f3cbcf51a84ea89f9bfe1d703",
+  "portrait.png": "55590d5622f5aca2dfea129749a83505929a52fcc435b329caa11b5417150799",
+  "reloaded.png": "69413025140f35e9944c25143addb793432ff1027e1563da415d074e752931cd",
+  "style-bishop.png": "2b3cb9a55b59754f5af1dd072cef1f328cdda695fc64beae0c56a0e09b7d2aab",
+  "style-mage.png": "1b7f99476f90da147468d0e2cc6f1ef426b6a34b6b9c3dfe258cf4fded1dec0a"
+ },
+ "parent": "1b846b3068ccd96f15c65e99e5fe0f80f145b1bd934fc833caaab27943cf0444"
+}

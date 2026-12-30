@@ -20,7 +20,7 @@
 ## 冻结范围与美术判断
 
 - **P0 通用外观**　继承 CP017 全部已接受决定。男脸 14、女脸 14、男发 27、女发 29、男须 14，静态槽 98/98。男性备用光头独立计，MB00 无须不占槽。
-- **P1 职业外观**　[盘点](task072.md)覆盖 27 个职业记录。男女静态与战斗各 54 套，四组附件为忍者面罩、龙骑头盔、银辉头盔和魔巫女帽。保留已接受的首件，包括男盾卫、女盗贼、男弓手和女法师。073 保留女牧师和女主教，074 联动校正女圣者手部、衣袖和两层肤色，074-R1 采用大礼披肩 C。075 交付其余 47 套静态、50 套战斗及附件。076 对 12 职 24 套立绘定点修正，其中 20 套同步战斗，共涉及 24 主图、2 前景与 178 战斗件。详见[逐职业取舍](task076.md)、[台账](../reports/task076/ledger.json)和[本地对照](../artifacts/task076/review/index.html)。
+- **P1 职业外观**　[盘点](task072.md)覆盖 27 个职业记录。男女静态与战斗各 54 套，四组附件为忍者面罩、龙骑头盔、银辉头盔和魔巫女帽。保留已接受的首件，包括男盾卫、女盗贼、男弓手和女法师。073 保留女牧师和女主教，074 联动校正女圣者手部、衣袖和两层肤色，074-R1 采用大礼披肩 C。075 交付其余 47 套静态、50 套战斗及附件。076 对 12 职 24 套立绘定点修正，其中 20 套同步战斗，共涉及 24 主图、2 前景与 178 战斗件。详见[逐职业取舍](task076.md)、[台账](../reports/task076/ledger.json)和[对照](../artifacts/task076/review/index.md)。
 - **统一方向**　轻盈、精致、协调的幻想 RPG 插画。保持角色、画风和情绪辨识度，检查三分之四透视、颅形、发流与重力、组件接合和负空间，明确衣甲承接、材质与职业特征。静态和战斗相互呼应，战斗保留原 Q 版。
 - **位阶可读性与轮廓层级**　按制作分类，T1、T2、T3 分别为 7、12、8 职。以[制作指南](class-art-production-guide.md)的同尺度对照检查 Class Tier Readability 与 Visual Mass and Silhouette Hierarchy。缩小后仍应看得出位阶。女主教是 T2 重点参照，圣者 C 是宗教 T3 参照。拳士和剑术高手以克制的轮廓、剪裁和工艺表达精熟。职业各有侧重，位阶不推定游戏解锁路线。
 
@@ -45,7 +45,7 @@
 
 - 保留各级 `artifacts/task<编号>/package/`、原稿、审图、逆差分和对应报告。073 逆记录为偏移加 8 字节，074 和 074-R1 为偏移加 16 字节。075、076 为偏移加旧、新各 8 字节。保留差分旁同名 JSON。[冻结证据](../reports/checkpoint018/evidence.json)的 `verified.recovery.patchSHA256` 列明 65 份差分，`localReportsSHA256` 标出只存本地的必要报告。更早的十级构建与 21 份逆文件见 [CP017 证据](../reports/checkpoint017/evidence.json)。
 - **075 选版**　[首轮](../reports/task075/iteration1/build.json)和[终版](../reports/task075/build.json)都直接从 074-R1 回放。首轮用 patch，终版按[修订表](../reports/task075/revision.json)为指定的 11 张纹理选 patch2，其余选 patch。最终 resume.patches 漏列 `S1:85`，应按构建表计 26 张，保留 `artifacts/task075/patch/S1_85`。076 只接 075 终版。074 的 resume 记录的是当时的指南，现行 075 版已纳入 074-R1 的轮廓标准，旧哈希保留。
-- **安装恢复**　原版 A 与独立备份均为 6/6，身份 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。原版 `resources.assets` 取自 `artifacts/task069/original/`，另五件在 `artifacts/task029/installation/original/`。保留 [077 清单](../artifacts/task077/recovery.json)、deploy 与 restore 批次日志、本地 [Stage A](../reports/task077/stageA.json)、[Stage B](../reports/task077/stageB.json) 和 [077 历史证据索引](../reports/task077/stageA-preservation.json)。两个批次分别验证写入归属与新进程回读，均无遗留安装操作。存档完整性只比各批次操作前后，恢复时五件一致，保留期间的游玩进度。未读取实时存档。
+- **安装恢复**　原版 A 与独立备份均为 6/6，身份 `829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c`。原版 `resources.assets` 取自 `artifacts/task069/original/`，另五件在 `artifacts/task029/installation/original/`。保留 077 清单（仅本地）、deploy 与 restore 批次日志、本地 [Stage A](../reports/task077/stageA.json)、[Stage B](../reports/task077/stageB.json) 和 [077 历史证据索引](../reports/task077/stageA-preservation.json)。两个批次分别验证写入归属与新进程回读，均无遗留安装操作。存档完整性只比各批次操作前后，恢复时五件一致，保留期间的游玩进度。未读取实时存档。
 - Git 保留源码、工程报告、验收与证据摘要。生产资产、备份、差分、私有日志及大型诊断索引仅在本机。单独克隆 Git 无法还原生产包或安装。旧脚本中的 HEAD、阶段和权限均有历史语境，勿重放生产或部署。
 
 ## 只读复核与下一阶段

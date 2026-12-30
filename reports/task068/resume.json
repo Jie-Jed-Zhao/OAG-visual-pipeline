@@ -1,0 +1,16 @@
+{
+  "identity": "c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6",
+  "parent": "be7e4f3ef4bac67b8a2b0b6a7384e9bae32273db4843eac39750a7cb76b6cdf9",
+  "revision": "068",
+  "completed": [
+    "MH18",
+    "MH24",
+    "FH01",
+    "MH07"
+  ],
+  "retained": [],
+  "pending": "Human review only",
+  "log": "[local]",
+  "verify": ".venv/Scripts/python.exe -B scripts/task068_base.py",
+  "exclude": "root PNG drafts; native/ is final"
+}

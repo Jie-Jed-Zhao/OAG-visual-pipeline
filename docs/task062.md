@@ -2,7 +2,7 @@
 
 2026-12-25。人工已选定结构，接受 Task060 接合、高光方向，评价为“明显改善，现在的发型表现相当清爽”。本次候选已产出并通过内部离线核验，待人工验收。没有实机验证、部署、提交或建立检查点。CP016 54/98 仍为正式基线，058 r3 65/98 为已接受离线父包，直接生产父包 059 和本包均为 91/98。男发 27/27、女发 29/29，剩余 7 款胡须未动。
 
-[候选五文件](../artifacts/task062/package/) · [证据摘要与哈希](../reports/task062/summary.json) · [覆盖](../reports/task062/coverage.json) · [恢复日志](../reports/task062/resume.jsonl)
+候选五文件（仅本地） · [证据摘要与哈希](../reports/task062/summary.json) · [覆盖](../reports/task062/coverage.json) · 恢复日志（仅本地）
 
 ## 审图顺序
 
@@ -35,7 +35,7 @@ MH06 只补耳上三角，保留额边分束。MH39 原前发方案有 55 个 al
 
 ## 生产与复核
 
-[预检](../reports/task062/plan.json) · [引用](../reports/task062/consumers.json) · [原网格适配](../reports/task062/fit.json) · [构建](../artifacts/task062/build.json) · [审计](../artifacts/task062/audit.json) · [mip](../reports/task062/mips.json) · [逆恢复](../artifacts/task062/recovery.json) · [回归](../reports/task062/regression.txt)
+[预检](../reports/task062/plan.json) · [引用](../reports/task062/consumers.json) · [原网格适配](../reports/task062/fit.json) · [构建](../artifacts/task062/build.json) · [审计](../artifacts/task062/audit.json) · [mip](../reports/task062/mips.json) · 逆恢复（仅本地） · [回归](../reports/task062/regression.txt)
 
 依据 1300 装配原点 (210,110) 反映射局部图层，MH19 原生 1300，其余结构款 1024。保留裁区外内容或重建长发续接。原图集槽位、尺寸、轴心和定位不动。FH36 后发 S2:1481 和 MH19 前后发 S2:1591、S2:2125 的新轮廓超出旧紧网格，按槽矩形重建两三角形，复用原缓冲长度。柔光边缘限制到对应网格。25 张纹理按 BC3 块写入，接合限定在差异框，累计 170086 块。仅 sharedassets2.assets 与 sharedassets2.assets.resS 发生变化。与父包对比，2612 个指纹中 41 个静态 Sprite 颜色或透明度变化，41 个均有 alpha 变化，精确匹配白名单。340 个战斗对照零变化。回读与画稿的局部 alpha 平均绝对差最大 1.19，无绝对差达到 128 的像素。
 

@@ -1,0 +1,85 @@
+{
+ "utc": "2026-12-26T12:47:18.658480+00:00",
+ "result": {
+  "utc": "2026-12-26T12:47:04.287423+00:00",
+  "status": "ORIGINAL_A_VERIFIED",
+  "run": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task069\\restore-d9cce7846e8d44d1b85431df754ac06f",
+  "installed": {
+   "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+   "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+   "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+   "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+   "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+   "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862"
+  },
+  "identity": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+  "original": {
+   "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+   "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+   "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862",
+   "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+   "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+   "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1"
+  },
+  "fullPackage": {
+   "sharedassets2.assets.resS": "8109302e8c0ca7f4b4169125c2543a9745973a9b192b0e4cf487efb05b7a9ff4",
+   "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+   "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+   "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+   "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+   "resources.assets.resS": "bb97f41106d2800587f7bea8b4cb22de8d29542516e6472d0d207529513f9670"
+  },
+  "originalBackup": {
+   "resources.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task069\\original\\resources.assets",
+   "resources.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\resources.assets.resS",
+   "sharedassets1.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets1.assets",
+   "sharedassets1.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets1.assets.resS",
+   "sharedassets2.assets": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets2.assets",
+   "sharedassets2.assets.resS": "__WORK_VOLUME__\\OAG-Workspace\\artifacts\\task029\\installation\\original\\sharedassets2.assets.resS"
+  },
+  "candidateIdentity": "c3d5d529d1b3b187322080f82cda4abf96ef3ab9ccb47465269ccf4f0b7d9eb6",
+  "official": "CP016",
+  "commit": "fddfb318183a0ac4dcbad9d7975c30fa378f8c66",
+  "offlineAccepted": true,
+  "humanRuntimeVerified": false,
+  "savesUnchanged": true,
+  "readback": "6ea75337bd3b50fa1abe2192ab775d0312deeb506628cfc3884bb6605104953e",
+  "manifest": "e2d6db0f427d82b8efb39253be97998e19fab420e30de46e9a0f6df5cbd5ebf1",
+  "rehearsal": "5e9ae9c9c8904fb9c40b6d0a9058efa3e6094fdf81c4e52f0b274a2306454ba9",
+  "resources": 0,
+  "parentPID": 20588,
+  "readerPID": 25256
+ },
+ "freshSaves": {
+  "count": 5,
+  "sha256": "78d15c9b5d4c1edbb4c4a5f8dc9a9c3549f760c1f926b1d40b8193defd9af5f6"
+ },
+ "evidence": {
+  "0-done.json": "26342f5e50d25b0ef44f7467bf6e9f6c669daa81599d12c4a63767af61384ca1",
+  "0-intent.json": "dd37a1d927dfef7b056f94652359bc9f3a7fc8240f8ac02f97897c2a4904ecba",
+  "1-done.json": "e2cb435805eda46b645471d1c30d1b21cef662083078fe4546f380bc03eb449c",
+  "1-intent.json": "402a64ee667fb942b5f1c727acd3b74ffdfbc69925d3e39d0948fcfeb82ba06d",
+  "2-done.json": "602560a9e715b0bfd3dc45a4fd0c7175b426a70fab2c7e9ff4bb70cd4dd548dc",
+  "2-intent.json": "570b727ae2fcdf2b146b8ad550475ddbcc4ae12ede0de8a5a2b803aee15363f6",
+  "3-done.json": "026ad975a5138ac3b977fbcb38a7dc377b2f53f117f7b8e7617942fe9895a526",
+  "3-intent.json": "101d4416dfeaad65317368b6c796408235595aed6139787adc35dc68392a52e6",
+  "4-done.json": "63791f8f4c62238f6fffae726558175d62fcc2d3c921f0ae11167ffe51bfd38a",
+  "4-intent.json": "453a373529084cbd072a60afd07ff34fe5dec04b2cd9f7825357f37308a969e6",
+  "5-done.json": "2b4dddb114f9fc56f7f92ab45c0f96fa4a34f179bfef0be0d17826a4f624470d",
+  "5-intent.json": "aef80eb9f56492610bb1ddb05f85b3c836ec077253973b7e2481829afa544f4f",
+  "complete.json": "73f916ba143fe090bea251d0727deb571f37ca81a3cd5b2e58323f39b8f3724b",
+  "operation.json": "5b726e01a5f6afd0f2f2a27afe7272bea9461be5c9dcf5420b58be90a6e8f32d",
+  "preflight.json": "6abf9eee23b9721aee07861501ca9cd999ad88131d9c6ce826e384cd9f3fc99a",
+  "readback.json": "6ea75337bd3b50fa1abe2192ab775d0312deeb506628cfc3884bb6605104953e",
+  "resources.assets.resS.stage.json": "a097860de3de26f5b806440f9c6ddd1b993f2be043e6f560f116c5da0bb87782",
+  "resources.assets.stage.json": "7624d3b1222d3d63ad9e142a0b4c2f5da50b142d473f0ca678a3fe94ac3f46f7",
+  "result.json": "b5e872f676b252228e5365e469dae15ef929f355fee152af144b13dbc925d3d1",
+  "sharedassets1.assets.resS.stage.json": "23c678696b8a46133a7d91844e0ac7666be47637fa22bfd31c5c96b191248500",
+  "sharedassets1.assets.stage.json": "01576f1361081ad466cdbc58b1214f56bde1cfcd93ceb9309ad8b556d4eec92d",
+  "sharedassets2.assets.resS.stage.json": "4ce793705058e2cb522de051c52393a70783f631ac49a9c8362c997148ff3b38",
+  "sharedassets2.assets.stage.json": "8de1a021a78737d49f972ccb3c7f87d8f380fce8fe75b1b14a77fdcd4639a99e",
+  "start.json": "bb9f05608a4619e66958d61be4f4e4e9900d2ca70752392120d6d05725f3d151"
+ },
+ "runtime": "conditional",
+ "human": "Most satisfactory, attacks and hits normal. Hair UI 22/26 normal, 26/26 bald abnormal nose and ear on faces 1,2/14 with beard 1/15."
+}

@@ -1,0 +1,770 @@
+{
+  "face": 7468,
+  "portrait": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      2130
+    ],
+    [
+      0,
+      1896
+    ],
+    [
+      0,
+      2197
+    ],
+    [
+      0,
+      1438
+    ]
+  ],
+  "prefab": 3343,
+  "mono": 11300,
+  "states": {
+    "Attack": [
+      {
+        "renderer": 5973,
+        "sprite": 1043,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.06500053405761719,
+          1.0299997329711914
+        ]
+      },
+      {
+        "renderer": 6182,
+        "sprite": 1071,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.09000015258789062,
+          0.8100004196166992
+        ]
+      },
+      {
+        "renderer": 5827,
+        "sprite": 968,
+        "order": 111,
+        "eye": true,
+        "xy": [
+          0.07999992370605469,
+          1.0399999618530273
+        ]
+      },
+      {
+        "renderer": 6152,
+        "sprite": 2491,
+        "order": 111,
+        "eye": false,
+        "xy": [
+          0.0950002670288086,
+          0.8100004196166992
+        ]
+      },
+      {
+        "renderer": 5881,
+        "sprite": 1050,
+        "order": 113,
+        "eye": false,
+        "xy": [
+          0.04500007629394531,
+          1.0799999237060547
+        ]
+      },
+      {
+        "renderer": 5869,
+        "sprite": 980,
+        "order": 114,
+        "eye": false,
+        "xy": [
+          0.05999946594238281,
+          1.0500001907348633
+        ]
+      }
+    ],
+    "Hit": [
+      {
+        "renderer": 6236,
+        "sprite": 2517,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.04500007629394531,
+          1.0749998092651367
+        ]
+      },
+      {
+        "renderer": 6042,
+        "sprite": 1069,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.10000038146972656,
+          0.8149995803833008
+        ]
+      },
+      {
+        "renderer": 6131,
+        "sprite": 2446,
+        "order": 111,
+        "eye": false,
+        "xy": [
+          0.10499954223632812,
+          0.8149995803833008
+        ]
+      }
+    ],
+    "Idle": [
+      {
+        "renderer": 5892,
+        "sprite": 1042,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.06500053405761719,
+          1.0299997329711914
+        ]
+      },
+      {
+        "renderer": 5994,
+        "sprite": 1065,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.06999969482421875,
+          0.8100004196166992
+        ]
+      },
+      {
+        "renderer": 6114,
+        "sprite": 2364,
+        "order": 111,
+        "eye": true,
+        "xy": [
+          0.07999992370605469,
+          1.0399999618530273
+        ]
+      },
+      {
+        "renderer": 6181,
+        "sprite": 1041,
+        "order": 113,
+        "eye": false,
+        "xy": [
+          0.039999961853027344,
+          1.0699996948242188
+        ]
+      },
+      {
+        "renderer": 6216,
+        "sprite": 2410,
+        "order": 114,
+        "eye": false,
+        "xy": [
+          0.05999946594238281,
+          1.0500001907348633
+        ]
+      }
+    ],
+    "Chanting": [
+      {
+        "renderer": 6140,
+        "sprite": 1138,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.04500007629394531,
+          1.0950002670288086
+        ]
+      },
+      {
+        "renderer": 5873,
+        "sprite": 2483,
+        "order": 110,
+        "eye": false,
+        "xy": [
+          0.07499980926513672,
+          0.8100004196166992
+        ]
+      },
+      {
+        "renderer": 5981,
+        "sprite": 2387,
+        "order": 111,
+        "eye": false,
+        "xy": [
+          0.07999992370605469,
+          0.8050003051757812
+        ]
+      }
+    ]
+  },
+  "sprites": {
+    "2130": {
+      "file": 2,
+      "name": "Face01_MalePortrait_EyeWhite",
+      "texture": 119,
+      "atlas": 7018,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        -545,
+        -582
+      ],
+      "bbox": [
+        547,
+        513,
+        705,
+        549
+      ],
+      "opaque_blocks_before_guards": 108
+    },
+    "1896": {
+      "file": 2,
+      "name": "Face01_MalePortrait_EyeColor",
+      "texture": 119,
+      "atlas": 7018,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        -559,
+        -539
+      ],
+      "bbox": [
+        561,
+        510,
+        693,
+        548
+      ],
+      "opaque_blocks_before_guards": 50
+    },
+    "2197": {
+      "file": 2,
+      "name": "Face01_MalePortrait_Base",
+      "texture": 119,
+      "atlas": 7018,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        -498,
+        -664
+      ],
+      "bbox": [
+        500,
+        475,
+        714,
+        634
+      ],
+      "opaque_blocks_before_guards": 29
+    },
+    "1438": {
+      "file": 2,
+      "name": "Face01_MalePortrait_EyeGlow",
+      "texture": 119,
+      "atlas": 7018,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        -557,
+        -509
+      ],
+      "bbox": [
+        559,
+        518,
+        687,
+        532
+      ],
+      "opaque_blocks_before_guards": 1
+    },
+    "1043": {
+      "file": 2,
+      "name": "Ebene 33 Kopie",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        43,
+        22
+      ],
+      "translation": [
+        252,
+        854
+      ],
+      "bbox": [
+        0,
+        0,
+        43,
+        22
+      ],
+      "opaque_blocks_before_guards": 15
+    },
+    "968": {
+      "file": 2,
+      "name": "Ebene 34 Kopie",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        32,
+        18
+      ],
+      "translation": [
+        314,
+        851
+      ],
+      "bbox": [
+        0,
+        0,
+        32,
+        18
+      ],
+      "opaque_blocks_before_guards": 3
+    },
+    "980": {
+      "file": 2,
+      "name": "Ebene 35 Kopie",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        32,
+        6
+      ],
+      "translation": [
+        439,
+        168
+      ],
+      "bbox": [
+        0,
+        0,
+        32,
+        6
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1050": {
+      "file": 2,
+      "name": "Eyes Kopie",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        51,
+        30
+      ],
+      "translation": [
+        307,
+        637
+      ],
+      "bbox": [
+        0,
+        0,
+        50,
+        30
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "2491": {
+      "file": 2,
+      "name": "Ebene 2",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        25,
+        14
+      ],
+      "translation": [
+        4,
+        4
+      ],
+      "bbox": [
+        0,
+        0,
+        25,
+        14
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1071": {
+      "file": 2,
+      "name": "Ebene 3",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        22,
+        12
+      ],
+      "translation": [
+        4,
+        26
+      ],
+      "bbox": [
+        0,
+        1,
+        21,
+        12
+      ],
+      "opaque_blocks_before_guards": 2
+    },
+    "2517": {
+      "file": 2,
+      "name": "Ebene 37",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        57,
+        19
+      ],
+      "translation": [
+        253,
+        831
+      ],
+      "bbox": [
+        0,
+        0,
+        56,
+        19
+      ],
+      "opaque_blocks_before_guards": 3
+    },
+    "2446": {
+      "file": 2,
+      "name": "Ebene 6",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        15,
+        7
+      ],
+      "translation": [
+        37,
+        4
+      ],
+      "bbox": [
+        0,
+        0,
+        15,
+        7
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1069": {
+      "file": 2,
+      "name": "Ebene 7",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        10,
+        5
+      ],
+      "translation": [
+        37,
+        45
+      ],
+      "bbox": [
+        0,
+        0,
+        10,
+        5
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1042": {
+      "file": 2,
+      "name": "Ebene 33 Kopie 2",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        43,
+        22
+      ],
+      "translation": [
+        318,
+        808
+      ],
+      "bbox": [
+        0,
+        0,
+        43,
+        22
+      ],
+      "opaque_blocks_before_guards": 13
+    },
+    "2364": {
+      "file": 2,
+      "name": "Ebene 34 Kopie 2",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        32,
+        18
+      ],
+      "translation": [
+        58,
+        929
+      ],
+      "bbox": [
+        0,
+        0,
+        32,
+        18
+      ],
+      "opaque_blocks_before_guards": 2
+    },
+    "2410": {
+      "file": 2,
+      "name": "Ebene 35 Kopie 2",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        32,
+        6
+      ],
+      "translation": [
+        404,
+        554
+      ],
+      "bbox": [
+        0,
+        0,
+        32,
+        6
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1041": {
+      "file": 2,
+      "name": "Eyes Kopie 2",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        50,
+        28
+      ],
+      "translation": [
+        187,
+        886
+      ],
+      "bbox": [
+        0,
+        0,
+        50,
+        28
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1065": {
+      "file": 2,
+      "name": "Ebene 1",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        16,
+        4
+      ],
+      "translation": [
+        37,
+        33
+      ],
+      "bbox": [
+        1,
+        0,
+        16,
+        4
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1138": {
+      "file": 2,
+      "name": "Ebene 36",
+      "texture": 56,
+      "atlas": 7015,
+      "size": [
+        51,
+        23
+      ],
+      "translation": [
+        348,
+        584
+      ],
+      "bbox": [
+        0,
+        0,
+        51,
+        23
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "2387": {
+      "file": 2,
+      "name": "Ebene 4",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        20,
+        11
+      ],
+      "translation": [
+        4,
+        46
+      ],
+      "bbox": [
+        0,
+        0,
+        20,
+        11
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "2483": {
+      "file": 2,
+      "name": "Ebene 5",
+      "texture": 48,
+      "atlas": 0,
+      "size": [
+        15,
+        6
+      ],
+      "translation": [
+        37,
+        19
+      ],
+      "bbox": [
+        0,
+        0,
+        15,
+        6
+      ],
+      "opaque_blocks_before_guards": 0
+    },
+    "1796": {
+      "file": 1,
+      "name": "Portrait_Male_Face_BaseColor",
+      "texture": 59,
+      "atlas": 43872,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        22,
+        -611
+      ],
+      "bbox": [
+        442,
+        375,
+        713,
+        687
+      ]
+    },
+    "1862": {
+      "file": 1,
+      "name": "Portrait_Male_Face_ShadeColor",
+      "texture": 59,
+      "atlas": 43872,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        -166,
+        28
+      ],
+      "bbox": [
+        450,
+        383,
+        713,
+        687
+      ]
+    },
+    "2423": {
+      "file": 1,
+      "name": "Portrait_Male_Face_Outline",
+      "texture": 59,
+      "atlas": 43872,
+      "size": [
+        1300,
+        1300
+      ],
+      "translation": [
+        -439,
+        30
+      ],
+      "bbox": [
+        441,
+        373,
+        714,
+        689
+      ]
+    },
+    "1751": {
+      "file": 1,
+      "name": "Portrait_Male_Face_BaseColorBald",
+      "texture": 59,
+      "atlas": 43872,
+      "size": [
+        1024,
+        1024
+      ],
+      "translation": [
+        669,
+        -480
+      ],
+      "bbox": [
+        348,
+        255,
+        565,
+        542
+      ]
+    },
+    "2171": {
+      "file": 1,
+      "name": "Portrait_Male_Face_ShadeColorBald",
+      "texture": 59,
+      "atlas": 43872,
+      "size": [
+        1024,
+        1024
+      ],
+      "translation": [
+        387,
+        -160
+      ],
+      "bbox": [
+        354,
+        257,
+        600,
+        542
+      ]
+    },
+    "1556": {
+      "file": 1,
+      "name": "Portrait_Male_Face_OutlineBald",
+      "texture": 59,
+      "atlas": 43872,
+      "size": [
+        1024,
+        1024
+      ],
+      "translation": [
+        394,
+        134
+      ],
+      "bbox": [
+        347,
+        255,
+        565,
+        543
+      ]
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+ "source": {
+  "sharedassets2.assets.resS": "9b75dd916ec184bf70f683053585993a20386db14bea5f14d8abc3c5139db51d",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3",
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "a4c259059687e22ac4d0ad176fc87c0fde135856c45f95e2c337d20e6f4d4d9f",
+  "sharedassets2.assets": "ff3db4904d5beb906c64366b4fb3b7cd89a6f3bf02f3281bec4f2b46b60abdf9"
+ },
+ "face": "07",
+ "size": 204,
+ "hair": [
+  [
+   54,
+   43,
+   66
+  ],
+  [
+   235,
+   235,
+   255
+  ]
+ ],
+ "skin": [
+  [
+   253,
+   228,
+   221
+  ],
+  [
+   141,
+   81,
+   61
+  ]
+ ],
+ "results": {
+  "FH01": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH02": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH03": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH04": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH05": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH06": {
+   "significance": "medium",
+   "confidence": "high",
+   "finding": "ear triangle, purpose uncertain",
+   "prototype": false
+  },
+  "FH07": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH08": {
+   "significance": "high",
+   "confidence": "high",
+   "finding": "external scalp crescent",
+   "prototype": true
+  },
+  "FH09": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH11": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH13": {
+   "significance": "high",
+   "confidence": "high",
+   "finding": "temple crescent",
+   "prototype": true
+  },
+  "FH15": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH16": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH17": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH21": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH22": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH25": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH26": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH27": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH29": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH30": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH32": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH34": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH35": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH36": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH41": {
+   "significance": "high",
+   "confidence": "high",
+   "finding": "upper opening; lower separation retained",
+   "prototype": true
+  },
+  "FH42": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH43": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "FH44": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH01": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH02": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH03": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH04": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH05": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH06": {
+   "significance": "high",
+   "confidence": "high",
+   "finding": "ear background triangle and right temple stripe",
+   "prototype": true
+  },
+  "MH07": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH08": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH09": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH10": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH12": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH14": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH18": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH19": {
+   "significance": "low",
+   "confidence": "medium",
+   "finding": "thin temple rim, could be intended",
+   "prototype": false
+  },
+  "MH20": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH23": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH24": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH28": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH29": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH31": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH33": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH37": {
+   "significance": "low",
+   "confidence": "high",
+   "finding": "control dot",
+   "prototype": false
+  },
+  "MH38": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH39": {
+   "significance": "medium",
+   "confidence": "high",
+   "finding": "small exposed slit above ear",
+   "prototype": true
+  },
+  "MH45": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  },
+  "MH46": {
+   "significance": "low",
+   "confidence": "high",
+   "finding": "control narrow opening",
+   "prototype": false
+  },
+  "MH47": {
+   "significance": "none flagged",
+   "confidence": "medium",
+   "finding": "no conspicuous new defect at review scale",
+   "prototype": false
+  }
+ }
+}

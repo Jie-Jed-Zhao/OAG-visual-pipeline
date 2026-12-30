@@ -4,9 +4,9 @@
 
 ## 从哪里开始
 
-[工作清单](../reports/task074/remaining.json) 以战斗根为键。units 依次记录职业键、内部名、性别、非空槽、附件。先按 [072 inventory](../reports/task072/inventory.json) 查 classes，再按 [consumers](../reports/task072/consumers.json) 查渲染器、纹理和邻居，按 [production-units](../reports/task072/production-units.json) 查姿态、肤色与共享武器。072 是 CP017 静态调查，生产前从本批父包复读目标和保护对象。R 与 S1、S2 各自加载同包 .assets 和 .resS，禁止混用安装配套。
+[工作清单](../reports/task074/remaining.json) 以战斗根为键。units 依次记录职业键、内部名、性别、非空槽、附件。先按 072 inventory（仅本地） 查 classes，再按 consumers（仅本地） 查渲染器、纹理和邻居，按 [production-units](../reports/task072/production-units.json) 查姿态、肤色与共享武器。072 是 CP017 静态调查，生产前从本批父包复读目标和保护对象。R 与 S1、S2 各自加载同包 .assets 和 .resS，禁止混用安装配套。
 
-[位阶参考图](../artifacts/task075/review/reference.png)。基础职业保持与高阶相同的绘制质量，用功能、清楚的材料边界和克制构造表达身份。进阶看专业剪裁、层次和装备，参照 073 主教。卓越看独特轮廓与高级工艺，宗教方向采用 074-R1 圣者 C，取代 074 B。075 直接父包为 074-R1，保留七套静态参考与四套战斗首件。剑术高手可用精密锻造与克制线条，死神用危险感与明暗，龙骑用体积和叠鳞，驭兽用稀有天然材质。避免全职业套用宝石与金边。位阶只用于美术。
+位阶参考图（仅本地）。基础职业保持与高阶相同的绘制质量，用功能、清楚的材料边界和克制构造表达身份。进阶看专业剪裁、层次和装备，参照 073 主教。卓越看独特轮廓与高级工艺，宗教方向采用 074-R1 圣者 C，取代 074 B。075 直接父包为 074-R1，保留七套静态参考与四套战斗首件。剑术高手可用精密锻造与克制线条，死神用危险感与明暗，龙骑用体积和叠鳞，驭兽用稀有天然材质。避免全职业套用宝石与金边。位阶只用于美术。
 
 ## 视觉体量与轮廓层级 · Visual Mass and Silhouette Hierarchy
 

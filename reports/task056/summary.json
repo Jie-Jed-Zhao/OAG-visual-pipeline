@@ -1,0 +1,55 @@
+{
+ "状态": "待人工选择工艺",
+ "对照": {
+  "sharedassets1.assets": "aa78f9d33d43cfb82cb8b2cd336f9833cde9dee536863ffa54f2eebc5657bc0c",
+  "sharedassets1.assets.resS": "1c1fad687addf0cb1d46cdf8982dcd0b1adeddff7a0ba39bb7c11c23e3a6e629",
+  "sharedassets2.assets": "1a0165be59b0fa509d78297613ac38db0342fca24602b45c3735fdcedae7d744",
+  "sharedassets2.assets.resS": "fa25c81bde191089573b402f988b621b110b175cb955a7ec9495b39fec9c6c76",
+  "resources.assets.resS": "18d2077d2f4ca0d4efebf45825e93e8af41b7b190397b9f0e6f5a9683f9858a3"
+ },
+ "复核": "前后 055、CP016、原版安装五件各一致。六款 A 白色同框复现 055 总览逐像素一致。",
+ "条件": {
+  "A": "055 序列化",
+  "B": "只留主线",
+  "C": "新增明暗差保留40%",
+  "D": "保留暗笔，主线宽亮带",
+  "E": "主次分组，后层减笔"
+ },
+ "矩阵": "6 × 5 × 3，90 张已回读。B–E 仅内存替换。",
+ "内部建议": "路线 2。长垂发 E，密集尖束 C，满意的复杂款保留 A。",
+ "优先筛查": [
+  "MH19",
+  "MH28",
+  "MH33",
+  "FH16",
+  "FH27",
+  "FH36",
+  "FH41"
+ ],
+ "限制": "底边仅用于筛查。未重编码或实机验证。未获人工验收。",
+ "Gemini": {
+  "请求": 0,
+  "美元": 0,
+  "未决": 0
+ },
+ "人工阻塞": 0,
+ "SHA256": {
+  "reports/task056/baseline.json": "c2eca48cfd558423ed9cc86fb5e84eddb96acaa35a15e78016e45268b62d25d5",
+  "reports/task056/experiment.json": "275d08a466f7f452f8c2a4ab71985b1fb36ac4bc86fd1b12a5072b45a2e0624e",
+  "scripts/task056_base.py": "7d83747c550360cb2addf03081c312bb669adcfef7c65cb43750868c89a34964",
+  "scripts/task056_pilot.py": "846d50b65cded93a629287810a2245c5b57ae3ee87adedf32cc3b376c4c1b205",
+  "scripts/task056_plates.py": "1c745caacce9bfb65f4e6e80c177aa21005e85fb9fce9ef1ac6d095213a729c0",
+  "scripts/task056_study.py": "a0e544aa62642389c9c3658363dc2214d74b57b2b27f821b4729da37895a0f5a",
+  "scripts/task056_summary.py": "1f5c2d7848b55b767f61866e72b09a23377fc6fa2f0b59853b2162de624abb02",
+  "scripts/task056_verify.py": "738603bd15c86b9531a87380997f5eb8a70cb21784f3a572093c19325071be3b",
+  "artifacts/task056/controls.json": "de9f8d61d013ea8c39363f12c0fc4dafd119dc10a9982413b42e54d8d42b4c22",
+  "artifacts/task056/pilot.png": "23d6dece13d423f607c6d82ad4d0f4eac3f2c5a630a1c07b03ebfa558a7f1033",
+  "artifacts/task056/review/01.png": "9b5e37d6d5fcd9704aa0144c643bc5def09992d1f27491cba868b6dcb66ec857",
+  "artifacts/task056/review/02.png": "052be01a9fb95589f2e9128ce08730289ee1dc81691e76b9aa409abefaf53181",
+  "artifacts/task056/review/03.png": "23203386cd634384c2b7ee5dc0fe8395011217c584a643752372823b3bacc3e5",
+  "artifacts/task056/review/04.png": "52499381302686a9ce180d86569703ce55a763d72a27fb52f14d9436c7e2029d",
+  "artifacts/task056/review/05.png": "1e3350f77c39100c22d77f6c8f456987988299b66cce643c3278a5d5eff40e5f",
+  "artifacts/task056/review/06.png": "c337ad36cb9a4a1aa33aed7a5a46be4aa246f433cf61c2dca4915c7128804459",
+  "artifacts/task056/review/07.png": "55639d706121aedbbe103e996b6e5fc435d237d2f436ea364334635f7059f459"
+ }
+}

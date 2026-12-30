@@ -1,0 +1,145 @@
+{
+  "files": {
+    "sharedassets1.assets.resS": {
+      "before": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+      "candidate": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+      "restored": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+      "undo": "e186551a79480a09eb752e2d9d1e0ac60fafbdd3485d14db066ff845d588280c",
+      "ranges": 198
+    },
+    "sharedassets2.assets.resS": {
+      "before": "19cd02eb70e237801a27286ae9d36d73091d8613a46dffd784022480d5d4e62c",
+      "candidate": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+      "restored": "19cd02eb70e237801a27286ae9d36d73091d8613a46dffd784022480d5d4e62c",
+      "undo": "0036842b546412c87be855fb6bfcd5f7d3faf4f57fcc31198aa1f0066c0a8289",
+      "ranges": 194
+    },
+    "sharedassets2.assets": {
+      "before": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+      "candidate": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+      "restored": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033"
+    },
+    "sharedassets1.assets": {
+      "before": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+      "candidate": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+      "restored": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349"
+    },
+    "resources.assets.resS": {
+      "before": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+      "candidate": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77",
+      "restored": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+    }
+  },
+  "stats": {
+    "S1:59": {
+      "targets": [
+        "S1:2423"
+      ],
+      "others": 8,
+      "mips": [
+        {
+          "mip": 0,
+          "blocks": 165,
+          "rgbMAE": [
+            2.1482758620689655,
+            2.9948275862068967,
+            2.106896551724138
+          ]
+        },
+        {
+          "mip": 1,
+          "blocks": 17,
+          "rgbMAE": [
+            5.261904761904762,
+            2.4,
+            2.6920634920634923
+          ]
+        },
+        {
+          "mip": 2,
+          "blocks": 8,
+          "rgbMAE": [
+            0.6242424242424243,
+            1.121212121212121,
+            0.7818181818181819
+          ]
+        },
+        {
+          "mip": 3,
+          "blocks": 6,
+          "rgbMAE": [
+            1.0416666666666667,
+            0.8125,
+            0.4166666666666667
+          ]
+        },
+        {
+          "mip": 4,
+          "blocks": 2,
+          "rgbMAE": [
+            5.6,
+            1.6,
+            1.8
+          ]
+        }
+      ]
+    },
+    "S2:101": {
+      "targets": [
+        "S2:1952"
+      ],
+      "others": 27,
+      "mips": [
+        {
+          "mip": 0,
+          "blocks": 144,
+          "rgbMAE": [
+            3.7781036168132944,
+            3.9397197784294558,
+            4.5659824046920825
+          ]
+        },
+        {
+          "mip": 1,
+          "blocks": 40,
+          "rgbMAE": [
+            8.906015037593985,
+            9.161654135338345,
+            11.101503759398497
+          ]
+        },
+        {
+          "mip": 2,
+          "blocks": 9,
+          "rgbMAE": [
+            23.32857142857143,
+            23.080952380952382,
+            24.476190476190474
+          ]
+        },
+        {
+          "mip": 3,
+          "blocks": 1,
+          "rgbMAE": [
+            38.06060606060606,
+            38.90909090909091,
+            38.196969696969695
+          ]
+        },
+        {
+          "mip": 4,
+          "blocks": 0,
+          "rgbMAE": [
+            36.55555555555556,
+            34.888888888888886,
+            37.833333333333336
+          ]
+        }
+      ]
+    }
+  },
+  "targets": [
+    "S1:2423",
+    "S2:1952"
+  ]
+}

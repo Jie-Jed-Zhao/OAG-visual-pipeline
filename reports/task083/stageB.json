@@ -1,0 +1,150 @@
+{
+  "utc": "2026-12-27T12:38:26.400581+00:00",
+  "task": "083",
+  "stage": "B",
+  "status": "ORIGINAL_A_VERIFIED",
+  "ticketSHA256": "7a8fe0d6b3ba25ca7305e7df787a7f8454b40d7bf6c8c62b53d071f0505247ec",
+  "official": "CP018",
+  "commit": "3b1787b7365a70cb5a320069c6beac8d20441baa",
+  "authorization": "Human 确认测试结束、完全退出并授权正常恢复。",
+  "deployment": "deploy-83b952095480430890e72497fbd7f4c2",
+  "operation": "restore-5c2efe039efe4e5884f0c154de5441d7",
+  "manifest": {
+    "path": "artifacts/task083/recovery.json",
+    "sha256": "7c9d5fe3ec3b71a983d57088c4eedb49941758a2e90ea9fe2031876981782e98"
+  },
+  "destination": "__GAME_VOLUME__\\Steam\\steamapps\\common\\Our Adventurer Guild\\Our Adventuring Guild_Data",
+  "result": {
+    "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/result.json",
+    "sha256": "810a6aff2b00b3ad7edadfe24565afc4e30c6f9a4b2ef61642a13183b52f4eed"
+  },
+  "evidence": {
+    "preflight": {
+      "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/preflight.json",
+      "sha256": "84f26bf7040227d75de209f078cac26035a59127e0e45ad842b370d29f5be525"
+    },
+    "operation": {
+      "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/operation.json",
+      "sha256": "d6619a13240ab33ef8c685b6422e528cabce4c0860026adf228d96e0f4f8bb76"
+    },
+    "complete": {
+      "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/complete.json",
+      "sha256": "7c9253227dc89c364490e4b846c22853f1c902c5de1c4e97a574c317860cbd0c"
+    },
+    "after": {
+      "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/after.json",
+      "sha256": "02fe4acfe42bc09e10ba3ca3cf5175cadfca508263a3cb6853cbbf7589feda6b"
+    },
+    "readback": {
+      "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/readback.json",
+      "sha256": "186e44158ae1e3bb2190fec248c56182249c6e90d645425a8c99268d47cb177a"
+    },
+    "result": {
+      "path": "artifacts/task083/restore-5c2efe039efe4e5884f0c154de5441d7/result.json",
+      "sha256": "810a6aff2b00b3ad7edadfe24565afc4e30c6f9a4b2ef61642a13183b52f4eed"
+    },
+    "toolReport": {
+      "path": "reports/task083/restore-5c2efe039efe4e5884f0c154de5441d7.json",
+      "sha256": "810a6aff2b00b3ad7edadfe24565afc4e30c6f9a4b2ef61642a13183b52f4eed"
+    }
+  },
+  "installed": {
+    "count": 6,
+    "identity": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+    "files": {
+      "resources.assets": "8da30d4d44fb862b659125a345e8b74e6bfb8ade138c71d50d9adc32a3961cd1",
+      "resources.assets.resS": "eff175045c53a300587ffb4a6a581f29dc320c7a668817e2e23e7d4d5a83ddf6",
+      "sharedassets1.assets": "66c8b6d9209c1cfc06c7aa31992e8a0cec69015df1d98aa271699d2f069b8ecf",
+      "sharedassets1.assets.resS": "d95c53a3e42d67bdc01a1f9f760f1b098388751f4c9b6e5f83ec81a39ca0441d",
+      "sharedassets2.assets": "9e41da63b17a6536a1e7f8e1c3a74fff37efd0bd6554aae586fde7604405a285",
+      "sharedassets2.assets.resS": "a8ea7ec8feb9f6817ee977d7208079ed2e48a72795d901054a0753b9b4edc862"
+    }
+  },
+  "original": {
+    "count": 6,
+    "identity": "829982a70ad1493216c8a690e642e90e9f741f89e5424a300f197f783db9335c",
+    "source": "Task069 resources.assets + Task029 其余五件",
+    "matchesInstallation": true
+  },
+  "candidate": {
+    "count": 6,
+    "path": "artifacts/task082/package/",
+    "identity": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+    "files": {
+      "resources.assets": "0389c581ea0844785100144f35f739b33b30166555737b8e8bd2eecc23f4fe25",
+      "resources.assets.resS": "3d6539f79501d40850c929e864cce01b640e8c0c3ad0f9fdef6da50b9fa72ea2",
+      "sharedassets1.assets": "485e376332984e0970f10589120ed54e1f48470292b69d4a0796ff5fd6e6bd1e",
+      "sharedassets1.assets.resS": "7baa8193745fba4de4c792ee1ed80d92edb50ad2208be13f3e97a81e098daf82",
+      "sharedassets2.assets": "432e09052ad706412ec3dffc9bfd6c5b2fe8b31f10f50b295d472b496b73fd2d",
+      "sharedassets2.assets.resS": "61659825b78c45cc3940a963aaf3d7021aa269a0b727a8b76c12342f1dbc5518"
+    }
+  },
+  "before": {
+    "identity": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+    "state": "T",
+    "matchesDeploymentTokens": true,
+    "sourceTokensVerified": true
+  },
+  "execution": {
+    "preflightUTC": "2026-12-27T12:36:22.143281+00:00",
+    "readbackUTC": "2026-12-27T12:36:42.205640+00:00",
+    "parentPID": 19580,
+    "readerPID": 30688,
+    "newProcess": true,
+    "exclusiveCheck": true,
+    "replacements": 6,
+    "sequence": [
+      "sharedassets2.assets.resS",
+      "sharedassets2.assets",
+      "sharedassets1.assets.resS",
+      "sharedassets1.assets",
+      "resources.assets.resS",
+      "resources.assets"
+    ],
+    "journalHashesVerified": 27,
+    "stagedTokensVerified": 6,
+    "ordinaryIndependentFiles": 18,
+    "afterStatusMatchesReadback": true,
+    "gameClosed": true,
+    "steamApp": "2026000",
+    "steamBuild": "22403730",
+    "steamUpdateDetected": false
+  },
+  "saves": "[local]",
+  "stageAPreserved": {
+    "deployResult": {
+      "path": "artifacts/task083/deploy-83b952095480430890e72497fbd7f4c2/result.json",
+      "sha256": "b7ee579850656cdbe7d80fa99701d594c371d61338a1ee468d9410defdc54ee1"
+    },
+    "deployReadback": {
+      "path": "artifacts/task083/deploy-83b952095480430890e72497fbd7f4c2/readback.json",
+      "sha256": "808d28df9de7887e74904a851bcb2030702a4dd20a75d130f7b2b438d46f64e2"
+    },
+    "stageA": {
+      "path": "reports/task083/stageA.json",
+      "sha256": "11e4c47f71ff7ed6ed882dbfc760c1fcb5450230389ac9a6fed9f9dd6f314bc5"
+    },
+    "handoff": {
+      "path": "reports/task083/handoff.json",
+      "sha256": "3e97cb3cb00c260375872ff0aa1c9b406b01da02651af1ada776f8b123dd6b4a"
+    },
+    "previousJournalMatches": true,
+    "toolHashesVerified": 8,
+    "unchangedCount": 38,
+    "hashMapSHA256": "664f90c4cf0abd1d7b063abd3fbabe029986aa730392d82d9d8965a451ac6fa8",
+    "scope": "deploy 批次全部 JSON、deployment.json、recovery.json，以及 reports/task083 下原有 initial、evidence、source、rehearsal、stageA、handoff 六份 JSON。相对路径使用正斜线，按键排序后取紧凑 JSON 摘要。"
+  },
+  "restoreRecords": {
+    "count": 31,
+    "hashMapSHA256": "a2bff6626442bb5ccd0652f790916297ec8e6a52f581f47df2098e3a61bec8ec",
+    "scope": "restore 批次全部 JSON 和同名工具报告，摘要算法同上。"
+  },
+  "runtime": {
+    "path": "reports/task083/runtime-acceptance.json",
+    "sha256": "5db07616d0b7c13493f10f4adcbd9cbaa211cec07456880033a84333a6b28297"
+  },
+  "staged": [],
+  "installationOperationsPending": [],
+  "statusCommand": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task083_install.py status",
+  "readbackCommand": ".\\.venv\\Scripts\\python.exe -B -X utf8 scripts\\task083_install.py readback restore-5c2efe039efe4e5884f0c154de5441d7"
+}

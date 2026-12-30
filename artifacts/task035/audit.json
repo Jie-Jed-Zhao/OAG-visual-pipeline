@@ -1,0 +1,382 @@
+{
+  "rows": {
+    "MH1": {
+      "name": "Hair_01",
+      "id": "S2:7487",
+      "count": 2,
+      "layers": [
+        "S2:2052",
+        "S2:1308",
+        "S2:1342",
+        null
+      ],
+      "combatRoot": "S2:3559",
+      "combatChanges": [
+        "S2:1098"
+      ],
+      "bothPortraitSlots": true
+    },
+    "MH12": {
+      "name": "Hair12",
+      "id": "S2:7498",
+      "count": 0,
+      "layers": [
+        "S2:1403",
+        "S2:1856",
+        "S2:2276",
+        null,
+        "S2:1757"
+      ],
+      "combatRoot": "S2:3826",
+      "combatChanges": [
+        "S2:1037",
+        "S2:2363"
+      ],
+      "bothPortraitSlots": false
+    },
+    "MH24": {
+      "name": "Hair24",
+      "id": "S2:7510",
+      "count": 0,
+      "layers": [
+        "S2:1430",
+        "S2:1655",
+        "S2:1775",
+        null
+      ],
+      "combatRoot": "S2:2849",
+      "combatChanges": [
+        "S2:2527"
+      ],
+      "bothPortraitSlots": false
+    },
+    "MH29": {
+      "name": "Hair29",
+      "id": "S2:7515",
+      "count": 1,
+      "layers": [
+        "S2:1311",
+        "S2:1969",
+        "S2:2195",
+        null,
+        "S2:2279"
+      ],
+      "combatRoot": "S2:2709",
+      "combatChanges": [
+        "S2:2335",
+        "S2:2528"
+      ],
+      "bothPortraitSlots": true
+    },
+    "FH4": {
+      "name": "Hair_04",
+      "id": "S2:7490",
+      "count": 1,
+      "layers": [
+        "S2:1623",
+        "S2:1781",
+        "S2:1297",
+        null,
+        "S2:1783"
+      ],
+      "combatRoot": "S2:2756",
+      "combatChanges": [
+        "S2:1024",
+        "S2:2458"
+      ],
+      "bothPortraitSlots": true
+    },
+    "FH15": {
+      "name": "Hair15",
+      "id": "S2:7501",
+      "count": 0,
+      "layers": [
+        "S2:1415",
+        "S2:1615",
+        "S2:1950",
+        null,
+        "S2:1449"
+      ],
+      "combatRoot": "S2:3481",
+      "combatChanges": [
+        "S2:1061",
+        "S2:2442"
+      ],
+      "bothPortraitSlots": false
+    },
+    "FH26": {
+      "name": "Hair26",
+      "id": "S2:7512",
+      "count": 1,
+      "layers": [
+        "S2:1519",
+        "S2:2241",
+        "S2:1455",
+        null,
+        "S2:2061"
+      ],
+      "combatRoot": "S2:3411",
+      "combatChanges": [
+        "S2:1103",
+        "S2:1106"
+      ],
+      "bothPortraitSlots": false
+    },
+    "FH32": {
+      "name": "Hair32",
+      "id": "S2:7518",
+      "count": 1,
+      "layers": [
+        "S2:1649",
+        "S2:2301",
+        "S2:2053",
+        null,
+        "S2:1600"
+      ],
+      "combatRoot": "S2:3424",
+      "combatChanges": [
+        "S2:1115",
+        "S2:2447"
+      ],
+      "bothPortraitSlots": false
+    },
+    "MF3": {
+      "name": "Face03",
+      "id": "S2:7470",
+      "count": 0,
+      "layers": [
+        null,
+        "S2:1560",
+        "S2:2247",
+        "S2:2124",
+        "S2:1271"
+      ],
+      "combatRoot": "S2:3589",
+      "combatChanges": [
+        "S2:1001",
+        "S2:2409",
+        "S2:2412"
+      ],
+      "bothPortraitSlots": true
+    },
+    "MF5": {
+      "name": "Face05",
+      "id": "S2:7472",
+      "count": 0,
+      "layers": [
+        "S2:1653",
+        "S2:1574",
+        "S2:1742",
+        "S2:2070",
+        null
+      ],
+      "combatRoot": "S2:2591",
+      "combatChanges": [
+        "S2:1105",
+        "S2:2328",
+        "S2:2478",
+        "S2:2502"
+      ],
+      "bothPortraitSlots": true
+    },
+    "MF6": {
+      "name": "Face06",
+      "id": "S2:7473",
+      "count": 0,
+      "layers": [
+        "S2:1399",
+        "S2:1949",
+        "S2:1536",
+        "S2:1891",
+        "S2:2285"
+      ],
+      "combatRoot": "S2:3126",
+      "combatChanges": [],
+      "bothPortraitSlots": true
+    },
+    "FF2": {
+      "name": "Face02",
+      "id": "S2:7469",
+      "count": 2,
+      "layers": [
+        null,
+        "S2:2035",
+        "S2:1613",
+        "S2:1173",
+        "S2:2278"
+      ],
+      "combatRoot": "S2:3691",
+      "combatChanges": [],
+      "bothPortraitSlots": true
+    },
+    "FF8": {
+      "name": "Face08",
+      "id": "S2:7475",
+      "count": 0,
+      "layers": [
+        "S2:1239",
+        null,
+        null,
+        "S2:1661",
+        null
+      ],
+      "combatRoot": "S2:3157",
+      "combatChanges": [],
+      "bothPortraitSlots": true
+    },
+    "FF10": {
+      "name": "Face10",
+      "id": "S2:7477",
+      "count": 0,
+      "layers": [
+        "S2:2215",
+        "S2:2293",
+        "S2:1499",
+        "S2:1635",
+        "S2:1596"
+      ],
+      "combatRoot": "S2:2579",
+      "combatChanges": [
+        "S2:1129",
+        "S2:2367",
+        "S2:2431",
+        "S2:2482"
+      ],
+      "bothPortraitSlots": true
+    },
+    "MB2": {
+      "name": "Beard02",
+      "id": "S2:7447",
+      "count": 0,
+      "layers": [
+        "S2:2227"
+      ],
+      "combatRoot": "S2:3866",
+      "combatChanges": [
+        "S2:1063"
+      ],
+      "bothPortraitSlots": false
+    },
+    "MB4": {
+      "name": "Beard04",
+      "id": "S2:7449",
+      "count": 0,
+      "layers": [
+        "S2:1952"
+      ],
+      "combatRoot": "S2:3103",
+      "combatChanges": [
+        "S2:2461"
+      ],
+      "bothPortraitSlots": false
+    },
+    "MB9": {
+      "name": "Beard09",
+      "id": "S2:7454",
+      "count": 1,
+      "layers": [
+        "S2:1855"
+      ],
+      "combatRoot": "S2:3565",
+      "combatChanges": [
+        "S2:2529"
+      ],
+      "bothPortraitSlots": false
+    }
+  },
+  "reconstructed": {
+    "sharedassets2.assets": "8f01cdb42f177a3a890caf54dd8770c1851058eb9e57d100136359d29706f37f",
+    "sharedassets2.assets.resS": "6f272bb9d3c689f50c69fb26a370f57e9a40834bfb9fe4df808988168cf12fc3",
+    "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+    "sharedassets1.assets.resS": "b7767a26f6187fdcc637cd048aae0a63d288c00ec97f5eeba13fb6d00a5435e9",
+    "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+  },
+  "roots": {
+    "S2:1001": [
+      "S2:3589"
+    ],
+    "S2:1024": [
+      "S2:2756"
+    ],
+    "S2:1037": [
+      "S2:3826"
+    ],
+    "S2:1061": [
+      "S2:3481"
+    ],
+    "S2:1063": [
+      "S2:3866"
+    ],
+    "S2:1098": [
+      "S2:3559"
+    ],
+    "S2:1103": [
+      "S2:3411"
+    ],
+    "S2:1105": [
+      "S2:2591"
+    ],
+    "S2:1106": [
+      "S2:3411"
+    ],
+    "S2:1115": [
+      "S2:3424"
+    ],
+    "S2:1129": [
+      "S2:2579"
+    ],
+    "S2:2328": [
+      "S2:2591"
+    ],
+    "S2:2335": [
+      "S2:2709"
+    ],
+    "S2:2363": [
+      "S2:3826"
+    ],
+    "S2:2367": [
+      "S2:2579"
+    ],
+    "S2:2409": [
+      "S2:3589"
+    ],
+    "S2:2412": [
+      "S2:3589"
+    ],
+    "S2:2431": [
+      "S2:2579"
+    ],
+    "S2:2442": [
+      "S2:3481"
+    ],
+    "S2:2447": [
+      "S2:3424"
+    ],
+    "S2:2458": [
+      "S2:2756"
+    ],
+    "S2:2461": [
+      "S2:3103"
+    ],
+    "S2:2478": [
+      "S2:2591"
+    ],
+    "S2:2482": [
+      "S2:2579"
+    ],
+    "S2:2502": [
+      "S2:2591"
+    ],
+    "S2:2527": [
+      "S2:2849"
+    ],
+    "S2:2528": [
+      "S2:2709"
+    ],
+    "S2:2529": [
+      "S2:3565"
+    ]
+  },
+  "recruited": 8,
+  "recruitsUsingNewSlot": 7
+}

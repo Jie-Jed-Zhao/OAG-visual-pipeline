@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-27T12:38:26.392708+00:00",
+  "task": "083",
+  "stage": "B",
+  "source": "Human",
+  "deployment": "deploy-83b952095480430890e72497fbd7f4c2",
+  "ticketSHA256": "7a8fe0d6b3ba25ca7305e7df787a7f8454b40d7bf6c8c62b53d071f0505247ec",
+  "artIdentity": "2f10ec67103266f8c3bd6ac2093641a951f3d9834fdf629a3f7458d603854d0e",
+  "verdict": "ACCEPTED",
+  "scope": "代表性实机验收，接受当前美术效果",
+  "quote": "虽然立绘糊糊的，总比以前强，先这样吧",
+  "observation": "立绘偏糊，整体优于原版。当前阶段不再返工。",
+  "offline": {
+    "people": 5,
+    "portraits": 6,
+    "verdict": "ACCEPTED"
+  },
+  "testEnded": true,
+  "exitConfirmedByHuman": true,
+  "historicalStageA": {
+    "status": "RUNTIME_NOT_TESTED",
+    "handoff": {
+      "path": "reports/task083/handoff.json",
+      "sha256": "3e97cb3cb00c260375872ff0aa1c9b406b01da02651af1ada776f8b123dd6b4a"
+    }
+  },
+  "limits": [
+    "没有逐人、逐界面或逐形态实机清单，未证实所有状态均已触发。",
+    "达瑞尔和弥砂莎在 AA 中的对应资源优先级未知。",
+    "清晰度根因未证实，本轮未追加调查或改画。"
+  ]
+}

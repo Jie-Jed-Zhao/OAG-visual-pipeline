@@ -1,0 +1,28 @@
+{
+ "source": {
+  "sharedassets1.assets.resS": "609125e2e0bf04283403ff3be2ac38fd561b3f6cdd65e06abce1dc037c1a6c97",
+  "sharedassets2.assets.resS": "3d7d1f1d2d6602aa1640508f87f239f91f95647bdfef7128b851c32f93e97617",
+  "sharedassets2.assets": "34d0d3c08340372a06d854b7dd3404b2a314d1cfa0905a1884fdc4e7032b1033",
+  "sharedassets1.assets": "30e2634fbe8a107367c00c9759bf7a29035f30bb06d2896ca88548ac7c4e0349",
+  "resources.assets.resS": "485cb398708a869ca9f8548ca5d3740019ddc750e586c24511f973596ec8fa77"
+ },
+ "slot": [
+  "R:3001",
+  null,
+  "R:3057",
+  "R:2767"
+ ],
+ "skin": {
+  "R:3057": "cb290de720f31a720dc33e634c44d7c7b4a542c02d72b2fe19064971401b2ed5",
+  "R:2767": "164f5b82e9270cec12b45f694753e8b9bd7c5ee7db02f2b861f0dbc59a8f7954"
+ },
+ "shoulderROI": [
+  194,
+  585,
+  836,
+  902
+ ],
+ "alphaDifferent": 0,
+ "largeDelta": 0,
+ "sameAssembly": true
+}
